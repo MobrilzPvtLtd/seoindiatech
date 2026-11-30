@@ -1,0 +1,383 @@
+.backdrop {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(5 13 27 / 76%);
+  backdrop-filter: blur(5px);
+}
+
+.dialog {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  width: min(920px, 100%);
+  height: min(86vh, 720px);
+  max-height: min(86vh, 720px);
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 24px;
+  background: #d7edff;
+  box-shadow: 0 30px 100px rgb(0 0 0 / 40%);
+  outline: none;
+}
+
+.closeButton {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 3px solid rgb(59 165 235 / 60%);
+  border-radius: 13px;
+  background: #455867;
+  color: #fff;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.closeButton:hover {
+  transform: scale(1.04);
+  background: #263c4d;
+}
+
+.promotion {
+  position: relative;
+  align-self: start;
+  display: flex;
+  grid-column: 1;
+  grid-row: 1;
+  height: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  background: #d9efff;
+}
+
+.promoImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobilePromoImage {
+  display: none;
+}
+
+.formPanel {
+  display: flex;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 72px clamp(18px, 2.4vw, 30px);
+  background: linear-gradient(145deg, #f7fcff 0%, #d2ecff 100%);
+}
+
+.dialog,
+.formPanel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dialog::-webkit-scrollbar,
+.formPanel::-webkit-scrollbar {
+  display: none;
+}
+
+.form {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  color: #06468f;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.field label span {
+  color: #ef343e;
+}
+
+.inputWrap {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #79bdff;
+  border-radius: 12px;
+  padding: 0 12px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgb(0 70 145 / 7%);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.inputWrap:focus-within {
+  border-color: #0977db;
+  box-shadow: 0 0 0 3px rgb(9 119 219 / 14%);
+}
+
+.inputWrap > svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  color: #116bc8;
+}
+
+.inputWrap input,
+.inputWrap select,
+.inputWrap textarea {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #273448;
+  font: inherit;
+  font-size: 15px;
+}
+
+.inputWrap input::placeholder,
+.inputWrap textarea::placeholder {
+  color: #9aaabd;
+  opacity: 1;
+}
+
+.textareaWrap {
+  align-items: flex-start;
+  padding-top: 8px;
+}
+
+.textareaWrap > svg {
+  margin-top: 2px;
+}
+
+.inputWrap textarea {
+  min-height: 40px;
+  resize: vertical;
+}
+
+.characterCount {
+  align-self: flex-end;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.privacyAgreement {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #36445a;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.privacyAgreement input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  accent-color: #096bd0;
+}
+
+.privacyAgreement a {
+  color: #096bd0;
+  text-decoration: underline;
+}
+
+.submitButton {
+  display: flex;
+  flex: 0 0 auto;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(105deg, #096bd0, #052c68);
+  color: white;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: filter 150ms ease, transform 150ms ease;
+}
+
+.submitButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+@media (max-width: 760px) {
+  .backdrop {
+    padding: 12px;
+  }
+
+  .dialog {
+    grid-template-columns: 1fr;
+    height: auto;
+    max-height: 94vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    border-radius: 18px;
+  }
+
+  .promotion,
+  .formPanel {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .promotion {
+    position: static;
+    height: auto;
+    padding: 0;
+  }
+
+  .desktopPromoImage {
+    display: none;
+  }
+
+  .mobilePromoImage {
+    display: block;
+    width: min(100%, 520px);
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  .formPanel {
+    overflow: visible;
+    padding: 28px 20px 20px;
+  }
+
+  .form {
+    gap: 12px;
+  }
+
+  .closeButton {
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (min-width: 761px) and (max-height: 700px) {
+  .closeButton {
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border-width: 2px;
+  }
+
+  .formPanel {
+    padding: 58px 24px;
+  }
+
+  .form {
+    gap: 8px;
+  }
+
+  .field {
+    gap: 4px;
+  }
+
+  .field label {
+    font-size: 11px;
+  }
+
+  .inputWrap {
+    min-height: 40px;
+    padding: 0 12px;
+  }
+
+  .textareaWrap {
+    padding-top: 8px;
+  }
+
+  .inputWrap textarea {
+    min-height: 40px;
+  }
+
+  .submitButton {
+    min-height: 46px;
+  }
+}
+
+@media (min-width: 761px) and (max-height: 520px) {
+  .formPanel {
+    padding: 58px 18px;
+  }
+
+  .form {
+    gap: 4px;
+  }
+
+  .field {
+    gap: 2px;
+  }
+
+  .field label {
+    font-size: 10px;
+  }
+
+  .inputWrap {
+    min-height: 32px;
+    padding: 0 10px;
+  }
+
+  .inputWrap > svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .textareaWrap {
+    padding-top: 6px;
+  }
+
+  .inputWrap textarea {
+    min-height: 32px;
+  }
+
+  .submitButton {
+    min-height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .closeButton,
+  .inputWrap,
+  .submitButton {
+    transition: none;
+  }
+}

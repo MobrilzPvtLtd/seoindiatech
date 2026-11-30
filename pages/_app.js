@@ -6,6 +6,7 @@ import '@/styles/globals.css'
 import Head from 'next/head'
 import { MotionConfig } from 'framer-motion'
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google'
+import WelcomeOfferModal from '@/component/common/WelcomeOfferModal'
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: '--font-plus-jakarta',
@@ -56,6 +57,7 @@ export default function App({ Component, pageProps }) {
           <AnalyticsProvider>
             <Layout>
               <Component {...pageProps} />
+              <WelcomeOfferModal />
             </Layout>
           </AnalyticsProvider>
         </MotionConfig>
