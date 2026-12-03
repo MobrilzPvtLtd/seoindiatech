@@ -4,6 +4,8 @@ import { Send } from 'lucide-react'
 import { toast, ToastContainer } from 'react-toastify'
 import ReCAPTCHA from 'react-google-recaptcha'
 import { useFormTracking } from '@/hooks/useFormTracking'
+import FormSourceFields from '@/component/common/FormSourceFields'
+import { withFormSource } from '@/utils/formSource'
 
 const HeroContactForm = () => {
   const [formState, setFormState] = useState({
@@ -49,7 +51,7 @@ const HeroContactForm = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formState),
+        body: JSON.stringify(withFormSource(formState, 'hero_contact_form')),
       })
 
       if (!response.ok) {
@@ -87,6 +89,7 @@ const HeroContactForm = () => {
         </div>
 
         <form className="space-y-3 flex-1 flex flex-col" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+          <FormSourceFields formName="hero_contact_form" />
           <input
             id="fullName"
             type="text"

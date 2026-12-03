@@ -10,6 +10,8 @@ import {
 import { toast, ToastContainer } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
 import { useFormTracking } from '@/hooks/useFormTracking'
+import FormSourceFields from '@/component/common/FormSourceFields'
+import { withFormSource } from '@/utils/formSource'
 import Image from 'next/image'
 import styles from './WelcomeOfferModal.module.css'
 
@@ -90,7 +92,7 @@ export default function WelcomeOfferModal() {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify(withFormSource(form, 'welcome_offer_contact_form')),
       })
 
       if (!response.ok) throw new Error('Form submission failed')
@@ -150,6 +152,7 @@ export default function WelcomeOfferModal() {
 
         <div className={styles.formPanel}>
           <form className={styles.form} action="/api/submit-form" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+            <FormSourceFields formName="welcome_offer_contact_form" />
             <div className={styles.field}>
               <label htmlFor="welcome-full-name">Full name <span>*</span></label>
               <div className={styles.inputWrap}>

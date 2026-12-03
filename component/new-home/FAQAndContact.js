@@ -7,6 +7,8 @@ import VisibleFaq from '@/component/common/VisibleFaq'
 import SectionHeader from '@/component/ui/SectionHeader'
 import { PAGE_FAQS } from '@/utils/pageFaqs'
 import { useFormTracking } from '@/hooks/useFormTracking'
+import FormSourceFields from '@/component/common/FormSourceFields'
+import { withFormSource } from '@/utils/formSource'
 
 const ReCAPTCHA = dynamic(() => import('react-google-recaptcha'), { ssr: false })
 
@@ -57,7 +59,7 @@ const FAQAndContact = () => {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify(withFormSource(form, 'faq_contact_form')),
       })
       if (!response.ok) throw new Error('Form submission failed')
       await response.json()
@@ -130,6 +132,7 @@ const FAQAndContact = () => {
               </header>
 
               <form className="space-y-3" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+                <FormSourceFields formName="faq_contact_form" />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {fields.filter((f) => f.half).map((f) => (
                     <div key={f.name} className="space-y-1">

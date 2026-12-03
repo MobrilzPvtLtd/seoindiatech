@@ -12,6 +12,8 @@ import {
 import { toast, ToastContainer } from 'react-toastify'
 import ReCAPTCHA from "react-google-recaptcha";
 import { useFormTracking } from '@/hooks/useFormTracking'
+import FormSourceFields from '@/component/common/FormSourceFields'
+import { withFormSource } from '@/utils/formSource'
 
 const Form = () => {
   const [form, setForm] = useState({
@@ -61,7 +63,7 @@ const Form = () => {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ data: form }),
+        body: JSON.stringify({ data: withFormSource(form, 'seo_service_form') }),
       })
       if (!response.ok) throw new Error('Submission failed')
       trackSubmitSuccess()
@@ -187,6 +189,7 @@ const Form = () => {
             onSubmit={handleSubmit}
             onFocus={onFormInteraction}
           >
+            <FormSourceFields formName="seo_service_form" />
             <div className="space-y-5">
               <div>
                 <label

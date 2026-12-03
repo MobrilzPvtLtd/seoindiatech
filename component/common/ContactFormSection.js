@@ -7,6 +7,8 @@ import Link from 'next/link'
 import PageSection from '@/component/ui/PageSection'
 import SectionHeader from '@/component/ui/SectionHeader'
 import { useFormTracking } from '@/hooks/useFormTracking'
+import FormSourceFields from '@/component/common/FormSourceFields'
+import { withFormSource } from '@/utils/formSource'
 
 const inputClass =
   'w-full rounded-xl border border-border bg-white p-3 text-body focus:outline-none focus:ring-2 focus:ring-primary/40 dark:bg-card dark:text-heading'
@@ -52,7 +54,7 @@ export default function ContactFormSection({ title, description, industries }) {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ data: form }),
+        body: JSON.stringify({ data: withFormSource(form, 'contact_form_section') }),
       })
       if (!response.ok) throw new Error('Submission failed')
       trackSubmitSuccess()
@@ -119,6 +121,7 @@ export default function ContactFormSection({ title, description, industries }) {
         </div>
 
         <form className="flex flex-col justify-between space-y-5 rounded-2xl border border-border bg-background p-6 sm:p-8" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+          <FormSourceFields formName="contact_form_section" />
           <div className="space-y-5">
             {[
               { id: 'contact-email', label: 'Email', name: 'email', type: 'email', placeholder: 'your@email.com', required: true },

@@ -1,8 +1,10 @@
+import { useEffect } from 'react'
 import Layout from '@/component/layout/Layout'
 import AnalyticsProvider from '@/component/tracking/AnalyticsProvider'
 import DeferredGtm from '@/component/tracking/DeferredGtm'
 import { ThemeProvider } from '@/context/ThemeContext'
 import '@/styles/globals.css'
+import { rememberLandingSource } from '@/utils/formSource'
 import Head from 'next/head'
 import { MotionConfig } from 'framer-motion'
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google'
@@ -25,6 +27,10 @@ const inter = Inter({
 })
 
 export default function App({ Component, pageProps }) {
+  useEffect(() => {
+    rememberLandingSource()
+  }, [])
+
   return (
     <div className={`${plusJakarta.variable} ${inter.variable} antialiased min-h-screen w-full max-w-full`}>
       <Head>

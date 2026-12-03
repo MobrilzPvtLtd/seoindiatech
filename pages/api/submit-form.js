@@ -2,6 +2,38 @@ import { sendContactFormEmail } from "../../utils/sendEmail";
 import fs from "fs";
 import path from "path";
 
+function headerValue(req, name) {
+  const value = req.headers[name]
+  if (Array.isArray(value)) return value[0] || ''
+  return typeof value === 'string' ? value : ''
+}
+
+function firstForwardedIp(forwardedFor) {
+  return forwardedFor.split(',')[0].trim()
+}
+
+function collectRequestMeta(req) {
+  const cfCountry = headerValue(req, 'cf-ipcountry')
+  const forwardedFor = headerValue(req, 'x-forwarded-for')
+
+  return {
+    ip:
+      headerValue(req, 'cf-connecting-ip') ||
+      headerValue(req, 'x-nf-client-connection-ip') ||
+      firstForwardedIp(forwardedFor),
+    country: cfCountry || headerValue(req, 'x-country'),
+    city: headerValue(req, 'cf-ipcity'),
+    region: headerValue(req, 'cf-region'),
+    forwardedFor,
+    cfRay: headerValue(req, 'cf-ray'),
+    userAgent: headerValue(req, 'user-agent'),
+    acceptLanguage: headerValue(req, 'accept-language'),
+    httpReferer: headerValue(req, 'referer'),
+    origin: headerValue(req, 'origin'),
+    requestId: headerValue(req, 'x-nf-request-id'),
+  }
+}
+
 function saveSubmissionLocally(body) {
   try {
     const dir = path.join(process.cwd(), "submissions");
@@ -27,8 +59,15 @@ export default async function handler(req, res) {
     const reqBody = req.body;
     console.log("Request body:", reqBody);
 
-    // Normalize: some forms send { data: formFields } and some send flat fields
-    const body = reqBody.data || reqBody;
+    // Normalize: some forms send { data: formFields } and some send flat fields.
+    // Request headers are authoritative. A client-supplied requestMeta is replaced.
+    const body =
+      reqBody && typeof reqBody === 'object' && reqBody.data && typeof reqBody.data === 'object'
+        ? reqBody.data
+        : reqBody && typeof reqBody === 'object'
+          ? reqBody
+          : {}
+    body.requestMeta = collectRequestMeta(req)
 
     // Always save locally
     saveSubmissionLocally(body);

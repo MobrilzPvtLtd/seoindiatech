@@ -50,6 +50,8 @@ const nextConfig = {
 
     minimumCacheTTL: 31536000,
 
+    qualities: [55, 70, 75, 85, 90, 92, 100],
+
     remotePatterns: [
 
       { hostname: 'www.digitalyzeit.com' },
