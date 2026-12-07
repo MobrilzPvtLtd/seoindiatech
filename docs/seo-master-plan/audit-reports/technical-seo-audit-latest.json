@@ -202,7 +202,7 @@
       "url": "robots.txt",
       "issue": "_next not explicitly disallowed",
       "severity": "LOW",
-      "recommendation": "Optional — Google generally handles static assets",
+      "recommendation": "Optional - Google generally handles static assets",
       "status": "OPEN"
     }
   ],

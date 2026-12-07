@@ -268,14 +268,14 @@ async function pagespeed(url, strategy = 'mobile') {
   }
 }
 
-console.log('Live production validation —', BASE)
+console.log('Live production validation -', BASE)
 console.log('Started:', new Date().toISOString())
 
 const pages = []
 for (const path of PRIORITY_URLS) {
   const result = await validatePage(path)
   pages.push(result)
-  console.log(`${path}: ${result.status}${result.issues.length ? ' — ' + result.issues.join('; ') : ' OK'}`)
+  console.log(`${path}: ${result.status}${result.issues.length ? ' - ' + result.issues.join('; ') : ' OK'}`)
 }
 
 const redirects = []
@@ -286,10 +286,10 @@ for (const test of REDIRECT_TESTS) {
 }
 
 const sitemap = await validateSitemap()
-console.log(`sitemap: ${sitemap.count} URLs${sitemap.issues.length ? ' — ' + sitemap.issues.join('; ') : ' OK'}`)
+console.log(`sitemap: ${sitemap.count} URLs${sitemap.issues.length ? ' - ' + sitemap.issues.join('; ') : ' OK'}`)
 
 const robots = await validateRobots()
-console.log(`robots: ${robots.status}${robots.issues.length ? ' — ' + robots.issues.join('; ') : ' OK'}`)
+console.log(`robots: ${robots.status}${robots.issues.length ? ' - ' + robots.issues.join('; ') : ' OK'}`)
 
 const sitemapSample = await sampleSitemapUrls(sitemap.locs || [], 25)
 const sitemapFailures = sitemapSample.filter((r) => !r.ok)

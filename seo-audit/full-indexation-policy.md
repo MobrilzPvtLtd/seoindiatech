@@ -9,14 +9,14 @@
 |-------|-------|---------|--------|
 | Core, services, solutions, industries, cities, blogs | **115** | Yes | `index, follow` |
 | `/new`, `/old` | 2 | No | `noindex` + redirect to `/` |
-| `/api/*` | — | No | `Disallow` in robots.txt |
-| `/404` | — | No | `noindex` (correct) |
+| `/api/*` | - | No | `Disallow` in robots.txt |
+| `/404` | - | No | `noindex` (correct) |
 
 ## Technical controls (no indexation harm)
 
 - **Sitemap:** 115 URLs, no `<changefreq>` / `<priority>` noise; optional `lastmod` only when content was edited
 - **Canonical:** `https://www.seoindiatech.com` + path (no trailing slash on paths; homepage without trailing slash)
-- **Hold wave:** Not active — do **not** set `SITEMAP_PUBLISH_MODE=indexed_waves` unless you intentionally reduce the sitemap
+- **Hold wave:** Not active - do **not** set `SITEMAP_PUBLISH_MODE=indexed_waves` unless you intentionally reduce the sitemap
 - **llms.txt:** Same 115 URLs + machine resources (118 links total)
 
 ## Verify after deploy

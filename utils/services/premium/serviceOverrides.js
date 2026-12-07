@@ -67,7 +67,7 @@ export const localSeoPremium = {
         slug: 'gbp-optimization',
         href: '/services/gbp-optimization',
         description:
-          'Google Business Profile optimization is a focused component of Local SEO—we manage categories, reviews, posts, and Q&A to improve map pack visibility and profile conversions.',
+          'Google Business Profile optimization is a focused component of Local SEO-we manage categories, reviews, posts, and Q&A to improve map pack visibility and profile conversions.',
         ctaLabel: 'Explore Google Business Profile Optimization',
       },
       {
@@ -82,7 +82,7 @@ export const localSeoPremium = {
         slug: 'ai-seo',
         href: '/services/ai-seo',
         description:
-          'Search is shifting from ten blue links to AI-generated answers—our AI SEO optimization work keeps your content visible through that change.',
+          'Search is shifting from ten blue links to AI-generated answers-our AI SEO optimization work keeps your content visible through that change.',
       },
       {
         title: 'Small Business SEO',
@@ -96,7 +96,7 @@ export const localSeoPremium = {
         slug: 'e-commerce-seo',
         href: '/services/e-commerce-seo',
         description:
-          'Product and category page optimization for WooCommerce and online stores—from organic e-commerce SEO basics to advanced tactics.',
+          'Product and category page optimization for WooCommerce and online stores-from organic e-commerce SEO basics to advanced tactics.',
       },
       {
         title: 'International SEO',
@@ -113,7 +113,7 @@ export const localSeoPremium = {
         href: '/services/gbp-optimization',
         title: 'Google Business Profile optimization',
         description:
-          'Focused profile work—categories, reviews, posts, and Q&A—as part of your broader Local SEO and map pack strategy.',
+          'Focused profile work-categories, reviews, posts, and Q&A-as part of your broader Local SEO and map pack strategy.',
       },
     ],
   },
@@ -438,7 +438,7 @@ export const technicalSeoPremium = {
     h1: 'Technical SEO Services That Fix What Blocks Rankings',
     paragraphs: [
       'Technical SEO is the foundation every other SEO program depends on. If crawlers cannot access your pages, if Core Web Vitals fail, or if duplicate URLs dilute authority, content and links will not deliver reliable growth.',
-      'SEO India Tech provides technical SEO services in India for marketing sites, e-commerce stores, and multi-location brands—prioritising fixes that unblock indexation, speed, and structured data before scaling content or link building.',
+      'SEO India Tech provides technical SEO services in India for marketing sites, e-commerce stores, and multi-location brands-prioritising fixes that unblock indexation, speed, and structured data before scaling content or link building.',
     ],
     backgroundImage: '/images/blog/technical-seo-checklist-enterprise-websites-hero.svg',
     backgroundImageMobile: '/images/hero-mobile.webp',
@@ -446,7 +446,7 @@ export const technicalSeoPremium = {
   answerFirst: {
     question: 'What Is Technical SEO and Who Needs It?',
     answer:
-      'Technical SEO is the work that makes your site crawlable, indexable, fast, and structurally clear to search engines—it fixes the foundation before content and links can perform reliably. Businesses with marketing sites, e-commerce catalogs, multi-location brands, migrations, or stalled rankings need technical SEO when indexation drops, Core Web Vitals fail, or analytics cannot trust crawl data.',
+      'Technical SEO is the work that makes your site crawlable, indexable, fast, and structurally clear to search engines-it fixes the foundation before content and links can perform reliably. Businesses with marketing sites, e-commerce catalogs, multi-location brands, migrations, or stalled rankings need technical SEO when indexation drops, Core Web Vitals fail, or analytics cannot trust crawl data.',
     takeaways: [
       'Sites with crawl errors, redirect issues, or thin indexation',
       'E-commerce and enterprise sites with large template sets',
@@ -460,7 +460,7 @@ export const technicalSeoPremium = {
     badge: 'Key Takeaways',
     title: 'What Businesses Should Know About Technical SEO',
     items: [
-      'Crawl and indexation issues often hide behind good-looking designs—audits surface what Google actually sees.',
+      'Crawl and indexation issues often hide behind good-looking designs-audits surface what Google actually sees.',
       'Core Web Vitals affect both rankings and conversions; technical SEO and UX work together.',
       'Canonical tags, redirects, and URL parameters must be managed to avoid duplicate content.',
       'Schema and structured data help search engines understand services, products, and FAQs.',
@@ -489,7 +489,7 @@ export const internationalSeoPremium = {
     h1: 'International SEO for Indian Businesses Going Global',
     paragraphs: [
       'International SEO helps Indian brands rank in overseas markets where buyers search for products and services. We build hreflang-ready site structures, country-specific keyword plans, and technical foundations so each market can be discovered independently.',
-      'SEO India Tech acts as an SEO firm in India for global businesses—aligning content, technical SEO, and reporting across regions without duplicating doorway pages or thin geo clones.',
+      'SEO India Tech acts as an SEO firm in India for global businesses-aligning content, technical SEO, and reporting across regions without duplicating doorway pages or thin geo clones.',
     ],
     backgroundImage: '/images/services/heroes/e-commerce-seo.svg',
     backgroundImageMobile: '/images/hero-mobile.webp',
@@ -498,7 +498,7 @@ export const internationalSeoPremium = {
     badge: 'Key Takeaways',
     title: 'What Businesses Should Know About International SEO',
     items: [
-      'Each target country needs distinct keyword research—not translated copies of Indian pages.',
+      'Each target country needs distinct keyword research-not translated copies of Indian pages.',
       'Hreflang and URL structure prevent cross-market cannibalization in Google.',
       'Technical health (speed, crawl, indexation) must be solid before scaling internationally.',
       'Local backlinks and trust signals vary by market; strategy should adapt per region.',
@@ -508,10 +508,10 @@ export const internationalSeoPremium = {
   answerFirst: {
     question: 'What Is International SEO and Who Needs It?',
     answer:
-      'International SEO helps businesses rank in target countries and languages—not just in their home market. SEO India Tech builds hreflang-ready site structures, country-specific keyword plans, and technical foundations so each market can be discovered independently without thin doorway pages or duplicated geo clones.',
+      'International SEO helps businesses rank in target countries and languages-not just in their home market. SEO India Tech builds hreflang-ready site structures, country-specific keyword plans, and technical foundations so each market can be discovered independently without thin doorway pages or duplicated geo clones.',
     takeaways: [
       'Indian exporters and brands targeting USA, UK, Europe, and other export markets',
-      'Businesses needing distinct keyword research per country—not translated copies of domestic pages',
+      'Businesses needing distinct keyword research per country-not translated copies of domestic pages',
       'Sites scaling globally with hreflang, URL structure, and reporting separated by country or language',
     ],
   },
@@ -530,7 +530,7 @@ export const internationalSeoPremium = {
         href: '/blog/local-vs-national-vs-international-seo',
         title: 'Local vs national vs international SEO',
         description:
-          'How local, national, and international SEO differ—and when each program applies to your growth goals.',
+          'How local, national, and international SEO differ-and when each program applies to your growth goals.',
       },
     ],
   },

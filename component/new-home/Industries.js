@@ -53,7 +53,7 @@ const Industries = () => {
 
           <p className="mt-5 text-base md:text-lg leading-relaxed text-muted max-w-2xl mx-auto">
             Specialized SEO programs tailored to healthcare, home services, food &amp; health, and
-            professional sectors — including{' '}
+            professional sectors - including{' '}
             <Link href="/industries/wineries-seo" className="font-semibold text-primary hover:underline">
               SEO for Wineries
             </Link>

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 13A — Top 5 industry opportunity audit (audit only)
+ * Phase 13A - Top 5 industry opportunity audit (audit only)
  */
 import { writeFileSync } from 'fs'
 import { join, dirname } from 'path'

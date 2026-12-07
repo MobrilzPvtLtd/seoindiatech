@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 10A — International SEO live audit (audit only)
+ * Phase 10A - International SEO live audit (audit only)
  */
 import { writeFileSync } from 'fs'
 import { join, dirname } from 'path'

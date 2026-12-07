@@ -1,8 +1,8 @@
-# Phase 7b — Technical SEO Page Implementation Report
+# Phase 7b - Technical SEO Page Implementation Report
 
 **Date:** 2026-08-12  
 **URL:** https://www.seoindiatech.com/services/technical-seo  
-**Scope:** Phase 7A approved tightening only — no title/H1/meta repositioning
+**Scope:** Phase 7A approved tightening only - no title/H1/meta repositioning
 
 ---
 
@@ -28,7 +28,7 @@
 |------------------------|------------------|
 | H2: What is Technical SEO? (`answerFirst`) | **Removed** |
 | H2: What is Technical SEO and who needs it? (`whySeoMatters.geoAnswer`) | **Removed** |
-| — | H2: **What Is Technical SEO and Who Needs It?** (single `answerFirst` block) |
+| - | H2: **What Is Technical SEO and Who Needs It?** (single `answerFirst` block) |
 
 The `whySeoMatters.geoAnswer` block is suppressed via `suppressGeoAnswer: true` (same pattern as Phase 6B SEO hub).
 
@@ -51,7 +51,7 @@ Consolidated answer covers definition, who needs technical SEO, and three takeaw
 | **Title** | Technical SEO Checklist for Enterprise Websites |
 | **Confirmed URL** | `/blog/technical-seo-checklist-enterprise-websites` |
 
-URL verified in sitemap and blog catalog — not invented.
+URL verified in sitemap and blog catalog - not invented.
 
 ---
 
@@ -70,7 +70,7 @@ Also added to `SERVICE_BLOG_SLUGS['technical-seo']` for matrix-driven link graph
 | | Before | After |
 |---|--------|-------|
 | **Source** | `getServiceFaqs()` generic templates + merge | `PAGE_FAQS.technicalSeo` |
-| **Visible FAQ** | `content.faq.items` from builder | Same path — now `PAGE_FAQS.technicalSeo` |
+| **Visible FAQ** | `content.faq.items` from builder | Same path - now `PAGE_FAQS.technicalSeo` |
 | **JSON-LD FAQPage** | `PremiumServiceSchema` → `content.faq.items` | Same array |
 | **Hard-coded duplicate FAQ** | None (but generic templates) | Removed dependency on generics for this slug |
 
@@ -96,7 +96,7 @@ PremiumServiceSchema (FAQPage JSON-LD)
 
 ## 8. FAQ Schema Count
 
-**8** — matches visible; single FAQPage block
+**8** - matches visible; single FAQPage block
 
 Questions (from `PAGE_FAQS.technicalSeo`):
 
@@ -120,7 +120,7 @@ Questions (from `PAGE_FAQS.technicalSeo`):
 | BreadcrumbList | Preserved |
 | WebPage | Preserved |
 | Service | Preserved (`serviceType: Technical SEO`) |
-| FAQPage | Updated content — 8 technical-specific Q&As from `PAGE_FAQS.technicalSeo` |
+| FAQPage | Updated content - 8 technical-specific Q&As from `PAGE_FAQS.technicalSeo` |
 | HowTo | Preserved (9 steps) |
 
 No fake ratings/reviews added. Single FAQPage block.
@@ -130,9 +130,9 @@ No fake ratings/reviews added. Single FAQPage block.
 ## 10. Build Result
 
 ```
-npm run build — PASSED
+npm run build - PASSED
 120 pages generated
-Sitemap validation — 115 URLs passed
+Sitemap validation - 115 URLs passed
 ```
 
 ---
@@ -157,7 +157,7 @@ Sitemap validation — 115 URLs passed
 | Single FAQPage schema | ✅ |
 | Service schema valid | ✅ |
 
-### Production (`scripts/audit-technical-seo-live.mjs` — validated 2026-08-12)
+### Production (`scripts/audit-technical-seo-live.mjs` - validated 2026-08-12)
 
 | Check | Result |
 |-------|--------|
@@ -180,9 +180,9 @@ Sitemap validation — 115 URLs passed
 
 ## 12. Remaining Issues
 
-1. **Generic template sections** still present (editorial local/AI blocks) — Phase 7A P1; intentionally not rewritten in 7b.
-2. **Title includes “Technical SEO Company”** — preserved per scope; optional future tighten.
-3. **Homepage FAQ** — 12 schema vs 13 source (separate track).
+1. **Generic template sections** still present (editorial local/AI blocks) - Phase 7A P1; intentionally not rewritten in 7b.
+2. **Title includes “Technical SEO Company”** - preserved per scope; optional future tighten.
+3. **Homepage FAQ** - 12 schema vs 13 source (separate track).
 
 ---
 

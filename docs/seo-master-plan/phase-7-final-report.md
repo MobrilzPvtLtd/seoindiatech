@@ -1,7 +1,7 @@
-# Phase 7 Final Report — Advanced Technical SEO
+# Phase 7 Final Report - Advanced Technical SEO
 
 **Date:** 2026-07-30  
-**Status:** Complete — Phase 8 not started (awaiting approval)
+**Status:** Complete - Phase 8 not started (awaiting approval)
 
 ---
 
@@ -23,7 +23,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 | LCP | Hero preload excluded mobile (`media` query) |
 | 404 | Default Next.js page without custom recovery |
 | Orphans | 46 URLs with zero Excel matrix inbound links |
-| hreflang | Not applicable — correctly absent |
+| hreflang | Not applicable - correctly absent |
 | robots.txt | Solid; optional `_next` disallow open |
 
 ---
@@ -32,7 +32,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 
 | Issue | Status |
 |-------|--------|
-| None identified | — |
+| None identified | - |
 
 **0 CRITICAL** open issues after audit.
 
@@ -42,7 +42,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 
 | Issue | Count | Status |
 |-------|-------|--------|
-| Matrix orphan pages (no inbound internal links in Excel matrix) | 46 | **OPEN** — recommend gradual linking via Phase 2 matrix |
+| Matrix orphan pages (no inbound internal links in Excel matrix) | 46 | **OPEN** - recommend gradual linking via Phase 2 matrix |
 | Apex → www canonical consolidation | 1 | **FIXED** (netlify.toml) |
 | Invalid SearchAction schema | 1 | **FIXED** |
 | Mobile LCP preload gap | 1 | **FIXED** |
@@ -68,7 +68,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 | Item | Reason |
 |------|--------|
 | noindex on low-value pages | Requires approval per Phase 7 rules |
-| Remove `/services/pay-per-click` page file | URL change scope — redirect sufficient |
+| Remove `/services/pay-per-click` page file | URL change scope - redirect sufficient |
 | hreflang tags | No multilingual URL variants exist |
 | Mass orphan linking (46 pages) | Matrix merge already in Phase 2; incremental linking recommended |
 | `_next` robots disallow | Low priority; Google handles assets |
@@ -85,7 +85,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 | `/api/` blocked | PASS |
 | Missing Excel blog excluded | PASS |
 | Unexpected noindex on live templates | None |
-| Soft 404 risk | Mitigated — SSG `fallback: false` / `notFound: true` |
+| Soft 404 risk | Mitigated - SSG `fallback: false` / `notFound: true` |
 | 404 branches with noindex | PASS on dynamic invalid states |
 
 ---
@@ -98,7 +98,7 @@ Phase 7 audited **113 live URLs** for technical SEO, crawlability, indexation, p
 | No duplicates | PASS |
 | No 3xx/4xx URLs | PASS |
 | Dynamic generation | `pages/sitemap.xml.js` |
-| lastmod | **FIXED** — blogs only with real dates |
+| lastmod | **FIXED** - blogs only with real dates |
 | Validation | `npm run check-sitemap` passes |
 
 ---
@@ -151,7 +151,7 @@ See [`url-normalization.md`](./url-normalization.md).
 
 Blogs remain discoverable via `/blog` index (crawl depth **2**). City pages linked from footer (depth **1**).
 
-**Recommendation:** Continue Phase 2 contextual linking — do not rely on sitemap alone. Priority orphans:
+**Recommendation:** Continue Phase 2 contextual linking - do not rely on sitemap alone. Priority orphans:
 
 - `/blog/chatgpt-seo-ai-search-organic-traffic`
 - `/blog/content-marketing-strategy-qualified-leads`
@@ -186,7 +186,7 @@ Full list: [`technical-seo-audit.md`](./technical-seo-audit.md)
 | **TTFB** | Netlify + SSG | Monitor |
 | **Fonts** | next/font swap, 2 families, 4 weights | PASS |
 
-**Do not optimize for Lighthouse score alone** — verify in Search Console CWV report post-deploy.
+**Do not optimize for Lighthouse score alone** - verify in Search Console CWV report post-deploy.
 
 ---
 
@@ -196,8 +196,8 @@ Full list: [`technical-seo-audit.md`](./technical-seo-audit.md)
 |-------|--------|
 | Primary templates | SSG (`getStaticProps` / static pages) |
 | Title, H1, canonical in HTML | PASS (SeoHead) |
-| Below-fold `dynamic()` imports | Industry/service sections — acceptable |
-| Client-only navigation | Next.js `<Link>` — crawlable |
+| Below-fold `dynamic()` imports | Industry/service sections - acceptable |
+| Client-only navigation | Next.js `<Link>` - crawlable |
 | GTM | Deferred until interaction/10s |
 
 ---
@@ -218,8 +218,8 @@ Full list: [`technical-seo-audit.md`](./technical-seo-audit.md)
 
 | Type | Status |
 |------|--------|
-| Organization | PASS — no fake `aggregateRating` |
-| WebSite | **FIXED** — removed invalid SearchAction |
+| Organization | PASS - no fake `aggregateRating` |
+| WebSite | **FIXED** - removed invalid SearchAction |
 | BreadcrumbList | Premium service/industry/solution |
 | Article | Blog posts |
 | FAQPage | Where FAQs exist |
@@ -245,7 +245,7 @@ Full list: [`technical-seo-audit.md`](./technical-seo-audit.md)
 |-------|--------|
 | `lang="en"` on `<html>` | PASS |
 | Image ALT | Generally present on heroes |
-| Form labels | Contact forms — verify in UI QA |
+| Form labels | Contact forms - verify in UI QA |
 | Link vs button | Nav uses `<Link>` / `<a>` |
 | Heading hierarchy | `npm run check-headings` available |
 
@@ -312,7 +312,7 @@ npm run seo:validate-llm     # PASS
 - [x] Robots valid
 - [x] Schema valid (SearchAction removed)
 - [x] Custom 404 with noindex
-- [ ] CrUX verification (post-deploy — manual)
+- [ ] CrUX verification (post-deploy - manual)
 
 ---
 

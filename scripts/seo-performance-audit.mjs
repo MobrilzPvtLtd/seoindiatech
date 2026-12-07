@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * SEO performance audit — static on-page + sitemap analysis per URL.
+ * SEO performance audit - static on-page + sitemap analysis per URL.
  * Does NOT access GSC/GA4 APIs. Run: npm run seo:performance-audit
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'fs'
@@ -79,7 +79,7 @@ for (const r of rows) {
   byType[r.page_type] = (byType[r.page_type] || 0) + 1
 }
 
-const md = `# SEO Performance Audit — Landing Page Report Structure
+const md = `# SEO Performance Audit - Landing Page Report Structure
 
 **Generated:** ${new Date().toISOString().slice(0, 10)}  
 **URLs audited:** ${rows.length}  
@@ -95,8 +95,8 @@ ${Object.entries(byType).sort().map(([k, v]) => `| ${k} | ${v} |`).join('\n')}
 
 | Column | Source |
 |--------|--------|
-| clicks, impressions, CTR, avg_position | Google Search Console — **GSC_REQUIRED** |
-| organic_sessions, conversions | GA4 via GTM — **GA4_REQUIRED** |
+| clicks, impressions, CTR, avg_position | Google Search Console - **GSC_REQUIRED** |
+| organic_sessions, conversions | GA4 via GTM - **GA4_REQUIRED** |
 
 ## Landing Pages
 
@@ -106,7 +106,7 @@ ${rows.map((r) => `| ${r.url} | ${r.page_type} | ${r.primary_topic} | ${r.title.
 
 ## Notes
 
-- Populate GSC/GA4 columns from external dashboards — do not invent values.
+- Populate GSC/GA4 columns from external dashboards - do not invent values.
 - Pages without registry title use dynamic SEO from page components.
 - Run \`npm run seo:audit-technical\` for crawl/schema/canonical issues.
 `

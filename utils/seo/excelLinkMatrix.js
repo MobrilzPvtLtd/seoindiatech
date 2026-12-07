@@ -1,6 +1,6 @@
 /**
  * Excel internal-linking matrix (parsed from SEO master plan).
- * Strategic reference only — page context and link limits govern actual implementation.
+ * Strategic reference only - page context and link limits govern actual implementation.
  */
 import { matrixRows, pageMasterRows } from './excelLinkMatrixData.js'
 

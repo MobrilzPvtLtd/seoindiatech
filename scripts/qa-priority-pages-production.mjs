@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Post-deploy production QA — migration + 24 priority industry pages.
+ * Post-deploy production QA - migration + 24 priority industry pages.
  */
 import { writeFileSync } from 'fs'
 import { join, dirname } from 'path'

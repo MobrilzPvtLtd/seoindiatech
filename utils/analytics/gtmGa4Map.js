@@ -6,7 +6,7 @@
 
 export const GTM_CONTAINER_ID = 'GTM-5TS8QJRM'
 
-/** Default GA4 property — override with NEXT_PUBLIC_GA4_MEASUREMENT_ID in production env. */
+/** Default GA4 property - override with NEXT_PUBLIC_GA4_MEASUREMENT_ID in production env. */
 export const GA4_MEASUREMENT_ID = 'G-VMZHW0JYVN'
 
 /** @type {{ dataLayerEvent: string, ga4EventName: string, isConversion: boolean, parameters: string[] }[]} */

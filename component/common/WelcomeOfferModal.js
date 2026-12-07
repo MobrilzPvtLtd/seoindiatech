@@ -11,7 +11,9 @@ import { toast, ToastContainer } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import ContactRecaptcha from '@/component/common/ContactRecaptcha'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 import Image from 'next/image'
 import styles from './WelcomeOfferModal.module.css'
 
@@ -21,6 +23,7 @@ export default function WelcomeOfferModal() {
   const [isOpen, setIsOpen] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [privacyAgreed, setPrivacyAgreed] = useState(false)
+  const [recaptcha, setRecaptcha] = useState(null)
   const [form, setForm] = useState({
     fullName: '',
     email: '',
@@ -81,7 +84,8 @@ export default function WelcomeOfferModal() {
     form.email.trim() !== '' &&
     form.phone.trim() !== '' &&
     form.message.trim() !== '' &&
-    privacyAgreed
+    privacyAgreed &&
+    recaptcha !== null
   )
 
   const handleSubmit = async (event) => {
@@ -92,19 +96,27 @@ export default function WelcomeOfferModal() {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(withFormSource(form, 'welcome_offer_contact_form')),
+        body: JSON.stringify(
+          buildContactSubmitBody(event, form, 'welcome_offer_contact_form', recaptcha)
+        ),
       })
 
-      if (!response.ok) throw new Error('Form submission failed')
+      if (!response.ok) {
+        const payload = await response.json().catch(() => ({}))
+        throw new Error(payload.message || 'Form submission failed')
+      }
 
       await response.json()
       trackSubmitSuccess()
       toast.success('Message Sent Successfully!', { containerId: toastContainerId })
       setForm({ fullName: '', email: '', phone: '', message: '' })
       setPrivacyAgreed(false)
-    } catch {
+      setRecaptcha(null)
+    } catch (error) {
       trackSubmitError()
-      toast.error('Something went wrong. Please try again.', { containerId: toastContainerId })
+      toast.error(error.message || 'Something went wrong. Please try again.', {
+        containerId: toastContainerId,
+      })
     } finally {
       setIsSubmitting(false)
     }
@@ -152,6 +164,7 @@ export default function WelcomeOfferModal() {
 
         <div className={styles.formPanel}>
           <form className={styles.form} action="/api/submit-form" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+            <FormHoneypot />
             <FormSourceFields formName="welcome_offer_contact_form" />
             <div className={styles.field}>
               <label htmlFor="welcome-full-name">Full name <span>*</span></label>
@@ -233,6 +246,8 @@ export default function WelcomeOfferModal() {
                 I agree to the <a href="/privacy-policy">Privacy Policy</a>
               </span>
             </label>
+
+            <ContactRecaptcha onChange={setRecaptcha} />
 
             <button className={styles.submitButton} type="submit" disabled={!isFormValid() || isSubmitting}>
               {isSubmitting ? 'Sending...' : 'Get My Offer'}

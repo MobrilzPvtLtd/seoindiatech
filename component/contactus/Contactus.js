@@ -1,11 +1,12 @@
 import React, { useState } from 'react'
 import { Phone, Mail, Send, MapPin, Clock } from 'lucide-react'
 import { toast, ToastContainer } from 'react-toastify'
-import ReCAPTCHA from 'react-google-recaptcha'
 import Image from 'next/image'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import ContactRecaptcha from '@/component/common/ContactRecaptcha'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 
 const ContactUsSection = () => {
   const [formState, setFormState] = useState({
@@ -54,7 +55,7 @@ const ContactUsSection = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(withFormSource(formState, 'contact_form_page')),
+        body: JSON.stringify(buildContactSubmitBody(e, formState, 'contact_form_page', recaptcha)),
       })
 
       if (!response.ok) {
@@ -108,7 +109,8 @@ const ContactUsSection = () => {
           </div>
 
           <div className="bg-card dark:bg-card rounded-2xl border border-border shadow-xl p-8 transition-all hover:shadow-2xl relative z-1">
-            <form className="mt-6 space-y-6" action="/api/submit-form" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+            <form className="relative mt-6 space-y-6" action="/api/submit-form" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+              <FormHoneypot />
               <FormSourceFields formName="contact_form_page" />
               {/* Name */}
               <div>
@@ -211,12 +213,7 @@ const ContactUsSection = () => {
                 </label>
               </div>
 
-              {/* ReCAPTCHA */}
-              <ReCAPTCHA
-                sitekey="6LdktHIrAAAAALQqNXDH1NVAbwgm0YVsQVEuC9ij"
-                className="mx-auto"
-                onChange={setRecaptcha}
-              />
+              <ContactRecaptcha className="mx-auto" onChange={setRecaptcha} />
 
               <div>
                 <button

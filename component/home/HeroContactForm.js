@@ -2,10 +2,11 @@ import React, { useState } from 'react'
 import { MdTimer, MdVerified, MdLock } from 'react-icons/md'
 import { Send } from 'lucide-react'
 import { toast, ToastContainer } from 'react-toastify'
-import ReCAPTCHA from 'react-google-recaptcha'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import ContactRecaptcha from '@/component/common/ContactRecaptcha'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 
 const HeroContactForm = () => {
   const [formState, setFormState] = useState({
@@ -51,7 +52,7 @@ const HeroContactForm = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(withFormSource(formState, 'hero_contact_form')),
+        body: JSON.stringify(buildContactSubmitBody(e, formState, 'hero_contact_form', recaptcha)),
       })
 
       if (!response.ok) {
@@ -88,7 +89,8 @@ const HeroContactForm = () => {
           <p className="text-[11px] text-muted mt-0.5">Fill in the details below</p>
         </div>
 
-        <form className="space-y-3 flex-1 flex flex-col" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+        <form className="relative space-y-3 flex-1 flex flex-col" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+          <FormHoneypot />
           <FormSourceFields formName="hero_contact_form" />
           <input
             id="fullName"
@@ -148,10 +150,7 @@ const HeroContactForm = () => {
             </label>
           </div>
 
-          <ReCAPTCHA
-            sitekey="6LdktHIrAAAAALQqNXDH1NVAbwgm0YVsQVEuC9ij"
-            onChange={setRecaptcha}
-          />
+          <ContactRecaptcha onChange={setRecaptcha} />
 
           <button
             type="submit"

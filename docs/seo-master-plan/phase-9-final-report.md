@@ -1,4 +1,4 @@
-# Phase 9 Final Report — Analytics, Monitoring & Conversion Tracking
+# Phase 9 Final Report - Analytics, Monitoring & Conversion Tracking
 
 **Date:** 2026-07-30  
 **Status:** Complete
@@ -29,7 +29,7 @@ Website-side instrumentation complete. External platform configuration required 
 
 | Item | Status |
 |------|--------|
-| Direct GA4 in code | **No** — correct (GTM-managed) |
+| Direct GA4 in code | **No** - correct (GTM-managed) |
 | Measurement ID in repo | **GA4_MEASUREMENT_ID_REQUIRED** |
 | page_view via dataLayer | **IMPLEMENTED** (AnalyticsProvider) |
 | Custom events | **IMPLEMENTED** (8 event types) |
@@ -44,8 +44,8 @@ Website-side instrumentation complete. External platform configuration required 
 | Container ID | `GTM-5TS8QJRM` |
 | Installation | Deferred (interaction/10s) |
 | noscript fallback | Present |
-| Tags/triggers in repo | **Not visible** — configure in GTM UI |
-| Recommendation | **GTM_RECOMMENDED** — map dataLayer events to GA4 |
+| Tags/triggers in repo | **Not visible** - configure in GTM UI |
+| Recommendation | **GTM_RECOMMENDED** - map dataLayer events to GA4 |
 
 ---
 
@@ -127,7 +127,7 @@ Pattern-based commercial CTA detection + destination path matching. Not all navi
 
 ## M. Page-Type Classification
 
-`utils/analytics/pageType.js` — derives from URL:
+`utils/analytics/pageType.js` - derives from URL:
 `homepage | service | blog | industry | city | solution | core`
 
 ---
@@ -164,15 +164,15 @@ Structure in `seo-performance-audit.md` + dashboard Tab 6. 17 service URLs mappe
 
 ## S. Query Opportunity Engine
 
-10 opportunity types in `query-opportunity-framework.md`. Recommendations only — no auto-changes.
+10 opportunity types in `query-opportunity-framework.md`. Recommendations only - no auto-changes.
 
 ---
 
 ## T. Technical SEO Monitoring
 
-- `seo:audit-technical` — existing (Phase 7)
-- `seo:performance-audit` — new landing page structure
-- `seo:analytics-health` — new health check
+- `seo:audit-technical` - existing (Phase 7)
+- `seo:performance-audit` - new landing page structure
+- `seo:analytics-health` - new health check
 - Alerts defined in `search-console-monitoring.md`
 
 ---
@@ -215,7 +215,7 @@ No fabricated AI visibility numbers.
 - [x] No form PII in analytics events
 - [x] No phone/email in event parameters
 - [x] form_submit only on confirmed success
-- [ ] Consent Mode — **EXTERNAL ACTION REQUIRED** for EU
+- [ ] Consent Mode - **EXTERNAL ACTION REQUIRED** for EU
 
 ---
 
@@ -275,7 +275,7 @@ No fabricated AI visibility numbers.
 6. Consent Mode in GTM (if EU traffic requires)
 7. Capture baseline metrics in `seo-baseline.md`
 8. Build Looker Studio dashboard per `seo-dashboard-spec.md`
-9. Verify `tel:+919876543210` in CTABanner.js — possible placeholder number
+9. Verify `tel:+919876543210` in CTABanner.js - possible placeholder number
 
 ---
 
@@ -296,7 +296,7 @@ No fabricated AI visibility numbers.
 
 ## PARTIALLY IMPLEMENTED
 
-- GA4 (via GTM — events pushed, GTM tags not in codebase)
+- GA4 (via GTM - events pushed, GTM tags not in codebase)
 - GSC (site ready, no API/live data)
 - Conversion reporting (events fire; GA4 conversion marks need GTM)
 - CRM attribution (UTM captured; not in email template yet)
@@ -313,7 +313,7 @@ No fabricated AI visibility numbers.
 
 ## NOT IMPLEMENTED
 
-- Direct GA4 script (intentionally — GTM manages)
+- Direct GA4 script (intentionally - GTM manages)
 - Server-side conversion tracking
 - Thank-you page redirects
 - Search Console API automation
@@ -335,7 +335,7 @@ No fabricated AI visibility numbers.
 | Check | Result |
 |-------|--------|
 | Build | **PASS** (119 pages) |
-| Lint | **FAIL** — pre-existing `next lint` config issue (invalid project directory) |
+| Lint | **FAIL** - pre-existing `next lint` config issue (invalid project directory) |
 | Type Check | N/A (JavaScript project) |
 | check-seo | **PASS** (36 page files) |
 | seo:analytics-health | **PASS** (0 failed, 2 warnings) |

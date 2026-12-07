@@ -1,8 +1,8 @@
-# Local SEO Dashboard — SEO India Tech
+# Local SEO Dashboard - SEO India Tech
 
 **Last updated:** Phase 8 (2026-07-30)
 
-Track local and industry organic performance — **not rankings alone**.
+Track local and industry organic performance - **not rankings alone**.
 
 ---
 
@@ -12,9 +12,9 @@ Track local and industry organic performance — **not rankings alone**.
 |--------|--------|----------|
 | Organic clicks | Google Search Console | All / city pages / industry pages |
 | Impressions | GSC | Local query filters |
-| CTR | GSC | — |
+| CTR | GSC | - |
 | Average position | GSC | Directional only |
-| Local queries | GSC filter: "near me", city names, "Noida", "local SEO" | — |
+| Local queries | GSC filter: "near me", city names, "Noida", "local SEO" | - |
 
 ---
 
@@ -22,11 +22,11 @@ Track local and industry organic performance — **not rankings alone**.
 
 | URL | City | GSC clicks (MTD) | Impressions | Notes |
 |-----|------|------------------|-------------|-------|
-| /seo-services/seo-services-in-noida | Noida | — | — | HQ city — highest local intent |
-| /seo-services/seo-services-in-delhi | Delhi | — | — | |
-| /seo-services/seo-services-in-mumbai | Mumbai | — | — | |
-| /seo-services/seo-services-in-bangalore | Bangalore | — | — | Template — monitor uniqueness |
-| *…remaining 7 cities* | | — | — | Populate from GSC |
+| /seo-services/seo-services-in-noida | Noida | - | - | HQ city - highest local intent |
+| /seo-services/seo-services-in-delhi | Delhi | - | - | |
+| /seo-services/seo-services-in-mumbai | Mumbai | - | - | |
+| /seo-services/seo-services-in-bangalore | Bangalore | - | - | Template - monitor uniqueness |
+| *…remaining 7 cities* | | - | - | Populate from GSC |
 
 **Export:** GSC → Pages → filter `/seo-services/`
 
@@ -36,16 +36,16 @@ Track local and industry organic performance — **not rankings alone**.
 
 | Segment | URLs | GSC clicks (MTD) | Top landing pages |
 |---------|------|------------------|-------------------|
-| Healthcare | dentist, doctor, plastic surgery, etc. | — | — |
-| Legal | personal injury, CPA | — | — |
-| Home services | HVAC, plumber, locksmith | — | — |
-| Real estate | realtor, property management | — | — |
+| Healthcare | dentist, doctor, plastic surgery, etc. | - | - |
+| Legal | personal injury, CPA | - | - |
+| Home services | HVAC, plumber, locksmith | - | - |
+| Real estate | realtor, property management | - | - |
 
 **Export:** GSC → Pages → filter `/industries/`
 
 ---
 
-## GBP Metrics — **EXTERNAL ACTION REQUIRED**
+## GBP Metrics - **EXTERNAL ACTION REQUIRED**
 
 | Metric | Source | Status |
 |--------|--------|--------|
@@ -54,7 +54,7 @@ Track local and industry organic performance — **not rankings alone**.
 | Calls from GBP | GBP Insights | Needs access |
 | Direction requests | GBP Insights | Needs access |
 | Website clicks from GBP | GBP Insights + UTM | Needs access |
-| Review count/rating | GBP | Needs access — do not put in schema without verification |
+| Review count/rating | GBP | Needs access - do not put in schema without verification |
 
 ---
 
@@ -65,7 +65,7 @@ Track local and industry organic performance — **not rankings alone**.
 | Contact form submissions | GA4 / CRM | Track `contact-us` |
 | Phone clicks | GA4 events | `tel:+91-8076676731` |
 | WhatsApp clicks | GA4 / footer | Track |
-| SEO packages page visits from city pages | GA4 path flow | — |
+| SEO packages page visits from city pages | GA4 path flow | - |
 | Qualified leads (sales-defined) | CRM | Primary business KPI |
 
 ---
@@ -88,7 +88,7 @@ Track local and industry organic performance — **not rankings alone**.
 | Check | Status |
 |-------|--------|
 | City pages in sitemap | 11/11 |
-| City schema areaServed | Fixed — single city |
+| City schema areaServed | Fixed - single city |
 | Breadcrumbs | Added Phase 8 |
 | NAP in schema | Consistent with siteConfig |
 | Mobile UX | Responsive |
@@ -114,7 +114,7 @@ Track local and industry organic performance — **not rankings alone**.
 | City page impressions drop >30% MoM | Check indexing, canonical, content |
 | New 404 on `/seo-services/*` | Fix routes |
 | NAP mismatch found in citation | Update listing |
-| GBP suspended | EXTERNAL — resolve with Google |
+| GBP suspended | EXTERNAL - resolve with Google |
 
 ---
 

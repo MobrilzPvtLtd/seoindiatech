@@ -1,10 +1,10 @@
-# Phase 13 — Authority Targets (Offsite)
+# Phase 13 - Authority Targets (Offsite)
 
 **Principle:** No bulk backlinks, no spam directories, no automated schemes. Support **pages that already have GSC visibility** and **locked commercial hubs**.
 
 ---
 
-## Tier 1 — High commercial value (ongoing)
+## Tier 1 - High commercial value (ongoing)
 
 | URL | Intent | Why |
 |-----|--------|-----|
@@ -18,7 +18,7 @@
 
 ---
 
-## Tier 2 — Top 5 industry (Phase 13 onsite + link support)
+## Tier 2 - Top 5 industry (Phase 13 onsite + link support)
 
 | URL | GSC signal | Authority angle |
 |-----|------------|-----------------|
@@ -32,16 +32,16 @@
 
 ---
 
-## Tier 3 — Positions 8–30 (when GSC shows movement)
+## Tier 3 - Positions 8–30 (when GSC shows movement)
 
 Monitor monthly. When any URL enters **positions 8–30** with **impressions ≥ 20**, add to active outreach list:
 
-- `/industries/accountants-seo` (backup — best CTR efficiency in industry set)
-- `/industries/movers-and-moving-company-seo` (pos ~54 — earlier ranking band)
+- `/industries/accountants-seo` (backup - best CTR efficiency in industry set)
+- `/industries/movers-and-moving-company-seo` (pos ~54 - earlier ranking band)
 
 ---
 
-## Linkable Assets (existing — promote, do not duplicate)
+## Linkable Assets (existing - promote, do not duplicate)
 
 | Asset | Strengthens |
 |-------|-------------|

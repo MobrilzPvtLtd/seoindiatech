@@ -1,4 +1,4 @@
-# SEO Performance Audit — Landing Page Report Structure
+# SEO Performance Audit - Landing Page Report Structure
 
 **Generated:** 2026-08-09  
 **URLs audited:** 113  
@@ -20,8 +20,8 @@
 
 | Column | Source |
 |--------|--------|
-| clicks, impressions, CTR, avg_position | Google Search Console — **GSC_REQUIRED** |
-| organic_sessions, conversions | GA4 via GTM — **GA4_REQUIRED** |
+| clicks, impressions, CTR, avg_position | Google Search Console - **GSC_REQUIRED** |
+| organic_sessions, conversions | GA4 via GTM - **GA4_REQUIRED** |
 
 ## Landing Pages
 
@@ -143,6 +143,6 @@
 
 ## Notes
 
-- Populate GSC/GA4 columns from external dashboards — do not invent values.
+- Populate GSC/GA4 columns from external dashboards - do not invent values.
 - Pages without registry title use dynamic SEO from page components.
 - Run `npm run seo:audit-technical` for crawl/schema/canonical issues.

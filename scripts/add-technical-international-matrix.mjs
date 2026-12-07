@@ -99,7 +99,7 @@ for (const row of newLinks) {
 writeFileSync(matrixPath, JSON.stringify(matrix, null, 2) + '\n')
 writeFileSync(masterPath, JSON.stringify(master, null, 2) + '\n')
 
-const contents = `/** Auto-generated from docs/seo-master-plan — do not edit manually */\nexport const matrixRows = ${JSON.stringify(matrix, null, 2)}\n\nexport const pageMasterRows = ${JSON.stringify(master, null, 2)}\n`
+const contents = `/** Auto-generated from docs/seo-master-plan - do not edit manually */\nexport const matrixRows = ${JSON.stringify(matrix, null, 2)}\n\nexport const pageMasterRows = ${JSON.stringify(master, null, 2)}\n`
 writeFileSync(outData, contents)
 
 console.log(`Master plan: ${master.length} pages (+${newMaster.length} checked)`)

@@ -128,7 +128,7 @@ seo tips
 seo trends
 ```
 
-**Rule:** Question words, guides, educational intent — default when no commercial signal.
+**Rule:** Question words, guides, educational intent - default when no commercial signal.
 
 ---
 
@@ -146,7 +146,7 @@ seo trends
 
 **Manual:** Export GSC queries → add column `category` in spreadsheet using rules above.
 
-**Semi-automated (future):** Script with regex rules — human review required for edge cases.
+**Semi-automated (future):** Script with regex rules - human review required for edge cases.
 
 ---
 

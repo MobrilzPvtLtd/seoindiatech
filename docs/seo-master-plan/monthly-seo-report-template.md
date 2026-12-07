@@ -126,7 +126,7 @@
 
 ## Content Opportunities
 
-From query-opportunity-framework — top 10 for month:
+From query-opportunity-framework - top 10 for month:
 
 | Opportunity | Type | Page | Priority | Owner |
 |-------------|------|------|----------|-------|

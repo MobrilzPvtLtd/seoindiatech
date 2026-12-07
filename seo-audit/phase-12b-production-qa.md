@@ -1,7 +1,7 @@
-# Phase 12B — Production QA Report
+# Phase 12B - Production QA Report
 
 **Date:** 2026-08-12  
-**Deploy commit:** `1139cb6` — Phase 12A industry template fix  
+**Deploy commit:** `1139cb6` - Phase 12A industry template fix  
 **Production base:** https://www.seoindiatech.com  
 **QA script:** `node scripts/qa-phase-12b-industries.mjs --production`  
 **Full JSON:** `seo-audit/phase-12b-production-qa.json`
@@ -10,7 +10,7 @@
 
 ## Verdict: **PASS** ✅
 
-Phase **12B is closed.** Ready for **Phase 11 — International SEO implementation**.
+Phase **12B is closed.** Ready for **Phase 11 - International SEO implementation**.
 
 ---
 
@@ -35,7 +35,7 @@ Phase **12B is closed.** Ready for **Phase 11 — International SEO implementati
 
 ---
 
-## Spotlight — previously affected pages
+## Spotlight - previously affected pages
 
 | Page | H1 (live) | Procedure meta | Tech link | FAQ |
 |------|-----------|----------------|-----------|-----|
@@ -72,5 +72,5 @@ Phase **12B is closed.** Ready for **Phase 11 — International SEO implementati
 
 ## Next steps (locked sequence)
 
-1. **Phase 11** — International SEO implementation  
-2. **GSC export** — gate for Phase 13 Top 5 industry selection (data-driven, not override-based)
+1. **Phase 11** - International SEO implementation  
+2. **GSC export** - gate for Phase 13 Top 5 industry selection (data-driven, not override-based)

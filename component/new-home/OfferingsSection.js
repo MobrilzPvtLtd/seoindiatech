@@ -38,7 +38,7 @@ const OfferingsSection = () => {
           </h2>
           <p className="mt-5 text-base md:text-lg leading-relaxed text-muted max-w-2xl mx-auto">
             Search, content, and media systems that improve visibility, generate quality leads, and
-            drive measurable revenue growth — with SEO as the foundation.
+            drive measurable revenue growth - with SEO as the foundation.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link

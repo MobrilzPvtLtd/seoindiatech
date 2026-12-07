@@ -117,7 +117,7 @@ export const PAGE_FAQS = {
     {
       question: 'How long does technical SEO take to show results?',
       answer:
-        'Critical crawl and indexation fixes can show movement in a few weeks once deployed. Core Web Vitals and template-level improvements often take two to four months. Competitive sites with years of technical debt may need longer—but fixes compound as indexation and speed improve.',
+        'Critical crawl and indexation fixes can show movement in a few weeks once deployed. Core Web Vitals and template-level improvements often take two to four months. Competitive sites with years of technical debt may need longer-but fixes compound as indexation and speed improve.',
     },
     {
       question: 'How much does technical SEO cost?',
@@ -132,7 +132,7 @@ export const PAGE_FAQS = {
     {
       question: 'How is SEO India Tech different for technical SEO?',
       answer:
-        'We prioritise measurable fixes—crawl errors, indexation, CWV, schema—not generic checklists. Technical recommendations are paired with development-ready tickets, validation in Search Console, and reporting tied to index coverage and business KPIs.',
+        'We prioritise measurable fixes-crawl errors, indexation, CWV, schema-not generic checklists. Technical recommendations are paired with development-ready tickets, validation in Search Console, and reporting tied to index coverage and business KPIs.',
     },
     {
       question: 'Can technical SEO work with our existing marketing team?',
@@ -147,7 +147,7 @@ export const PAGE_FAQS = {
     {
       question: 'How do we start technical SEO with SEO India Tech?',
       answer:
-        'Book a free technical SEO audit. We review crawl data, Search Console coverage, speed, and template health—then deliver a prioritised fix list with timelines and KPIs before broader content or link programs scale.',
+        'Book a free technical SEO audit. We review crawl data, Search Console coverage, speed, and template health-then deliver a prioritised fix list with timelines and KPIs before broader content or link programs scale.',
     },
   ],
   localSeo: [
@@ -164,7 +164,7 @@ export const PAGE_FAQS = {
     {
       question: 'Can local SEO help my business appear in Google Maps?',
       answer:
-        'Yes. Local SEO strengthens your Google Business Profile, citation consistency, reviews, and location pages—the primary signals Google uses for map pack rankings and Maps visibility.',
+        'Yes. Local SEO strengthens your Google Business Profile, citation consistency, reviews, and location pages-the primary signals Google uses for map pack rankings and Maps visibility.',
     },
     {
       question: 'How does local SEO work with Google Business Profile optimization?',
@@ -174,7 +174,7 @@ export const PAGE_FAQS = {
     {
       question: 'How do local citations and NAP consistency affect local SEO?',
       answer:
-        'Citations and consistent name, address, and phone (NAP) data across directories help Google trust your business locations. Inconsistent listings can suppress map rankings—we audit, correct, and monitor citations as part of local SEO delivery.',
+        'Citations and consistent name, address, and phone (NAP) data across directories help Google trust your business locations. Inconsistent listings can suppress map rankings-we audit, correct, and monitor citations as part of local SEO delivery.',
     },
     {
       question: 'Can local SEO work for multi-location businesses?',
@@ -201,7 +201,7 @@ export const PAGE_FAQS = {
     {
       question: 'How do you optimize product pages for e-commerce SEO?',
       answer:
-        'We improve titles, meta descriptions, on-page copy, internal links, and product schema on PDPs—fixing thin or duplicate product content and aligning URLs with how buyers search for specific items.',
+        'We improve titles, meta descriptions, on-page copy, internal links, and product schema on PDPs-fixing thin or duplicate product content and aligning URLs with how buyers search for specific items.',
     },
     {
       question: 'How do you optimize category and collection pages?',
@@ -221,7 +221,7 @@ export const PAGE_FAQS = {
     {
       question: 'Do you implement product structured data for e-commerce SEO?',
       answer:
-        'Yes. We implement and validate product schema—offers, availability, reviews where applicable, and breadcrumb markup—so search engines understand your catalog and eligible pages can earn rich results.',
+        'Yes. We implement and validate product schema-offers, availability, reviews where applicable, and breadcrumb markup-so search engines understand your catalog and eligible pages can earn rich results.',
     },
     {
       question: 'Do you offer WooCommerce SEO?',
@@ -231,7 +231,7 @@ export const PAGE_FAQS = {
     {
       question: 'What e-commerce technical SEO issues do you fix?',
       answer:
-        'Common fixes include crawl and indexation control for large catalogs, Core Web Vitals on product templates, redirect chains, thin pagination paths, and structured data errors—paired with reporting tied to organic revenue, not vanity traffic.',
+        'Common fixes include crawl and indexation control for large catalogs, Core Web Vitals on product templates, redirect chains, thin pagination paths, and structured data errors-paired with reporting tied to organic revenue, not vanity traffic.',
     },
   ],
   internationalSeo: [
@@ -248,12 +248,12 @@ export const PAGE_FAQS = {
     {
       question: 'What is the difference between multilingual and multiregional SEO?',
       answer:
-        'Multilingual SEO targets multiple languages—often for the same country or across regions. Multiregional SEO targets multiple countries, which may share a language or use different ones. International SEO programs define whether you need language variants, country variants, or both before building URL and hreflang architecture.',
+        'Multilingual SEO targets multiple languages-often for the same country or across regions. Multiregional SEO targets multiple countries, which may share a language or use different ones. International SEO programs define whether you need language variants, country variants, or both before building URL and hreflang architecture.',
     },
     {
       question: 'How do you approach country-specific keyword research?',
       answer:
-        'We research how buyers search in each target market—not translated copies of domestic keywords. Country-specific research covers local terminology, commercial intent, competitor landscapes, and seasonal demand so each market gets its own keyword map and landing-page priorities.',
+        'We research how buyers search in each target market-not translated copies of domestic keywords. Country-specific research covers local terminology, commercial intent, competitor landscapes, and seasonal demand so each market gets its own keyword map and landing-page priorities.',
     },
     {
       question: 'When should a business use subfolders versus ccTLDs for international sites?',
@@ -273,7 +273,7 @@ export const PAGE_FAQS = {
     {
       question: 'How do we start international SEO with SEO India Tech?',
       answer:
-        'Book a free international SEO audit. We review your current site structure, target markets, hreflang health, competitor presence overseas, and technical foundations—then deliver a prioritized roadmap with timelines and KPIs per country or language.',
+        'Book a free international SEO audit. We review your current site structure, target markets, hreflang health, competitor presence overseas, and technical foundations-then deliver a prioritized roadmap with timelines and KPIs per country or language.',
     },
   ],
   contact: [

@@ -1,4 +1,4 @@
-# SEO India Tech — Agent Instructions
+# SEO India Tech - Agent Instructions
 
 ## Site purpose
 

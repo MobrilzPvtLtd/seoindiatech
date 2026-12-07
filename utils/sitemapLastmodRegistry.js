@@ -1,5 +1,5 @@
 /**
- * Per-page lastmod for sitemap — only dates when content was actually edited.
+ * Per-page lastmod for sitemap - only dates when content was actually edited.
  * Never use build date or datePublished as lastmod.
  */
 import { readFileSync, existsSync } from 'fs'

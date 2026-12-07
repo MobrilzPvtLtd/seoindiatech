@@ -1,6 +1,6 @@
 /**
  * Derive SEO page classification from URL path.
- * Used for analytics event parameters — not hard-coded page lists.
+ * Used for analytics event parameters - not hard-coded page lists.
  */
 
 const CITY_SLUG_PREFIX = 'seo-services-in-'

@@ -1,15 +1,15 @@
-# Digital PR Strategy — SEO India Tech
+# Digital PR Strategy - SEO India Tech
 
 **Date:** 2026-07-30  
-**Scope:** White-hat authority building — no mass outreach, no paid link schemes
+**Scope:** White-hat authority building - no mass outreach, no paid link schemes
 
 ---
 
 ## Strategic Goal
 
-Make SEO India Tech a **cited, trustworthy source** for SEO, AI search, GEO/AEO, local SEO, and European SEO — through original assets, expert commentary, and editorial relationships.
+Make SEO India Tech a **cited, trustworthy source** for SEO, AI search, GEO/AEO, local SEO, and European SEO - through original assets, expert commentary, and editorial relationships.
 
-**Success metric:** Quality referring domains and brand mentions — not raw backlink volume.
+**Success metric:** Quality referring domains and brand mentions - not raw backlink volume.
 
 ---
 
@@ -31,36 +31,36 @@ Make SEO India Tech a **cited, trustworthy source** for SEO, AI search, GEO/AEO,
 
 ## PR Angles (Story Ideas)
 
-### Tier 1 — High relevance (AI search)
+### Tier 1 - High relevance (AI search)
 
 | Angle | Hook | Data requirement |
 |-------|------|------------------|
 | "How agencies should configure llms.txt for AI crawlers" | Technical thought leadership | Document own implementation (already live) |
-| "GEO vs SEO: what changes for marketers in 2026" | Trend commentary | Existing blog — pitch as expert source |
-| "What businesses get wrong about Google AI Overviews" | Practical education | Existing content — no new stats needed |
+| "GEO vs SEO: what changes for marketers in 2026" | Trend commentary | Existing blog - pitch as expert source |
+| "What businesses get wrong about Google AI Overviews" | Practical education | Existing content - no new stats needed |
 | "AI citation readiness checklist" | Downloadable asset | Adapt existing guides |
 
-### Tier 2 — European focus
+### Tier 2 - European focus
 
 | Angle | Hook | Data requirement |
 |-------|------|------------------|
-| "European SEO trends 2026" | Regional expertise | Existing blog — verify market claims with sources |
+| "European SEO trends 2026" | Regional expertise | Existing blog - verify market claims with sources |
 | "Multi-location local SEO in Europe" | Operational guide | Existing checklist |
 | "International SEO mistakes European companies make" | Expert commentary | No fabricated statistics |
 
-### Tier 3 — Business / SMB
+### Tier 3 - Business / SMB
 
 | Angle | Hook | Data requirement |
 |-------|------|------------------|
-| "SEO ROI measurement" | Business outcomes | Existing ROI blog — **DATA REQUIRED** for original benchmark |
+| "SEO ROI measurement" | Business outcomes | Existing ROI blog - **DATA REQUIRED** for original benchmark |
 | "How to choose an SEO agency (Europe vs India)" | Trust/transparency | Existing guides |
-| "100 SEO mistakes costing leads" | Listicle link magnet | Live asset — promote for resource page links |
+| "100 SEO mistakes costing leads" | Listicle link magnet | Live asset - promote for resource page links |
 
-### Tier 4 — Industry vertical (selective)
+### Tier 4 - Industry vertical (selective)
 
 Pitch **only** where genuine expertise exists:
 
-- Healthcare SEO Europe (YMYL — requires medical reviewer)
+- Healthcare SEO Europe (YMYL - requires medical reviewer)
 - Law firm SEO (requires legal reviewer)
 - Real estate / home services local SEO
 
@@ -126,7 +126,7 @@ Mass guest-post networks, link sellers, irrelevant directories, casino/adult/pha
 - Website is relevant to SEO, marketing, business, or technology
 - Publication is legitimate with editorial standards
 - Audience matches SEO India Tech ICP (SMB, agency buyers, marketing managers)
-- Content is genuinely useful — not advertorial
+- Content is genuinely useful - not advertorial
 - Link is editorially appropriate (brand, URL, or descriptive partial match)
 
 ### Reject:
@@ -163,7 +163,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 1. Google: `"SEO resources" + inurl:links` / `"recommended SEO guides"`
 2. Verify page is maintained and editorially curated
 3. Score with `link-prospect-scoring.md`
-4. Custom outreach — explain why asset helps their readers
+4. Custom outreach - explain why asset helps their readers
 
 ---
 
@@ -181,15 +181,15 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 | European SEO Trends 2026 | `/blog/seo-trends-european-businesses-2026` | HIGH | Live |
 | International SEO Guide | `/blog/international-seo-guide-european-companies` | HIGH | Live |
 | AI SEO vs Traditional | `/blog/ai-seo-vs-traditional-seo-2026` | MEDIUM | Live |
-| llms.txt implementation | `/llms.txt` | MEDIUM | Live — unique agency asset |
+| llms.txt implementation | `/llms.txt` | MEDIUM | Live - unique agency asset |
 
 ### Proposed assets (not built)
 
 | Asset | SEO value | Dev effort | Data | Status |
 |-------|-----------|------------|------|--------|
-| **Downloadable Technical SEO Checklist (PDF)** | HIGH | LOW | None — adapt live blog | RECOMMENDED Month 2 |
+| **Downloadable Technical SEO Checklist (PDF)** | HIGH | LOW | None - adapt live blog | RECOMMENDED Month 2 |
 | **AI Search Readiness Checker** | HIGH | HIGH | Rubric-based, no fake scores | RECOMMENDED Month 3 |
-| **SEO ROI Calculator (interactive)** | HIGH | MEDIUM | Client/agency pricing assumptions — disclose methodology | DATA REQUIRED |
+| **SEO ROI Calculator (interactive)** | HIGH | MEDIUM | Client/agency pricing assumptions - disclose methodology | DATA REQUIRED |
 | **Original research: AI search adoption (India/Europe SMBs)** | VERY HIGH | HIGH | Survey required | DATA REQUIRED |
 | **Internal Linking Planner template** | MEDIUM | LOW | None | Month 3 optional |
 | **Local SEO Checklist PDF** | MEDIUM | LOW | Adapt live blog | Month 2 optional |
@@ -231,7 +231,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 | Research question | How do European multi-location brands manage GBP + hreflang? |
 | Data source | Expert interviews (5–10) + public case documentation |
 | Output | European cluster pillar support |
-| Status | **DATA REQUIRED** — no invented market stats |
+| Status | **DATA REQUIRED** - no invented market stats |
 
 ---
 
@@ -252,7 +252,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 
 ## Monthly Acquisition Framework
 
-### Month 1 — Research & foundation
+### Month 1 - Research & foundation
 
 - [ ] GSC + Ahrefs baseline export
 - [ ] Competitor gap analysis (3 competitors)
@@ -261,7 +261,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 - [ ] Prospect list (20 scored domains)
 - [ ] Unlinked mention scan
 
-### Month 2 — Launch asset + PR
+### Month 2 - Launch asset + PR
 
 - [ ] Publish downloadable Technical SEO Checklist PDF
 - [ ] Pitch 5–8 HIGH-scored publications
@@ -269,7 +269,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 - [ ] Resource page outreach (5 targets)
 - [ ] LinkedIn distribution of asset
 
-### Month 3 — Follow-up + second asset
+### Month 3 - Follow-up + second asset
 
 - [ ] PR follow-up (non-spam, value-add)
 - [ ] Launch AI Search Readiness Checker OR survey research
@@ -289,7 +289,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 
 | Source page | Broken URL | Replacement | Relevance | Status |
 |-------------|--------------|-------------|-----------|--------|
-| *TBD after Ahrefs research* | — | — | — | NOT STARTED |
+| *TBD after Ahrefs research* | - | - | - | NOT STARTED |
 
 **Do not** run irrelevant broken-link campaigns.
 
@@ -303,7 +303,7 @@ Target pages that list **genuinely useful SEO resources**. Pitch specific asset,
 | Lost links (removed) | Reclamation email if relationship exists |
 | Unlinked brand mentions | See `unlinked-mentions.md` |
 | HTTP → HTTPS / www consistency | Verify redirects preserve link equity |
-| Client removed agency credit | Account management — not SEO manipulation |
+| Client removed agency credit | Account management - not SEO manipulation |
 
 ---
 
@@ -319,7 +319,7 @@ For each major asset launch:
 | Email newsletter | If list exists | Existing audience |
 | Industry Slack/communities | Share when rules allow; no spam | Practitioner awareness |
 
-Social shares are **not** guaranteed ranking factors — they support discovery and PR follow-up.
+Social shares are **not** guaranteed ranking factors - they support discovery and PR follow-up.
 
 ---
 
@@ -327,11 +327,11 @@ Social shares are **not** guaranteed ranking factors — they support discovery 
 
 ### Each pitch must include:
 
-1. **Why this publication** — specific section/audience fit
-2. **What value for readers** — education, data, or tool
-3. **What asset** — URL to specific guide/tool
-4. **Why SEO India Tech** — relevant expertise (factual only)
-5. **No link entitlement** — link is editorial decision
+1. **Why this publication** - specific section/audience fit
+2. **What value for readers** - education, data, or tool
+3. **What asset** - URL to specific guide/tool
+4. **Why SEO India Tech** - relevant expertise (factual only)
+5. **No link entitlement** - link is editorial decision
 
 ### Never use:
 
@@ -344,7 +344,7 @@ Social shares are **not** guaranteed ranking factors — they support discovery 
 ### Sample structure (customize per prospect):
 
 ```
-Subject: Resource for [Publication] readers — [specific topic]
+Subject: Resource for [Publication] readers - [specific topic]
 
 Hi [Name],
 
@@ -353,7 +353,7 @@ I read your [specific article/resource page] on [topic]. Your section on [X] ali
 We recently published a [guide/checklist] covering [specific value]:
 [URL]
 
-It includes [concrete benefit — e.g., 40-point technical audit checklist] that [publication audience] might find useful when [use case].
+It includes [concrete benefit - e.g., 40-point technical audit checklist] that [publication audience] might find useful when [use case].
 
 If it's a fit for your resources, we'd appreciate consideration. Happy to adapt format or provide an expert quote on [timely topic].
 
@@ -373,7 +373,7 @@ If it's a fit for your resources, we'd appreciate consideration. Happy to adapt 
 | Original research | Not started | DATA REQUIRED |
 | Industry citations in content | Partial | Add sourced references in future edits |
 | Public documentation (`agents.json`) | Done | Keep updated |
-| Wikipedia / Wikidata | Not present | Only if notability criteria met — do not create promotional entries |
+| Wikipedia / Wikidata | Not present | Only if notability criteria met - do not create promotional entries |
 
 **Do not** attempt to manipulate AI citation systems.
 
@@ -398,7 +398,7 @@ Track monthly in a dashboard (spreadsheet or BI):
 | Target page authority (UR/DR of linked pages) | Ahrefs | Per campaign URL |
 | Anchor text distribution | GSC | Watch over-optimization |
 
-**Primary success:** Relevant editorial links + referral traffic — not total backlink count.
+**Primary success:** Relevant editorial links + referral traffic - not total backlink count.
 
 ---
 

@@ -1,4 +1,4 @@
-/** GTM container — see utils/analytics/gtmGa4Map.js */
+/** GTM container - see utils/analytics/gtmGa4Map.js */
 export { GTM_CONTAINER_ID } from './gtmGa4Map'
 
 /**

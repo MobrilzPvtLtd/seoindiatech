@@ -1,4 +1,4 @@
-# URL Normalization — SEO India Tech
+# URL Normalization - SEO India Tech
 
 **Date:** 2026-07-30  
 **Principle:** Do not change public URLs unnecessarily.
@@ -49,8 +49,8 @@
 | Parameter | Handling |
 |-----------|----------|
 | UTM / tracking (`?utm_*`) | Not used in internal links; canonical ignores params |
-| Blog search `?q=` | **Removed from schema** — no search feature on /blog |
-| Pagination | Blog uses single index page — no paginated archives |
+| Blog search `?q=` | **Removed from schema** - no search feature on /blog |
+| Pagination | Blog uses single index page - no paginated archives |
 
 **Recommendation:** If analytics adds query params to internal links, ensure canonical remains clean path.
 
@@ -67,7 +67,7 @@
 
 | Alias | Canonical | Status |
 |-------|-----------|--------|
-| `/services/pay-per-click` | `/services/ppc-advertising` | 301 redirect; page file still exists — **review for removal** |
+| `/services/pay-per-click` | `/services/ppc-advertising` | 301 redirect; page file still exists - **review for removal** |
 | `/contactus` | `/contact-us` | 301 |
 | `/new` | `/` | 301 + robots Disallow |
 | `/old` | `/` | 301 + robots Disallow |
@@ -90,7 +90,7 @@
 ## International / Language
 
 - **Single language:** English (`lang="en"` on `<html>`, `inLanguage: en-IN` in schema)
-- **No hreflang** — no alternate language/regional URL sets exist
+- **No hreflang** - no alternate language/regional URL sets exist
 - Europe-focused **content** does not require hreflang without separate locale URLs
 
 ---
@@ -101,7 +101,7 @@
 https://www.seoindiatech.com/path-without-trailing-slash
 ```
 
-113 paths — validated by `npm run check-sitemap`.
+113 paths - validated by `npm run check-sitemap`.
 
 ---
 

@@ -1,4 +1,4 @@
-/** Featured hero layout config — white premium style per blog slug */
+/** Featured hero layout config - white premium style per blog slug */
 export const BLOG_HERO_CONFIG = {
   'seo-trends-european-businesses-2026': {
     tagline: 'Stay Ahead. Rank Higher. Grow Smarter.',

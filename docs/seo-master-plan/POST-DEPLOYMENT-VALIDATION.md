@@ -1,17 +1,17 @@
-# Post-Deployment Validation — SEO India Tech
+# Post-Deployment Validation - SEO India Tech
 
 **Production URL:** https://www.seoindiatech.com  
 **Validation date:** 2026-08-11  
 **Implementation:** Approved (local build ready)  
-**Live deployment status:** **PENDING — not yet deployed from this environment**
+**Live deployment status:** **PENDING - not yet deployed from this environment**
 
 ---
 
-## 1. Pre-deployment validation (local) — PASS
+## 1. Pre-deployment validation (local) - PASS
 
 | Check | Result |
 |-------|--------|
-| `npm run build` | **PASS** — compiled successfully |
+| `npm run build` | **PASS** - compiled successfully |
 | Sitemap URL count | **115** (`validate-sitemap.mjs` postbuild) |
 | `/services/technical-seo` in build | **YES** (static route) |
 | `/services/seo` in build | **YES** |
@@ -19,23 +19,23 @@
 | `/services/international-seo` in build | **YES** |
 | Draft blog in sitemap | **NO** (`google-core-update-may-2026-*` excluded) |
 | Blog posts in sitemap | **28** (29 in legacy minus 1 draft) |
-| Unintended new URLs | **None** — only approved `/services/technical-seo` added |
+| Unintended new URLs | **None** - only approved `/services/technical-seo` added |
 | `npm run check-seo` | **PASS** (38 page files) |
-| `npm run seo:audit-technical` | **PASS** — 0 CRITICAL / 0 HIGH / 0 MEDIUM open |
-| `npm run seo:audit-links` | **PASS** — 0 invalid destinations; 115/115 URL alignment |
-| `npm run seo:keyword-architecture` | **PASS** — 0 issues |
+| `npm run seo:audit-technical` | **PASS** - 0 CRITICAL / 0 HIGH / 0 MEDIUM open |
+| `npm run seo:audit-links` | **PASS** - 0 invalid destinations; 115/115 URL alignment |
+| `npm run seo:keyword-architecture` | **PASS** - 0 issues |
 
-### Routing & Netlify configuration (reviewed — no changes made)
+### Routing & Netlify configuration (reviewed - no changes made)
 
 | Item | Configuration | Status |
 |------|---------------|--------|
 | Build command | `npm run build` in `netlify.toml` | OK |
 | Next.js plugin | `@netlify/plugin-nextjs` | OK |
 | Apex → www HTTPS | `netlify.toml` 301 redirects | OK |
-| App redirects | `next.config.mjs` — contactus, woocommerce-seo, seo-web-design, locations/* | OK |
+| App redirects | `next.config.mjs` - contactus, woocommerce-seo, seo-web-design, locations/* | OK |
 | Trailing slash | `/contact-us/` → `/contact-us` 301 | OK |
 | Security headers | HSTS, X-Frame-Options, etc. | OK |
-| robots.txt | `public/robots.txt` — allows `/`, blocks `/api/`, `/new`, `/old` | OK |
+| robots.txt | `public/robots.txt` - allows `/`, blocks `/api/`, `/new`, `/old` | OK |
 | Sitemap reference | `Sitemap: https://www.seoindiatech.com/sitemap.xml` | OK |
 
 ### Pre-deployment technical checklist (codebase)
@@ -54,7 +54,7 @@
 | Internal links | Matrix 747 rows; 0 invalid destinations |
 | JSON-LD | Service, Breadcrumb, FAQ on premium pages |
 | Page titles / meta | Registry + premium overrides |
-| H1 hierarchy | `check-headings` run — see audit output |
+| H1 hierarchy | `check-headings` run - see audit output |
 
 ---
 
@@ -64,7 +64,7 @@
 |------|--------|
 | Netlify CLI deploy from this environment | **BLOCKED** |
 | Reason | `NETLIFY_AUTH_TOKEN` not set; `netlify login` required |
-| Git push deploy | **Not available** — git not configured in this workspace |
+| Git push deploy | **Not available** - git not configured in this workspace |
 | Production currently serving | **Previous build** (pre-implementation) |
 
 ### Deploy steps (run on your machine or CI)
@@ -73,16 +73,16 @@
 cd D:\Webiste\seoindiatech
 npm run build
 
-# Option A — Netlify CLI (recommended)
+# Option A - Netlify CLI (recommended)
 npx netlify-cli login
 npx netlify-cli link          # link to existing seoindiatech site
 npx netlify-cli deploy --prod
 
-# Option B — CI token
+# Option B - CI token
 # Set NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID, then:
 # npx netlify-cli deploy --prod --build
 
-# Option C — Git-connected Netlify
+# Option C - Git-connected Netlify
 # Commit, push to connected branch; Netlify auto-builds from netlify.toml
 ```
 
@@ -94,7 +94,7 @@ node scripts/post-deploy-live-validation.mjs
 
 ---
 
-## 3. Live production validation (2026-08-11) — FAIL (old build still live)
+## 3. Live production validation (2026-08-11) - FAIL (old build still live)
 
 **Script:** `scripts/post-deploy-live-validation.mjs`  
 **Report:** `docs/seo-master-plan/audit-reports/post-deploy-live-validation-latest.json`
@@ -118,18 +118,18 @@ node scripts/post-deploy-live-validation.mjs
 
 | URL | HTTP | Notes |
 |-----|------|-------|
-| `/` | 200 | Minor canonical note: `https://www.seoindiatech.com` (no trailing slash on homepage — acceptable) |
-| `/services/seo` | 200 | **Old title** on live: *SEO Services India \| Full-Service Digital Agency* — new build: *SEO Services in India \| SEO India Tech* |
-| `/services/technical-seo` | **404** | New page — deploy required |
+| `/` | 200 | Minor canonical note: `https://www.seoindiatech.com` (no trailing slash on homepage - acceptable) |
+| `/services/seo` | 200 | **Old title** on live: *SEO Services India \| Full-Service Digital Agency* - new build: *SEO Services in India \| SEO India Tech* |
+| `/services/technical-seo` | **404** | New page - deploy required |
 | `/services/local-seo-service` | 200 | OK |
-| `/services/international-seo` | **404** | Exists in new build — deploy required |
+| `/services/international-seo` | **404** | Exists in new build - deploy required |
 | `/services/content-marketing` | 200 | OK |
 | `/services/social-media-marketing` | 200 | OK |
 | `/services/e-commerce-seo` | 200 | OK |
 | `/services/ui-ux-design` | 200 | OK |
 | `/industries/wineries-seo` | 200 | OK |
 | `/industries/optometrist-seo` | 200 | OK |
-| `/contact-us` | 200 | **Old meta** on live — new build is enquiry-focused |
+| `/contact-us` | 200 | **Old meta** on live - new build is enquiry-focused |
 | `/seo-services/seo-services-in-noida` | 200 | OK (pre-deploy meta on live) |
 | `/seo-services/seo-services-in-delhi` | 200 | OK (pre-deploy meta on live) |
 
@@ -164,7 +164,7 @@ node scripts/post-deploy-live-validation.mjs
 
 ---
 
-## 7. Robots status (live) — PASS
+## 7. Robots status (live) - PASS
 
 **URL:** https://www.seoindiatech.com/robots.txt
 
@@ -181,7 +181,7 @@ node scripts/post-deploy-live-validation.mjs
 |------|------|-------|
 | Priority commercial pages (200) | Self-referencing `https://www.seoindiatech.com/...` | OK |
 | Homepage | `https://www.seoindiatech.com` (no path slash) | Minor inconsistency; not blocking |
-| 404 pages | N/A | — |
+| 404 pages | N/A | - |
 
 No canonical conflicts detected on live 200 pages.
 
@@ -202,7 +202,7 @@ No canonical conflicts detected on live 200 pages.
 
 ## 10. Page intent checks (live vs approved)
 
-### `/services/seo` (live — pre-deploy content)
+### `/services/seo` (live - pre-deploy content)
 
 - Title targets commercial SEO but **not yet** the approved *SEO Services in India* hub expansion.
 - Does not appear to compete aggressively with `/contact-us` on live.
@@ -217,7 +217,7 @@ No canonical conflicts detected on live 200 pages.
 
 ### `/services/technical-seo` (live)
 
-- **404** — cannot validate until deploy.
+- **404** - cannot validate until deploy.
 
 ### Expected after deploy (`/services/technical-seo`)
 
@@ -267,7 +267,7 @@ PageSpeed Insights API returned **429 (rate limited)** during this run. Re-test 
 | URL | Mobile | Desktop |
 |-----|--------|---------|
 | `/services/technical-seo` | Not available (404) | Not available (404) |
-| `/services/seo` | Rate limited | — |
+| `/services/seo` | Rate limited | - |
 
 **Manual check (after deploy):**
 
@@ -279,14 +279,14 @@ Record LCP, INP, CLS from field data where available (CrUX).
 
 ---
 
-## 14. Google Search Console — URLs to submit for indexing
+## 14. Google Search Console - URLs to submit for indexing
 
 Submit **after successful production deploy** via GSC → URL Inspection → Request indexing.  
 Do not use unsupported bulk-indexing methods.
 
 ### Priority order
 
-1. https://www.seoindiatech.com/services/technical-seo **(new — highest priority)**
+1. https://www.seoindiatech.com/services/technical-seo **(new - highest priority)**
 2. https://www.seoindiatech.com/services/seo **(materially updated hub)**
 3. https://www.seoindiatech.com/services/international-seo **(page + linking updated)**
 4. https://www.seoindiatech.com/services/local-seo-service
@@ -311,10 +311,10 @@ Do not use unsupported bulk-indexing methods.
 
 | Issue | Severity | Action |
 |-------|----------|--------|
-| **Deploy blocked** — no Netlify credentials in agent environment | **BLOCKER** | Deploy via Netlify CLI, dashboard, or git push |
+| **Deploy blocked** - no Netlify credentials in agent environment | **BLOCKER** | Deploy via Netlify CLI, dashboard, or git push |
 | Live site on old build | **HIGH** | Deploy approved implementation |
-| Live sitemap includes draft blog | **MEDIUM** | Fixed in new build — resolves on deploy |
-| Live redirects 404 for 4 aliases | **HIGH** | Fixed in `next.config.mjs` — resolves on deploy |
+| Live sitemap includes draft blog | **MEDIUM** | Fixed in new build - resolves on deploy |
+| Live redirects 404 for 4 aliases | **HIGH** | Fixed in `next.config.mjs` - resolves on deploy |
 | `/contactus` returns 308 not 301 on live | **LOW** | Verify after deploy; functionally OK |
 | PageSpeed API rate limit | **LOW** | Manual PSI after deploy |
 | 64 matrix orphan pages | **LOW** | No artificial nav; contextual links only |

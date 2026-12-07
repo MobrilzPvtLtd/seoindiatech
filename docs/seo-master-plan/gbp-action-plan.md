@@ -1,4 +1,4 @@
-# Google Business Profile Action Plan — SEO India Tech
+# Google Business Profile Action Plan - SEO India Tech
 
 **Date:** 2026-07-30  
 **Important:** This plan audits the **website's relationship** to GBP. It does **not** claim GBP optimization is complete without GBP access.
@@ -9,29 +9,29 @@
 
 | Check | Status |
 |-------|--------|
-| GBP profile link on website | **Not found** — add after verification |
+| GBP profile link on website | **Not found** - add after verification |
 | Google Maps link | **Not found** |
-| LocalBusiness schema on city pages | **Not used** (correct — cities are service areas) |
-| Organization schema with Noida address | **Present** — matches siteConfig |
-| NAP on contact page | **Present** — minor address string variance |
-| GBP optimization service page | `/services/gbp-optimization` — commercial page for clients |
+| LocalBusiness schema on city pages | **Not used** (correct - cities are service areas) |
+| Organization schema with Noida address | **Present** - matches siteConfig |
+| NAP on contact page | **Present** - minor address string variance |
+| GBP optimization service page | `/services/gbp-optimization` - commercial page for clients |
 | Local SEO service page | `/services/local-seo-service` |
 
 ---
 
 ## GBP Action Checklist
 
-### Profile completeness — **EXTERNAL ACTION REQUIRED**
+### Profile completeness - **EXTERNAL ACTION REQUIRED**
 
 | Task | Status | Notes |
 |------|--------|-------|
 | Claim/verify GBP listing | EXTERNAL | Search "SEO India Tech" + Noida on Google |
 | Primary business name | EXTERNAL | Must match website: "SEO India Tech" |
-| Primary category | EXTERNAL | e.g. Marketing agency, SEO service — choose best fit |
+| Primary category | EXTERNAL | e.g. Marketing agency, SEO service - choose best fit |
 | Secondary categories | EXTERNAL | Digital marketing, Advertising agency (if accurate) |
 | Address | EXTERNAL | Align with verified address in `local-information-needed.md` |
 | Service area | EXTERNAL | Noida + national/international if accurate for service business |
-| Phone | EXTERNAL | +91-8076676731 — must match website |
+| Phone | EXTERNAL | +91-8076676731 - must match website |
 | Website URL | EXTERNAL | https://www.seoindiatech.com |
 | Hours | EXTERNAL | Confirm before publishing (hidden on contact page) |
 
@@ -56,8 +56,8 @@
 | Task | Status |
 |------|--------|
 | Logo | EXTERNAL |
-| Office/workspace (if applicable) | EXTERNAL — real photos only |
-| Team photos | EXTERNAL — with permission |
+| Office/workspace (if applicable) | EXTERNAL - real photos only |
+| Team photos | EXTERNAL - with permission |
 | No stock-only profile | Required |
 
 ### Posts
@@ -92,7 +92,7 @@
 | `/contact-us` | Primary conversion from GBP |
 | `/services/local-seo-service` | Service depth |
 | `/services/gbp-optimization` | GBP service offering |
-| `/seo-services/seo-services-in-noida` | City page (service area — not second office) |
+| `/seo-services/seo-services-in-noida` | City page (service area - not second office) |
 
 ### Citation consistency
 
@@ -114,7 +114,7 @@ Track in GA4 as `session_source=google` + `session_campaign=gbp_profile`.
 
 ## What SEO India Tech Sells (GBP for Clients)
 
-The `/services/gbp-optimization` page describes GBP services **for clients** — do not confuse with own GBP status.
+The `/services/gbp-optimization` page describes GBP services **for clients** - do not confuse with own GBP status.
 
 ---
 
@@ -123,6 +123,6 @@ The `/services/gbp-optimization` page describes GBP services **for clients** —
 | Area | Website ready? | GBP access needed? |
 |------|----------------|-------------------|
 | NAP foundation | Mostly yes | Verify address |
-| Service pages | Yes | — |
+| Service pages | Yes | - |
 | Schema | Yes (Organization) | Add GBP URL when known |
-| GBP profile optimization | N/A | **Yes — all profile tasks** |
+| GBP profile optimization | N/A | **Yes - all profile tasks** |

@@ -6,7 +6,7 @@
   "events": [
     {
       "dataLayerEvent": "analytics_config",
-      "description": "Fired on GTM load — contains ga4_measurement_id and event list",
+      "description": "Fired on GTM load - contains ga4_measurement_id and event list",
       "gtmTrigger": "Custom Event = analytics_config"
     },
     {

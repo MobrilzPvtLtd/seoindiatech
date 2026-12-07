@@ -69,7 +69,7 @@ const LEGACY_FAQS = {
     {
       question: 'Do I still need traditional SEO if I focus on AI SEO?',
       answer:
-        'Yes. Technical health, quality content, and authority still matter for rankings. AI SEO adds answer-ready formatting—it does not replace fundamentals.',
+        'Yes. Technical health, quality content, and authority still matter for rankings. AI SEO adds answer-ready formatting-it does not replace fundamentals.',
     },
     {
       question: 'How do I get started with AI SEO?',

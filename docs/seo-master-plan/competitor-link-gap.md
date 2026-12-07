@@ -1,7 +1,7 @@
-# Competitor Link Gap Analysis — SEO India Tech
+# Competitor Link Gap Analysis - SEO India Tech
 
 **Date:** 2026-07-30  
-**Method:** Competitors identified from site positioning (AI SEO, GEO, AEO, India + global/Europe) and live search results — **not assumed**.
+**Method:** Competitors identified from site positioning (AI SEO, GEO, AEO, India + global/Europe) and live search results - **not assumed**.
 
 ---
 
@@ -52,7 +52,7 @@
 |------------|--------|--------------|
 | Growzai | growzai.com | Local + maps + India city content |
 | UnSocialAI | unsocialai.com | Local SEO India positioning |
-| Generic local agencies | Various Noida "SEO company" sites | Map pack competition — usually weak editorial links |
+| Generic local agencies | Various Noida "SEO company" sites | Map pack competition - usually weak editorial links |
 
 ---
 
@@ -75,7 +75,7 @@ For each competitor, run in Ahrefs/Semrush:
 
 ## Competitor Link Strength Signals (Public Observations)
 
-*These are observable content/positioning signals — not verified backlink counts.*
+*These are observable content/positioning signals - not verified backlink counts.*
 
 ### seoindia.co
 
@@ -96,7 +96,7 @@ For each competitor, run in Ahrefs/Semrush:
 | "AI-first SEO agency India" clear positioning | Competes directly with `/services/ai-seo` |
 | Revenue-focused messaging | May earn business press links |
 
-**Gap opportunity:** Original research on AI search ROI (DATA REQUIRED) — opositive emphasizes measurable campaigns
+**Gap opportunity:** Original research on AI search ROI (DATA REQUIRED) - opositive emphasizes measurable campaigns
 
 ### cyberelite.in
 
@@ -114,7 +114,7 @@ For each competitor, run in Ahrefs/Semrush:
 | Active blog (e.g. WordPress AI plugins 2026) | Tool/listicle content earns natural links |
 | Delhi local + pan-India pages | Local SEO link patterns |
 
-**Gap:** SEO India Tech has checklists but fewer **tool/listicle** assets — see linkable asset ranking in final report
+**Gap:** SEO India Tech has checklists but fewer **tool/listicle** assets - see linkable asset ranking in final report
 
 ### redefineroi.com / preevee.in
 
@@ -136,15 +136,15 @@ For each competitor, run in Ahrefs/Semrush:
 
 | Asset type | Who uses it | SEO India Tech status |
 |------------|-------------|----------------------|
-| AI SEO / GEO explainers | Most AI competitors | **Strong** — premium blogs + services |
-| llms.txt / AI crawler guides | Cyber Elite, Preevee | **Built** — promote for links |
-| Original research / surveys | Preevee (claimed), larger agencies | **Missing** — DATA REQUIRED |
-| Free tools / calculators | Growzai, some SaaS | **Partial** — ROI blog, no interactive tool |
-| SEO checklists (downloadable) | Common | **Strong** — multiple live checklists |
-| Case studies with data | Established agencies | **Gap** — need verified client data |
-| Guest posts on industry blogs | All major competitors | **Not started** — prospect list needed |
+| AI SEO / GEO explainers | Most AI competitors | **Strong** - premium blogs + services |
+| llms.txt / AI crawler guides | Cyber Elite, Preevee | **Built** - promote for links |
+| Original research / surveys | Preevee (claimed), larger agencies | **Missing** - DATA REQUIRED |
+| Free tools / calculators | Growzai, some SaaS | **Partial** - ROI blog, no interactive tool |
+| SEO checklists (downloadable) | Common | **Strong** - multiple live checklists |
+| Case studies with data | Established agencies | **Gap** - need verified client data |
+| Guest posts on industry blogs | All major competitors | **Not started** - prospect list needed |
 | Podcast / webinar appearances | Mid-large agencies | **Opportunity** |
-| International SEO guides | SEOIndia, opositive | **Strong** — European cluster |
+| International SEO guides | SEOIndia, opositive | **Strong** - European cluster |
 
 ---
 
@@ -168,14 +168,14 @@ For each competitor, run in Ahrefs/Semrush:
 | YourStory, Inc42 | Startup/tech PR (factual milestones only) | MEDIUM |
 | NASSCOM community | B2B tech ecosystem | MEDIUM |
 | Local Noida business chambers | Legitimate membership/directory | MEDIUM |
-| Digital marketing communities (LinkedIn, Slack) | Expert participation — not link spam | MEDIUM |
+| Digital marketing communities (LinkedIn, Slack) | Expert participation - not link spam | MEDIUM |
 
 ### European
 
 | Channel | Opportunity | Relevance |
 |---------|-------------|-----------|
 | EU marketing blogs | European SEO trends article (existing asset) | HIGH |
-| Country business press (UK, DE, etc.) | Expert commentary — verify facts | MEDIUM |
+| Country business press (UK, DE, etc.) | Expert commentary - verify facts | MEDIUM |
 | International SEO resource pages | Link to international guide | HIGH |
 
 ---
@@ -189,7 +189,7 @@ For each competitor, run in Ahrefs/Semrush:
 | Tool-based links | Growzai-style content | Interactive checklist / AI readiness tool | **HIGH** |
 | Technical thought leadership | Cyber Elite llms.txt | Promote AI layer + publish implementation guide | **MEDIUM** |
 | Award/event links | RepIndia etc. | Only pursue legitimate awards | **LOW** |
-| Directory mass links | Low-tier competitors | **REJECT** — do not copy |
+| Directory mass links | Low-tier competitors | **REJECT** - do not copy |
 
 ---
 
@@ -197,9 +197,9 @@ For each competitor, run in Ahrefs/Semrush:
 
 Run link intersect / gap analysis on these 3 first (diverse positioning):
 
-1. **seoindia.co** — closest brand/positioning overlap
-2. **cyberelite.in** — AI/GEO technical peer
-3. **growzai.com** — content-led link acquisition
+1. **seoindia.co** - closest brand/positioning overlap
+2. **cyberelite.in** - AI/GEO technical peer
+3. **growzai.com** - content-led link acquisition
 
 Optional fourth: **opositive.io** (commercial AI SEO)
 
@@ -219,9 +219,9 @@ Optional fourth: **opositive.io** (commercial AI SEO)
 
 Monitor competitor mention pages for:
 
-- "Best SEO agencies in India" listicles — pitch for inclusion **only** with verifiable credentials
-- "AI SEO agencies" roundups — growing category
-- European "SEO agency" directories — qualify before outreach
+- "Best SEO agencies in India" listicles - pitch for inclusion **only** with verifiable credentials
+- "AI SEO agencies" roundups - growing category
+- European "SEO agency" directories - qualify before outreach
 
 **Do not pay for placement in low-quality listicles.**
 

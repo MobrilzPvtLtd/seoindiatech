@@ -1,8 +1,8 @@
-# Keyword → URL Mapping — SEO India Tech
+# Keyword → URL Mapping - SEO India Tech
 
 **Site:** https://www.seoindiatech.com  
 **Date:** 2026-08-11  
-**Implementation:** Complete — see [SEO-IMPLEMENTATION-REPORT.md](docs/seo-master-plan/SEO-IMPLEMENTATION-REPORT.md)
+**Implementation:** Complete - see [SEO-IMPLEMENTATION-REPORT.md](docs/seo-master-plan/SEO-IMPLEMENTATION-REPORT.md)
 
 **Related:** [SEO-AUDIT.md](./SEO-AUDIT.md) · [IMPLEMENTATION-PLAN.md](docs/seo-master-plan/IMPLEMENTATION-PLAN.md)
 
@@ -12,16 +12,16 @@
 
 | Role | Canonical URL | Alias URLs (301 → canonical) |
 |------|---------------|------------------------------|
-| Primary India SEO commercial hub | `/services/seo` | — |
-| Technical SEO commercial | `/services/technical-seo` | — (live) |
-| Local SEO India | `/services/local-seo-service` | — |
-| Content marketing India | `/services/content-marketing` | — |
-| Social media marketing India | `/services/social-media-marketing` | — |
+| Primary India SEO commercial hub | `/services/seo` | - |
+| Technical SEO commercial | `/services/technical-seo` | - (live) |
+| Local SEO India | `/services/local-seo-service` | - |
+| Content marketing India | `/services/content-marketing` | - |
+| Social media marketing India | `/services/social-media-marketing` | - |
 | WooCommerce / e-commerce SEO | `/services/e-commerce-seo` | `/services/woocommerce-seo` |
-| International SEO | `/services/international-seo` | — |
+| International SEO | `/services/international-seo` | - |
 | SEO web design | `/services/ui-ux-design` | `/services/seo-web-design` |
-| Winery SEO | `/industries/wineries-seo` | — |
-| Optometrist SEO | `/industries/optometrist-seo` | — |
+| Winery SEO | `/industries/wineries-seo` | - |
+| Optometrist SEO | `/industries/optometrist-seo` | - |
 | Noida Sector 63 | `/seo-services/seo-services-in-noida` | `/locations/noida` |
 | Delhi SEO | `/seo-services/seo-services-in-delhi` | `/locations/delhi` |
 | Contact (not SEO commercial) | `/contact-us` | `/contactus` → `/contact-us` |
@@ -34,7 +34,7 @@
 
 | Keyword | Search intent | Primary URL | Existing URL today | Action | Priority |
 |---------|---------------|-------------|-------------------|--------|----------|
-| seo india | Commercial — hire SEO in India | `/services/seo` | `/services/seo` | **EXPAND** hub content + internal links | P0 |
+| seo india | Commercial - hire SEO in India | `/services/seo` | `/services/seo` | **EXPAND** hub content + internal links | P0 |
 | seo in india | Commercial | `/services/seo` | `/services/seo` | **EXPAND** | P0 |
 | india seo | Commercial | `/services/seo` | `/services/seo` | **EXPAND** | P0 |
 | seo agency india | Commercial | `/services/seo` | `/services/seo` | **EXPAND**; de-cannibalize contact | P0 |
@@ -56,14 +56,14 @@
 | search engine optimization india | Commercial | `/services/seo` | `/services/seo` | **EXPAND** | P0 |
 | search engine optimization services in india | Commercial | `/services/seo` | `/services/seo` | **EXPAND** | P0 |
 | search engine optimisation india | Commercial | `/services/seo` | `/services/seo` | **EXPAND** | P1 |
-| seo marketing india | Commercial — SEO as marketing channel | `/services/seo` | `/` + `/services/seo` overlap | **MAP** to hub; reduce homepage commercial overlap | P0 |
+| seo marketing india | Commercial - SEO as marketing channel | `/services/seo` | `/` + `/services/seo` overlap | **MAP** to hub; reduce homepage commercial overlap | P0 |
 | seo marketing in india | Commercial | `/services/seo` | `/` + `/services/seo` overlap | **MAP** to hub | P0 |
-| technical seo services india | Commercial — technical SEO service | `/services/technical-seo` | **None** (blog only) | **CREATE** page + metadata | P0 |
+| technical seo services india | Commercial - technical SEO service | `/services/technical-seo` | **None** (blog only) | **CREATE** page + metadata | P0 |
 | technical seo company india | Commercial | `/services/technical-seo` | **None** | **CREATE** | P0 |
 | technical seo agency india | Commercial | `/services/technical-seo` | **None** | **CREATE** | P0 |
 | technical seo consultant india | Commercial | `/services/technical-seo` | **None** | **CREATE** | P1 |
 | technical seo services | Commercial (generic) | `/services/technical-seo` | **None** | **CREATE**; India context on page | P1 |
-| local seo india | Commercial — local SEO | `/services/local-seo-service` | `/services/local-seo-service` | **KEEP**; verify metadata | P1 |
+| local seo india | Commercial - local SEO | `/services/local-seo-service` | `/services/local-seo-service` | **KEEP**; verify metadata | P1 |
 | local seo services | Commercial | `/services/local-seo-service` | `/services/local-seo-service` | **KEEP**; link from SEO hub | P1 |
 | local seo services in india | Commercial | `/services/local-seo-service` | `/services/local-seo-service` | **KEEP** | P1 |
 | local seo company india | Commercial | `/services/local-seo-service` | `/services/local-seo-service` | **KEEP** | P1 |
@@ -72,10 +72,10 @@
 | content marketing services in india | Commercial | `/services/content-marketing` | `/services/content-marketing` | **KEEP** | P2 |
 | social media marketing in india | Commercial | `/services/social-media-marketing` | `/services/social-media-marketing` | **KEEP** | P2 |
 | social media marketing service in india | Commercial | `/services/social-media-marketing` | `/services/social-media-marketing` | **KEEP** | P2 |
-| woocommerce seo agency in india | Commercial — store SEO | `/services/e-commerce-seo` | `/services/e-commerce-seo` | **KEEP**; alias `/services/woocommerce-seo` 301 | P2 |
-| international seo agency india | Commercial — export markets | `/services/international-seo` | `/services/international-seo` | **LINK** from SEO hub + matrix | P1 |
+| woocommerce seo agency in india | Commercial - store SEO | `/services/e-commerce-seo` | `/services/e-commerce-seo` | **KEEP**; alias `/services/woocommerce-seo` 301 | P2 |
+| international seo agency india | Commercial - export markets | `/services/international-seo` | `/services/international-seo` | **LINK** from SEO hub + matrix | P1 |
 | international seo services india | Commercial | `/services/international-seo` | `/services/international-seo` | **LINK** + metadata tweak | P2 |
-| seo website design company in india | Commercial — SEO + design | `/services/ui-ux-design` | `/services/ui-ux-design` | **KEEP**; alias `/services/seo-web-design` 301 | P2 |
+| seo website design company in india | Commercial - SEO + design | `/services/ui-ux-design` | `/services/ui-ux-design` | **KEEP**; alias `/services/seo-web-design` 301 | P2 |
 | web design seo company india | Commercial | `/services/ui-ux-design` | `/services/ui-ux-design` | **KEEP** | P2 |
 | seo for wineries | Industry commercial | `/industries/wineries-seo` | `/industries/wineries-seo` | **EXPAND** topical sections | P2 |
 | winery seo | Industry commercial | `/industries/wineries-seo` | `/industries/wineries-seo` | **EXPAND** | P2 |
@@ -90,7 +90,7 @@
 | search engine optimization services delhi | Local commercial | `/seo-services/seo-services-in-delhi` | same | **ENHANCE** | P2 |
 | seo company delhi / seo services delhi | Local commercial | `/seo-services/seo-services-in-delhi` | same | **ENHANCE** body where factual | P2 |
 | contact seo india tech | Contact / enquiry | `/contact-us` | `/contact-us` | **KEEP** indexable; contact-focused meta | P1 |
-| seo india (on contact page) | **Misaligned** — cannibalization | `/services/seo` | `/contact-us` (GSC) | **DE-TARGET** on contact; link to hub | P0 |
+| seo india (on contact page) | **Misaligned** - cannibalization | `/services/seo` | `/contact-us` (GSC) | **DE-TARGET** on contact; link to hub | P0 |
 
 ---
 

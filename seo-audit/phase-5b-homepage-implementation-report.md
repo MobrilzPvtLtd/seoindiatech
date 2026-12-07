@@ -1,4 +1,4 @@
-# Phase 5b — Homepage SEO Implementation Report
+# Phase 5b - Homepage SEO Implementation Report
 
 **Date:** 2026-08-12  
 **URL:** https://www.seoindiatech.com/  
@@ -48,7 +48,7 @@
 | **H1 text** | Search & Performance Marketing Agency | SEO Company in India That Drives Sustainable Growth |
 | **H1 count** | 1 | 1 |
 
-Hero H1 uses a visual line break between “India” and “That Drives” — one semantic H1, no second H1 introduced.
+Hero H1 uses a visual line break between “India” and “That Drives” - one semantic H1, no second H1 introduced.
 
 ---
 
@@ -78,7 +78,7 @@ Hero H1 uses a visual line break between “India” and “That Drives” — o
 | Testimonials | Our Client Success Stories! | What Our Clients Say |
 | FAQ | Frequently Asked Questions | Frequently Asked Questions (unchanged) |
 
-**Preserved (not forced to change):** Benefits (“How We Create A Difference!”), AuthorityBand, SeoHubBand, Blog — still present; hierarchy now leads with SEO sections above them.
+**Preserved (not forced to change):** Benefits (“How We Create A Difference!”), AuthorityBand, SeoHubBand, Blog - still present; hierarchy now leads with SEO sections above them.
 
 ---
 
@@ -136,7 +136,7 @@ All are real `<a href>` elements, not text-only labels.
 
 ---
 
-## 9. QA Results (local build — `npm run build` + `node scripts/audit-homepage-local.mjs`)
+## 9. QA Results (local build - `npm run build` + `node scripts/audit-homepage-local.mjs`)
 
 | Check | Result |
 |-------|--------|
@@ -162,12 +162,12 @@ All are real `<a href>` elements, not text-only labels.
 
 ## 10. Remaining Issues / Follow-ups (not in Phase 5b scope)
 
-1. **Deploy required** — GSC baseline still reflects old live homepage until Netlify/production deploy.
-2. **FAQ SSR** — FAQ accordion is client-only (`ssr: false`); consider SSR enablement in a future technical SEO pass.
-3. **Benefits section H2** — Still “How We Create A Difference!” (marketing framing; not blocking SEO-first hierarchy).
-4. **OG image** — Still default logo (`sit-transparent.png`); weak social preview (Phase 5 P2 finding).
-5. **Canonical trailing slash** — Homepage canonical has no trailing slash (`https://www.seoindiatech.com`); unchanged by design.
-6. **GSC monitoring** — After deploy, monitor impressions/clicks for 2–4 weeks on homepage queries before Phase 6 (SEO Services page).
+1. **Deploy required** - GSC baseline still reflects old live homepage until Netlify/production deploy.
+2. **FAQ SSR** - FAQ accordion is client-only (`ssr: false`); consider SSR enablement in a future technical SEO pass.
+3. **Benefits section H2** - Still “How We Create A Difference!” (marketing framing; not blocking SEO-first hierarchy).
+4. **OG image** - Still default logo (`sit-transparent.png`); weak social preview (Phase 5 P2 finding).
+5. **Canonical trailing slash** - Homepage canonical has no trailing slash (`https://www.seoindiatech.com`); unchanged by design.
+6. **GSC monitoring** - After deploy, monitor impressions/clicks for 2–4 weeks on homepage queries before Phase 6 (SEO Services page).
 
 ---
 

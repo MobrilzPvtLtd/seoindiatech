@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Identify SEO opportunities from Search Console data. **Recommendations only** — no automatic page changes.
+Identify SEO opportunities from Search Console data. **Recommendations only** - no automatic page changes.
 
 ---
 
@@ -36,15 +36,15 @@ Same as #1 but page-level in GSC Pages report.
 
 | Signal | Threshold | Action |
 |--------|-----------|--------|
-| New query in top 100 | — | Classify; assess landing page fit |
-| Impressions +50% MoM | — | Monitor; consider content support |
+| New query in top 100 | - | Classify; assess landing page fit |
+| Impressions +50% MoM | - | Monitor; consider content support |
 
 ### 5. Declining Queries
 
 | Signal | Threshold | Action |
 |--------|-----------|--------|
 | Clicks -30% MoM | Position stable | Check CTR/title; competitor SERP changes |
-| Position dropped >5 | — | Content refresh audit; not auto-rewrite |
+| Position dropped >5 | - | Content refresh audit; not auto-rewrite |
 
 ### 6. New Queries
 
@@ -63,7 +63,7 @@ Multiple URLs ranking for same query cluster.
 | Same query → 2+ URLs in GSC | GSC page+query export |
 | Overlapping title keywords | seo-performance-audit |
 
-**Action:** Consolidate internal links; differentiate intent — do not merge URLs without approval.
+**Action:** Consolidate internal links; differentiate intent - do not merge URLs without approval.
 
 ### 9. Commercial Queries Without Conversions
 
@@ -76,7 +76,7 @@ Multiple URLs ranking for same query cluster.
 
 INFORMATIONAL blog posts with commercial query overlap.
 
-**Action:** Add contextual internal links to service pages — manual editorial review.
+**Action:** Add contextual internal links to service pages - manual editorial review.
 
 ---
 
@@ -86,7 +86,7 @@ INFORMATIONAL blog posts with commercial query overlap.
 2. Flag position 4-20 with impressions > 100
 3. Flag CTR outliers (impressions > 500, CTR < 2%)
 4. Cross-reference with GA4 conversions by landing page
-5. Add to weekly report "Recommended Actions" — max 10 items
+5. Add to weekly report "Recommended Actions" - max 10 items
 
 ---
 
@@ -111,4 +111,4 @@ INFORMATIONAL blog posts with commercial query overlap.
 
 ## Data Status
 
-**BASELINE DATA REQUIRED** — framework ready; no fabricated opportunity rows.
+**BASELINE DATA REQUIRED** - framework ready; no fabricated opportunity rows.

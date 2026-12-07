@@ -2,7 +2,7 @@
 
 **Site:** https://www.seoindiatech.com
 **Audit date:** 2026-08-12
-**Phase:** AUDIT ONLY — no URLs deleted, no noindex, no redirects, no URL structure changes.
+**Phase:** AUDIT ONLY - no URLs deleted, no noindex, no redirects, no URL structure changes.
 
 ---
 
@@ -29,11 +29,11 @@
 
 **No redirect responses** on sitemap URLs at fetch time.
 
-**Canonical:** All checked URLs self-canonical or match expected path (homepage apex without trailing slash — sitewide pattern).
+**Canonical:** All checked URLs self-canonical or match expected path (homepage apex without trailing slash - sitewide pattern).
 
 ---
 
-## 2. lastmod audit — CRITICAL
+## 2. lastmod audit - CRITICAL
 
 **Rule:** lastmod must reflect actual content modification, never future publishing schedules.
 
@@ -46,11 +46,11 @@
 
 **Root cause:** utils/sitemapBuilder.js maps blog slugs to BLOG_CATALOG.datePublished. Staggered future dates are editorial calendar, not modification timestamps.
 
-**Pages without lastmod:** All non-blog URLs — no lastmod tag. Acceptable; omitting is better than false dates.
+**Pages without lastmod:** All non-blog URLs - no lastmod tag. Acceptable; omitting is better than false dates.
 
 ### Recommended lastmod implementation (document only)
 
-1. Remove future datePublished from sitemap — use dateModified on real edits, or omit lastmod.
+1. Remove future datePublished from sitemap - use dateModified on real edits, or omit lastmod.
 2. Never set lastmod on sitemap regeneration alone.
 3. Blog: lastmod only if datePublished <= today or dateModified is set.
 4. Premium pages: optional content version metadata when override files change.
@@ -86,22 +86,22 @@ Full inventory: seo-audit/url-inventory.csv
 
 ## 5. City page audit
 
-**Do not delete or noindex** — recommendations only.
+**Do not delete or noindex** - recommendations only.
 
 | City | Slug | Content type | Thin risk | Recommendation |
 |------|------|--------------|-----------|----------------|
-| Chandigarh | seo-services-in-chandigarh | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Hyderabad | seo-services-in-hyderabad | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Jaipur | seo-services-in-jaipur | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Mumbai | seo-services-in-mumbai | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Pune | seo-services-in-pune | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Noida | seo-services-in-noida | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
-| Delhi | seo-services-in-delhi | Custom block | LOW | UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo |
+| Chandigarh | seo-services-in-chandigarh | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Hyderabad | seo-services-in-hyderabad | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Jaipur | seo-services-in-jaipur | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Mumbai | seo-services-in-mumbai | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Pune | seo-services-in-pune | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Noida | seo-services-in-noida | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
+| Delhi | seo-services-in-delhi | Custom block | LOW | UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo |
 
 ### City cross-findings
 
-- Bangalore, Chennai, Kolkata, Gurgaon: identical buildCityPage() template — doorway/thin risk.
-- Chandigarh, Hyderabad, Jaipur, Mumbai, Pune, Noida, Delhi: longer custom content — lower thin risk.
+- Bangalore, Chennai, Kolkata, Gurgaon: identical buildCityPage() template - doorway/thin risk.
+- Chandigarh, Hyderabad, Jaipur, Mumbai, Pune, Noida, Delhi: longer custom content - lower thin risk.
 - No unique local case studies in codebase for any city.
 - Cannibalisation risk MEDIUM vs /services/seo and /services/local-seo-service.
 - Delhi/Noida have stronger title differentiation.
@@ -112,9 +112,9 @@ Full inventory: seo-audit/url-inventory.csv
 
 **Total:** 41 industry URLs
 
-**Priority (GSC):** wineries-seo, optometrist-seo, accountants-seo, doctor-physician-seo — custom keywordIndustryOverrides.
+**Priority (GSC):** wineries-seo, optometrist-seo, accountants-seo, doctor-physician-seo - custom keywordIndustryOverrides.
 
-**Remaining ~37 pages:** premium template — optimize only where GSC shows demand; do not create new industry URLs without mapping gap.
+**Remaining ~37 pages:** premium template - optimize only where GSC shows demand; do not create new industry URLs without mapping gap.
 
 ---
 
@@ -157,4 +157,4 @@ Map existing blogs to parent services. Do not create new blogs. India-focused le
 
 ---
 
-*Generated by scripts/generate-sitemap-url-audit.mjs — audit only, no site modifications.*
+*Generated by scripts/generate-sitemap-url-audit.mjs - audit only, no site modifications.*

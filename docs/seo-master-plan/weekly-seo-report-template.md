@@ -120,8 +120,8 @@ Position 4-20 (max 5):
 
 ## Technical SEO
 
-- `npm run seo:audit-technical` — [PASS / issues]
-- `npm run seo:analytics-health` — [PASS / issues]
+- `npm run seo:audit-technical` - [PASS / issues]
+- `npm run seo:analytics-health` - [PASS / issues]
 - New 404s: [count]
 - CWV: [summary from GSC]
 
@@ -139,7 +139,7 @@ Position 4-20 (max 5):
 
 ## Authority
 
-- New referring domains: [Ahrefs/GSC — EXTERNAL]
+- New referring domains: [Ahrefs/GSC - EXTERNAL]
 - Unlinked mentions: [Phase 6 tracker]
 
 ---
@@ -158,4 +158,4 @@ Position 4-20 (max 5):
 2. 
 3. 
 
-**Max 10 items — human prioritized.**
+**Max 10 items - human prioritized.**

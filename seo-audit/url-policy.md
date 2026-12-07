@@ -1,4 +1,4 @@
-# URL Policy — SEO India Tech
+# URL Policy - SEO India Tech
 
 **Locked:** 2026-08-13  
 **Canonical host:** `https://www.seoindiatech.com`
@@ -32,4 +32,4 @@ Every sitemap `<loc>` must equal `absoluteUrl(path)` for that path.
 
 ## Do not cite non-existent URLs
 
-Example removed: `/industries/law-firm-seo` — use `/blog/seo-law-firms-complete-guide` for law firm SEO content.
+Example removed: `/industries/law-firm-seo` - use `/blog/seo-law-firms-complete-guide` for law firm SEO content.

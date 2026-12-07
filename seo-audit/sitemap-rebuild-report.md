@@ -21,15 +21,15 @@
 | Hold URLs excluded | 37 |
 | Non-wave blogs excluded | 20 (still indexable, not in sitemap) |
 
-Activate with `SITEMAP_PUBLISH_MODE=indexed_waves` — see `gsc-gate.md`.
+Activate with `SITEMAP_PUBLISH_MODE=indexed_waves` - see `gsc-gate.md`.
 
 ## Files changed
 
-- `utils/sitemapBuilder.js` — quality-first XML (loc + optional lastmod)
+- `utils/sitemapBuilder.js` - quality-first XML (loc + optional lastmod)
 - `utils/sitemapLastmodRegistry.js` + `seo-audit/page-lastmod.json`
-- `utils/sitemapWaveConfig.js` — wave lists and filtering
-- `scripts/validate-sitemap.mjs` — loc alignment, lastmod %, noise tag check
-- `scripts/qa-sitemap-waves.mjs` — wave QA
+- `utils/sitemapWaveConfig.js` - wave lists and filtering
+- `scripts/validate-sitemap.mjs` - loc alignment, lastmod %, noise tag check
+- `scripts/qa-sitemap-waves.mjs` - wave QA
 
 ## Validation
 
@@ -42,4 +42,4 @@ SITEMAP_WAVE_QA PASS
 
 ## URL policy
 
-See `seo-audit/url-policy.md` — canonical host `www`, no trailing slash on paths, homepage loc without slash.
+See `seo-audit/url-policy.md` - canonical host `www`, no trailing slash on paths, homepage loc without slash.

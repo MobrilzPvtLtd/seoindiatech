@@ -56,7 +56,7 @@ export default function ComparisonTable({ data }) {
         className="mb-10"
       />
 
-      {/* Mobile: stacked cards — no horizontal table scroll */}
+      {/* Mobile: stacked cards - no horizontal table scroll */}
       <div className="space-y-4 md:hidden">
         {data.rows.map((row) => (
           <article

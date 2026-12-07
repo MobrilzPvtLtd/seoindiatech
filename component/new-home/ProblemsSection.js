@@ -156,7 +156,7 @@ const ProblemsSection = () => {
           </h2>
           <p className="mt-5 text-base md:text-lg leading-relaxed text-muted">
             Whether you are launching online or scaling an existing presence, we diagnose what blocks
-            visibility and leads — then build SEO-first programs that deliver measurable growth.
+            visibility and leads - then build SEO-first programs that deliver measurable growth.
           </p>
           <Link
             href="/contact-us"

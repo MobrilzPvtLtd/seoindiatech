@@ -40,7 +40,7 @@
 - Homepage hub band: 8 commercial hubs (seo, technical, local, ecommerce, wineries, industries, blog, packages)
 - SEO hub links to priority industries including accountants and doctor-physician
 - Matrix coverage: 100% (747 rows)
-- Orphan pages in matrix: 64 (expected for deep blog/industry URLs — not blocking)
+- Orphan pages in matrix: 64 (expected for deep blog/industry URLs - not blocking)
 
 ---
 
@@ -56,7 +56,7 @@
 ## Known low-priority items
 
 1. Homepage canonical uses apex without trailing slash (consistent sitewide pattern).
-2. 64 matrix orphan URLs — monitor; no action unless GSC shows crawl waste.
+2. 64 matrix orphan URLs - monitor; no action unless GSC shows crawl waste.
 3. PageSpeed field testing deferred to post-deploy (manual PSI recommended).
 
 ---
@@ -69,4 +69,4 @@
 - [x] Priority pages have targeted title/H1
 - [x] Internal link matrix 100% present
 - [x] No URL architecture violations
-- [ ] Production live validation (`npm run seo:post-deploy`) — run after deploy
+- [ ] Production live validation (`npm run seo:post-deploy`) - run after deploy

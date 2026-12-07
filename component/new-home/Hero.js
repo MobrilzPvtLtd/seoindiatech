@@ -77,7 +77,7 @@ const Hero = () => {
 
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/80 sm:text-[15px] mx-auto lg:mx-0">
               Data-driven SEO strategies that improve search visibility, qualified traffic and sustainable
-              business growth — powered by 14+ years of experience and modern AI search expertise.
+              business growth - powered by 14+ years of experience and modern AI search expertise.
             </p>
 
             <div className="mt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">

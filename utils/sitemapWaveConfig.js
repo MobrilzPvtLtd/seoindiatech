@@ -1,6 +1,6 @@
 /**
  * Index wave configuration for sitemap, llms.txt, and optional wave filtering.
- * **Production policy:** full indexation — all 115 URLs in sitemap, no content noindex.
+ * **Production policy:** full indexation - all 115 URLs in sitemap, no content noindex.
  * Wave lists remain for planning/QA only unless SITEMAP_PUBLISH_MODE=indexed_waves is set explicitly.
  */
 
@@ -18,7 +18,7 @@ export function shouldNoindexPath(_path) {
   return isHoldPath(_path)
 }
 
-/** Wave 1 — always index (~28 URLs) */
+/** Wave 1 - always index (~28 URLs) */
 export const WAVE_1_CORE = [
   '/',
   '/who-we-are',
@@ -56,7 +56,7 @@ export const WAVE_1_BLOGS = [
   '/blog/local-seo-guide-indian-businesses-2026',
 ]
 
-/** Wave 1 leftover — index after Wave 1 core is clean in GSC */
+/** Wave 1 leftover - index after Wave 1 core is clean in GSC */
 export const WAVE_1_LEFTOVER_SERVICES = [
   '/services/paid-advertising',
   '/services/design-and-development',
@@ -78,7 +78,7 @@ export const WAVE_1_LEFTOVER_SOLUTIONS = [
   '/solution/workflow',
 ]
 
-/** Wave 2 — industries (after uniqueness test) */
+/** Wave 2 - industries (after uniqueness test) */
 export const WAVE_2_INDUSTRY_SLUGS = [
   'dentist-seo',
   'plastic-surgery-seo',
@@ -92,7 +92,7 @@ export const WAVE_2_INDUSTRY_SLUGS = [
   'roofers-seo',
 ]
 
-/** Wave 2 — cities (local proof) */
+/** Wave 2 - cities (local proof) */
 export const WAVE_2_CITY_SLUGS = [
   'seo-services-in-noida',
   'seo-services-in-delhi',
@@ -101,7 +101,7 @@ export const WAVE_2_CITY_SLUGS = [
   'seo-services-in-bangalore',
 ]
 
-/** Hold — noindex + exclude from sitemap when indexed_waves mode active */
+/** Hold - noindex + exclude from sitemap when indexed_waves mode active */
 export const HOLD_INDUSTRY_SLUGS = [
   'fertility-clinic-seo',
   'optometrist-seo',

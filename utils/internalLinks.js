@@ -113,7 +113,7 @@ export const INTERNAL_LINK_CATALOG = [
   {
     href: '/services/app-store-optimization',
     title: 'App Store Optimization',
-    description: 'ASO for iOS and Android — metadata, ratings, and conversion optimization.',
+    description: 'ASO for iOS and Android - metadata, ratings, and conversion optimization.',
   },
   {
     href: '/services/answer-engine-optimization',

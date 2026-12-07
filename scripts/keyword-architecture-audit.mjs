@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Keyword architecture audit — validates one canonical URL per keyword cluster.
+ * Keyword architecture audit - validates one canonical URL per keyword cluster.
  * Run: npm run seo:keyword-architecture
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'fs'

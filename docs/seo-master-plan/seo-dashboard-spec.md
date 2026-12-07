@@ -17,7 +17,7 @@
 
 ---
 
-## TAB 1 — Executive Overview
+## TAB 1 - Executive Overview
 
 | Widget | Metric | Source |
 |--------|--------|--------|
@@ -31,7 +31,7 @@
 
 ---
 
-## TAB 2 — Organic Search
+## TAB 2 - Organic Search
 
 - Clicks, impressions, CTR, position (28d / 90d)
 - Device split (mobile/desktop)
@@ -39,7 +39,7 @@
 
 ---
 
-## TAB 3 — Search Console
+## TAB 3 - Search Console
 
 - Indexing status breakdown
 - Sitemap health
@@ -48,7 +48,7 @@
 
 ---
 
-## TAB 4 — Queries
+## TAB 4 - Queries
 
 - Top 100 queries with classification column
 - Category pie chart (BRAND, COMMERCIAL, LOCAL, etc.)
@@ -57,7 +57,7 @@
 
 ---
 
-## TAB 5 — Landing Pages
+## TAB 5 - Landing Pages
 
 Columns per `seo-performance-audit.md`:
 
@@ -67,7 +67,7 @@ Filter by page_type.
 
 ---
 
-## TAB 6 — Services
+## TAB 6 - Services
 
 Filter: `page_type = service`
 
@@ -77,7 +77,7 @@ All 17 service URLs from sitemap.
 
 ---
 
-## TAB 7 — Blogs
+## TAB 7 - Blogs
 
 Filter: `page_type = blog`
 
@@ -87,23 +87,23 @@ Flags: high traffic/low conv, declining traffic.
 
 ---
 
-## TAB 8 — Industries
+## TAB 8 - Industries
 
 Filter: `page_type = industry`
 
-41 industry pages — clicks, sessions, leads.
+41 industry pages - clicks, sessions, leads.
 
 ---
 
-## TAB 9 — Cities
+## TAB 9 - Cities
 
 Filter: `page_type = city`
 
-11 city pages — local queries, phone clicks, form submissions.
+11 city pages - local queries, phone clicks, form submissions.
 
 ---
 
-## TAB 10 — Conversions
+## TAB 10 - Conversions
 
 Funnel visualization:
 ```
@@ -116,7 +116,7 @@ By page_type, form_name, cta_location.
 
 ---
 
-## TAB 11 — Technical SEO
+## TAB 11 - Technical SEO
 
 - Automated audit summary (weekly JSON from `seo-technical-audit`)
 - 404 count (GSC)
@@ -126,7 +126,7 @@ By page_type, form_name, cta_location.
 
 ---
 
-## TAB 12 — AI/LLM
+## TAB 12 - AI/LLM
 
 | Metric | Status |
 |--------|--------|
@@ -139,23 +139,23 @@ Mark each metric OBSERVED / ESTIMATED / NOT AVAILABLE.
 
 ---
 
-## TAB 13 — Authority
+## TAB 13 - Authority
 
-- Referring domains (Ahrefs/Moz — external)
+- Referring domains (Ahrefs/Moz - external)
 - New backlinks
 - PR placements (Phase 6 calendar)
 - Citation count
 
 ---
 
-## TAB 14 — Recommendations
+## TAB 14 - Recommendations
 
 Auto-populated from:
 - Query opportunity framework
 - Technical audit OPEN issues
 - Content cannibalization flags (Phase 5)
 
-**Human review required** — not auto-implemented.
+**Human review required** - not auto-implemented.
 
 ---
 

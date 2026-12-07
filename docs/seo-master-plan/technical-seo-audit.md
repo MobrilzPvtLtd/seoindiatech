@@ -1,4 +1,4 @@
-# Technical SEO Audit — Phase 7
+# Technical SEO Audit - Phase 7
 
 Generated: 2026-08-13
 
@@ -24,7 +24,7 @@ Generated: 2026-08-13
 | /new, /old not in sitemap | PASS |
 | /api/ blocked in robots | PASS |
 | Missing blog (Excel only) not in sitemap | PASS |
-| hreflang | Not applicable — single language |
+| hreflang | Not applicable - single language |
 | Unexpected noindex on indexable pages | None detected in templates |
 
 ## Sitemap
@@ -34,7 +34,7 @@ Generated: 2026-08-13
 | HTTPS + www hostname | PASS |
 | No duplicates | PASS |
 | Validation errors | 0 |
-| lastmod on blogs only | FIXED — no fake daily timestamps on all URLs |
+| lastmod on blogs only | FIXED - no fake daily timestamps on all URLs |
 | Dynamic generation | PASS (pages/sitemap.xml.js) |
 
 ## Robots.txt
@@ -126,7 +126,7 @@ Pages with ≤1 detected inbound link (code scan heuristic):
 | /industries/janitorial-service-seo | Industry | 1 | 2 | yes |
 | /industries/locksmith-service-seo | Industry | 1 | 2 | yes |
 
-*…and 33 more — see JSON report*
+*…and 33 more - see JSON report*
 
 
 ## Core Web Vitals (Code Review)
@@ -134,8 +134,8 @@ Pages with ≤1 detected inbound link (code scan heuristic):
 | Area | Finding | Severity |
 |------|---------|----------|
 | LCP | next/image priority on blog heroes; lcpImage preload fixed | FIXED |
-| INP | GTM deferred; framer-motion initial={false} | LOW — verify in CrUX |
-| CLS | next/image width/height on blog; verify hero templates | MEDIUM — field test |
+| INP | GTM deferred; framer-motion initial={false} | LOW - verify in CrUX |
+| CLS | next/image width/height on blog; verify hero templates | MEDIUM - field test |
 | Fonts | next/font swap, 2 families, limited weights | PASS |
 
 ## JavaScript SEO
@@ -144,7 +144,7 @@ Pages with ≤1 detected inbound link (code scan heuristic):
 |-------|--------|
 | SSG for blogs, services, industries, cities | PASS |
 | SeoHead in initial HTML | PASS |
-| Client-only content risk on premium sections | LOW — some dynamic() below fold |
+| Client-only content risk on premium sections | LOW - some dynamic() below fold |
 
 ## Structured Data
 
@@ -195,7 +195,7 @@ Pages with ≤1 detected inbound link (code scan heuristic):
 | /blog/technical-seo-checklist-enterprise-websites | Blog in sitemap without known lastmod date | MEDIUM | Add datePublished to catalog or legacy map | OPEN |
 | /blog/what-is-ai-seo-why-business-needs-it | Blog in sitemap without known lastmod date | MEDIUM | Add datePublished to catalog or legacy map | OPEN |
 | /blog/youtube-business-marketing-2026 | Blog in sitemap without known lastmod date | MEDIUM | Add datePublished to catalog or legacy map | OPEN |
-| robots.txt | _next not explicitly disallowed | LOW | Optional — Google generally handles static assets | OPEN |
+| robots.txt | _next not explicitly disallowed | LOW | Optional - Google generally handles static assets | OPEN |
 | /404 | Custom 404 with noindex and recovery links | LOW | Correct | FIXED |
 | schema | Invalid SearchAction removed from WebSite schema | LOW | No blog search endpoint exists | FIXED |
 | LCP | lcpImage preload applies to all viewports | LOW | Correct for mobile LCP | FIXED |

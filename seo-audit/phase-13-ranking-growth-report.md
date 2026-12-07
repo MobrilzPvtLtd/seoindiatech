@@ -1,8 +1,8 @@
-# Phase 13 — Organic Ranking Growth Report
+# Phase 13 - Organic Ranking Growth Report
 
 **Site:** https://www.seoindiatech.com  
 **Date:** 2026-08-12  
-**Phase:** 13 — Ranking growth & CTR optimization (GSC-driven)  
+**Phase:** 13 - Ranking growth & CTR optimization (GSC-driven)  
 **Status:** Implementation complete · Build PASS · Production QA pending deploy
 
 ---
@@ -26,7 +26,7 @@ See `seo-audit/phase-13-baseline.md`.
 
 Covers locked service hubs (PROTECT), homepage, and data-driven Top 5 industry URLs. Top Query column = `GSC_QUERY_DATA_UNAVAILABLE` (no Queries+Page export in repo).
 
-**Priority batch:** wineries, hvac, optometrist, plumber, automotive — P3 ranking bucket (pos 67–80) with meaningful impressions → depth + CTR opportunity.
+**Priority batch:** wineries, hvac, optometrist, plumber, automotive - P3 ranking bucket (pos 67–80) with meaningful impressions → depth + CTR opportunity.
 
 ---
 
@@ -34,7 +34,7 @@ Covers locked service hubs (PROTECT), homepage, and data-driven Top 5 industry U
 
 **File:** `seo-audit/phase-13-industry-priority-matrix.csv`
 
-All 41 industry slugs ranked. Top 5 selected by composite GSC score — **not** provisional Plastic Surgery / Doctor override list.
+All 41 industry slugs ranked. Top 5 selected by composite GSC score - **not** provisional Plastic Surgery / Doctor override list.
 
 **Missing from Pages export (not assumed zero):** realtor-seo, breweries-seo, sign-company-seo, tree-care-seo.
 
@@ -89,7 +89,7 @@ No cannibalisation changes in Phase 13.
 
 ### Content body
 
-- **No mass rewrites** — profile/override body copy unchanged
+- **No mass rewrites** - profile/override body copy unchanged
 
 ### Schema
 
@@ -119,7 +119,7 @@ Added `/industries/wineries-seo` and `/industries/automotive-seo` to:
 
 ---
 
-## 8. Locked Pages — Confirmed Unchanged
+## 8. Locked Pages - Confirmed Unchanged
 
 No edits to:
 
@@ -136,7 +136,7 @@ No edits to:
 ## 9. Build Result
 
 ```
-npm run build — PASS
+npm run build - PASS
 Sitemap: 115 URLs validated (www.seoindiatech.com)
 ```
 
@@ -155,7 +155,7 @@ Run after Netlify deploy:
 | Meta matches Phase 13 spec | ☐ | ☐ |
 | One H1 | ☐ | ☐ |
 | FAQ visible/schema parity | ☐ 20/20 | ☐ |
-| GBP blog link present | ☐ Top 5 | — |
+| GBP blog link present | ☐ Top 5 | - |
 | No broken links | ☐ | ☐ |
 | No visual regression | ☐ | ☐ |
 
@@ -165,7 +165,7 @@ Run after Netlify deploy:
 
 ## 11. Authority Targets
 
-See `seo-audit/phase-13-authority-targets.md` — Tier 1 service hubs + Tier 2 Top 5 industries. No bulk backlink work started.
+See `seo-audit/phase-13-authority-targets.md` - Tier 1 service hubs + Tier 2 Top 5 industries. No bulk backlink work started.
 
 ---
 
@@ -183,14 +183,14 @@ See `seo-audit/phase-13-monitoring-plan.md`.
 |-------------|----------|-------|
 | Wineries title/meta | High | After query export |
 | Homepage + `/services/seo` depth | Medium | Pos ~47–60; PROTECT metadata |
-| accountants-seo | Medium | Backup — best CTR in industry set |
-| movers-and-moving-company-seo | Medium | Pos ~54 — earlier band |
+| accountants-seo | Medium | Backup - best CTR in industry set |
+| movers-and-moving-company-seo | Medium | Pos ~54 - earlier band |
 | Next 3–5 industry batch | 60–90 days | From refreshed matrix |
 | Service hub CTR | Low until query data | No speculative title changes |
 
 ---
 
-## 14. Hard Stop — Phase 13 Complete
+## 14. Hard Stop - Phase 13 Complete
 
 **Did not:**
 
@@ -201,7 +201,7 @@ See `seo-audit/phase-13-monitoring-plan.md`.
 - Noindex low-traffic pages
 - Mass AI content or fake schema
 
-**STOP** — Monitor per 30/60/90 plan before Phase 14 batch selection.
+**STOP** - Monitor per 30/60/90 plan before Phase 14 batch selection.
 
 ---
 

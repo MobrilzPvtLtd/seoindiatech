@@ -1,7 +1,7 @@
-# SEO Implementation Roadmap — Phase 10 Onward
+# SEO Implementation Roadmap - Phase 10 Onward
 
 **Site:** https://www.seoindiatech.com  
-**Sitemap:** 115 URLs (`public/sitemap.xml`) — 41 industry, 11 city, services, blogs, hubs  
+**Sitemap:** 115 URLs (`public/sitemap.xml`) - 41 industry, 11 city, services, blogs, hubs  
 **Last updated:** 2026-08-12  
 **Basis:** Phases 4–9B audits + production-validated service pillar tightening
 
@@ -19,7 +19,7 @@ Homepage → SEO Company in India
 
 **Completed and production-validated:** Homepage (5B), SEO hub (6B), Technical SEO (7B), Local SEO (8B), E-commerce SEO (9B).
 
-**Rule for all future phases:** Optimize, don’t reposition — unless audit proves positioning is wrong.
+**Rule for all future phases:** Optimize, don’t reposition - unless audit proves positioning is wrong.
 
 ---
 
@@ -37,9 +37,9 @@ For **41 industry pages:** master audit + template fix **before** batch individu
 
 ---
 
-## Phase 10 — International + Industry master audit (NOW)
+## Phase 10 - International + Industry master audit (NOW)
 
-### 10A — International SEO audit (audit only)
+### 10A - International SEO audit (audit only)
 
 **URL:** `/services/international-seo`
 
@@ -54,7 +54,7 @@ Audit:
 **Output:** `seo-audit/phase-10a-international-seo-audit.md` + live snapshot JSON  
 **No code changes.**
 
-### 10B — 41 industry pages master audit (audit only)
+### 10B - 41 industry pages master audit (audit only)
 
 Audit **all** `/industries/*` URLs (41 in sitemap).
 
@@ -74,10 +74,10 @@ Per page collect:
 
 | Grade | Meaning |
 |-------|---------|
-| **A — Strong** | Keep + targeted optimization |
-| **B — Moderate** | Strengthen industry-specific content |
-| **C — Generic template** | Fix template/content architecture |
-| **D — Thin** | Strategic review before optimization |
+| **A - Strong** | Keep + targeted optimization |
+| **B - Moderate** | Strengthen industry-specific content |
+| **C - Generic template** | Fix template/content architecture |
+| **D - Thin** | Strategic review before optimization |
 
 **Template test:** If swapping the industry name leaves most copy valid → template specificity problem.
 
@@ -86,7 +86,7 @@ Per page collect:
 
 ---
 
-## Phase 11 — International SEO implementation
+## Phase 11 - International SEO implementation
 
 Only after **10A** approval.
 
@@ -100,7 +100,7 @@ Preserve title/H1 unless audit finds a bug.
 
 ---
 
-## Phase 12 — Industry template audit → fix (very high)
+## Phase 12 - Industry template audit → fix (very high)
 
 **Before editing 41 pages individually**, audit the shared industry template:
 
@@ -118,7 +118,7 @@ If template has duplicate H2s, generic FAQ, weak metadata, weak internal links �
 
 ---
 
-## Phase 13 — Top 5 industry pages (very high)
+## Phase 13 - Top 5 industry pages (very high)
 
 After master audit + template direction. Select **Top 5 P1** by:
 
@@ -130,11 +130,11 @@ After master audit + template direction. Select **Top 5 P1** by:
 6. Intent clarity  
 7. Internal-link opportunity  
 
-Per page: title, meta, H1, H2/H3, industry copy, FAQ, schema, service/blog links, CTA — **one clear industry intent per URL**.
+Per page: title, meta, H1, H2/H3, industry copy, FAQ, schema, service/blog links, CTA - **one clear industry intent per URL**.
 
 ---
 
-## Phase 14 — Remaining P1 industry pages
+## Phase 14 - Remaining P1 industry pages
 
 ```text
 Top 5 → Measure → Template learnings → Next P1 batch (5–10 pages)
@@ -144,13 +144,13 @@ Do not optimize all 41 simultaneously.
 
 ---
 
-## Phase 15 — P2 industry pages
+## Phase 15 - P2 industry pages
 
-Moderate pages, lower GSC visibility, FAQ/schema cleanup, metadata duplication — **no blind rewriting**.
+Moderate pages, lower GSC visibility, FAQ/schema cleanup, metadata duplication - **no blind rewriting**.
 
 ---
 
-## Phase 16 — City SEO audit (separate from industries)
+## Phase 16 - City SEO audit (separate from industries)
 
 **11 city URLs** (`/seo-services/seo-services-in-*`):
 
@@ -160,11 +160,11 @@ Do **not** mix with industry batch work.
 
 Audit: doorway risk, template duplication, unique local info, intent, local SEO relationship, `/services/seo` cannibalisation, proof, links, metadata, schema, GSC.
 
-Decide: keep + improve / consolidate / restructure — **no delete/noindex without evidence**.
+Decide: keep + improve / consolidate / restructure - **no delete/noindex without evidence**.
 
 ---
 
-## Phase 17 — Blog → money page internal linking
+## Phase 17 - Blog → money page internal linking
 
 After service + industry architecture stable.
 
@@ -179,7 +179,7 @@ Goal: **Blog → Service → Industry → Conversion** (not random links).
 
 ---
 
-## Phase 18 — Content cluster expansion
+## Phase 18 - Content cluster expansion
 
 Only after existing URLs optimized. New content **only for genuine gaps**. No mass AI blog publishing.
 
@@ -187,7 +187,7 @@ Prioritize: commercial support, comparisons, checklists, industry/international/
 
 ---
 
-## Phase 19 — GSC optimization cycle (continuous)
+## Phase 19 - GSC optimization cycle (continuous)
 
 After sufficient post-implementation time:
 
@@ -200,17 +200,17 @@ After sufficient post-implementation time:
 
 ---
 
-## Phase 20 — Technical + CWV final QA
+## Phase 20 - Technical + CWV final QA
 
 After major content architecture: CWV (LCP, INP, CLS), JS, images, mobile, crawl/index, canonical, sitemap, robots, broken links, structured data.
 
 ---
 
-## Phase 21 — Authority / off-page SEO
+## Phase 21 - Authority / off-page SEO
 
 **Only after onsite architecture is stable.**
 
-Relevant backlinks, digital PR, industry publications, linkable assets — **no random bulk links**.
+Relevant backlinks, digital PR, industry publications, linkable assets - **no random bulk links**.
 
 ---
 
@@ -289,8 +289,8 @@ Relevant backlinks, digital PR, industry publications, linkable assets — **no 
 
 ## Next action
 
-1. **Phase 10A** — International SEO audit (`/services/international-seo`) — audit only  
-2. **Phase 10B** — 41 industry master audit — audit only  
+1. **Phase 10A** - International SEO audit (`/services/international-seo`) - audit only  
+2. **Phase 10B** - 41 industry master audit - audit only  
 3. User review → **Phase 11** International implementation prompt (locked scope, like 8B/9B)
 
 **Do not** start industry implementation or city work until 10B + Phase 12 template analysis.

@@ -916,7 +916,7 @@
   "sitemapFailures": [],
   "robots": {
     "status": 200,
-    "text": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\n# AI search crawlers — allowed for discoverability in AI Overviews and answer engines\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: cohere-ai\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUse",
+    "text": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\n# AI search crawlers - allowed for discoverability in AI Overviews and answer engines\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: cohere-ai\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUse",
     "issues": []
   },
   "pageChecks": {

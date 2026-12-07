@@ -376,7 +376,7 @@
       "redirectHops": 0,
       "canonical": "https://www.seoindiatech.com/seo-services/seo-services-in-noida",
       "title": "SEO Company in Noida Sector 63 | SEO Services Noida | SEO India Tech",
-      "description": "SEO company in Noida Sector 63 and across Noida—local SEO, technical fixes, and content from SEO India Tech. Serving businesses from our Sector 63 base with clear reporting.",
+      "description": "SEO company in Noida Sector 63 and across Noida-local SEO, technical fixes, and content from SEO India Tech. Serving businesses from our Sector 63 base with clear reporting.",
       "h1": "SEO Company in Noida Sector 63",
       "h1Count": 1,
       "noindex": false,
@@ -949,7 +949,7 @@
   "sitemapFailures": [],
   "robots": {
     "status": 200,
-    "text": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\n# Google Search — explicit allow (discovery + indexing)\nUser-agent: Googlebot\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: Googlebot-News\nAllow: /\n\n# AI search crawlers — allowed for discoverability in AI Overviews and answer engines\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUse",
+    "text": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\n# Google Search - explicit allow (discovery + indexing)\nUser-agent: Googlebot\nAllow: /\nDisallow: /api/\nDisallow: /new\nDisallow: /old\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: Googlebot-News\nAllow: /\n\n# AI search crawlers - allowed for discoverability in AI Overviews and answer engines\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUse",
     "issues": []
   },
   "pageChecks": {

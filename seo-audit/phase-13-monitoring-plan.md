@@ -1,4 +1,4 @@
-# Phase 13 — 30 / 60 / 90 Day Monitoring Plan
+# Phase 13 - 30 / 60 / 90 Day Monitoring Plan
 
 **Baseline:** 28.3K impressions · 67 clicks · 0.2% CTR · avg. position 43.7 (3 months)  
 **Phase 13 scope:** Top 5 industry URLs + internal/blog links (no locked service page repositioning)
@@ -7,8 +7,8 @@
 
 ## Cadence
 
-- **Weekly (light):** GSC Performance → Pages — Top 5 URLs + homepage + `/services/seo`
-- **Bi-weekly:** Query export (Pages + Queries) — upload to `seo-audit/gsc-exports/` when available
+- **Weekly (light):** GSC Performance → Pages - Top 5 URLs + homepage + `/services/seo`
+- **Bi-weekly:** Query export (Pages + Queries) - upload to `seo-audit/gsc-exports/` when available
 - **Monthly:** Full opportunity matrix refresh vs baseline
 - **Do not** make major title/H1/architecture changes more than once per 30-day window per URL
 
@@ -23,7 +23,7 @@
 | CTR | Especially wineries (287 impr / 0 clicks) and hvac (135 / 0) |
 | Position | Any shift from 67–80 band toward 50 → 40 |
 | Query changes | New Queries+Page export: confirm triggering queries per URL |
-| Cannibalisation | Same query on multiple URLs — reinforce keyword-to-URL map |
+| Cannibalisation | Same query on multiple URLs - reinforce keyword-to-URL map |
 
 **Success signals:** CTR > 0 on previously zero-CTR industry pages; position improvement ≥ 5 points on any Top 5 URL with stable impressions.
 
@@ -54,7 +54,7 @@
 | Conversion landing pages | Form starts / contact from industry + service URLs |
 | Authority | Progress on `phase-13-authority-targets.md` (editorial links, not bulk) |
 
-**Next batch:** Select **next 3–5 industry URLs** from `phase-13-industry-priority-matrix.csv` using **fresh GSC data** — not provisional override list.
+**Next batch:** Select **next 3–5 industry URLs** from `phase-13-industry-priority-matrix.csv` using **fresh GSC data** - not provisional override list.
 
 ---
 
@@ -68,8 +68,8 @@
 
 ## Recommended GSC Export (upload to repo)
 
-1. **Pages** — last 3 months, Web
-2. **Queries** — last 3 months, Web
-3. **Pages + Queries** — last 3 months, Web (critical for wineries CTR work)
+1. **Pages** - last 3 months, Web
+2. **Queries** - last 3 months, Web
+3. **Pages + Queries** - last 3 months, Web (critical for wineries CTR work)
 
 Filename pattern: `seo-audit/gsc-exports/YYYY-MM-pages-queries.csv`

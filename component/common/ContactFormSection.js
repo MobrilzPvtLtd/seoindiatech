@@ -2,13 +2,14 @@ import React, { useState } from 'react'
 import { Send, Check } from 'lucide-react'
 import { ToastContainer, toast } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
-import ReCAPTCHA from 'react-google-recaptcha'
 import Link from 'next/link'
 import PageSection from '@/component/ui/PageSection'
 import SectionHeader from '@/component/ui/SectionHeader'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import ContactRecaptcha from '@/component/common/ContactRecaptcha'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 
 const inputClass =
   'w-full rounded-xl border border-border bg-white p-3 text-body focus:outline-none focus:ring-2 focus:ring-primary/40 dark:bg-card dark:text-heading'
@@ -54,7 +55,7 @@ export default function ContactFormSection({ title, description, industries }) {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ data: withFormSource(form, 'contact_form_section') }),
+        body: JSON.stringify({ data: buildContactSubmitBody(e, form, 'contact_form_section', recaptcha) }),
       })
       if (!response.ok) throw new Error('Submission failed')
       trackSubmitSuccess()
@@ -120,7 +121,8 @@ export default function ContactFormSection({ title, description, industries }) {
           </div>
         </div>
 
-        <form className="flex flex-col justify-between space-y-5 rounded-2xl border border-border bg-background p-6 sm:p-8" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+        <form className="relative flex flex-col justify-between space-y-5 rounded-2xl border border-border bg-background p-6 sm:p-8" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+          <FormHoneypot />
           <FormSourceFields formName="contact_form_section" />
           <div className="space-y-5">
             {[
@@ -182,11 +184,7 @@ export default function ContactFormSection({ title, description, industries }) {
               </label>
             </div>
 
-            <ReCAPTCHA
-              sitekey="6LdktHIrAAAAALQqNXDH1NVAbwgm0YVsQVEuC9ij"
-              className="mx-auto"
-              onChange={setRecaptcha}
-            />
+            <ContactRecaptcha className="mx-auto" onChange={setRecaptcha} />
           </div>
 
           <div className="pt-4">

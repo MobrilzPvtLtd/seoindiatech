@@ -6,7 +6,7 @@ import { classifyPageType, getPageTopic } from '@/utils/analytics/pageType'
 import { trackFormError, trackFormStart, trackFormSubmit } from '@/utils/analytics/events'
 
 /**
- * Hook for form analytics — fires form_start once, form_submit on success only.
+ * Hook for form analytics - fires form_start once, form_submit on success only.
  * Never sends form field values to analytics.
  */
 export function useFormTracking({ formName, formType = 'contact' }) {

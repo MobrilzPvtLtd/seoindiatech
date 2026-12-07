@@ -11,17 +11,17 @@ Organic Search (GSC / GA4)
         ↓
 Landing Page (page_view + page_type)
         ↓
-Engagement (scroll, time — GA4 default)
+Engagement (scroll, time - GA4 default)
         ↓
 CTA (cta_click)
         ↓
 Lead (form_submit | phone_click | whatsapp_click | email_click)
         ↓
-Qualified Lead (CRM manual stage — NOT in analytics)
+Qualified Lead (CRM manual stage - NOT in analytics)
         ↓
 Sales Opportunity (CRM)
         ↓
-Customer / Revenue (CRM — REVENUE DATA REQUIRED)
+Customer / Revenue (CRM - REVENUE DATA REQUIRED)
 ```
 
 ---
@@ -45,13 +45,13 @@ Customer / Revenue (CRM — REVENUE DATA REQUIRED)
 
 | Conversion | Event | Value |
 |------------|-------|-------|
-| Lead — Form | `form_submit` | Primary |
-| Lead — Phone | `phone_click` | Secondary |
-| Lead — WhatsApp | `whatsapp_click` | Secondary |
-| Lead — Email | `email_click` | Micro |
+| Lead - Form | `form_submit` | Primary |
+| Lead - Phone | `phone_click` | Secondary |
+| Lead - WhatsApp | `whatsapp_click` | Secondary |
+| Lead - Email | `email_click` | Micro |
 | CTA Engagement | `cta_click` | Micro |
 
-**Qualified lead** and **revenue** require CRM integration — not automated in Phase 9.
+**Qualified lead** and **revenue** require CRM integration - not automated in Phase 9.
 
 ---
 
@@ -76,11 +76,11 @@ Customer / Revenue (CRM — REVENUE DATA REQUIRED)
 | Touch | Storage | Fields |
 |-------|---------|--------|
 | Session | sessionStorage | landing_page, utm_*, referrer |
-| First touch | localStorage | Same — persists across sessions |
+| First touch | localStorage | Same - persists across sessions |
 
 Attached to all events via `getAttributionParams()`.
 
-**CRM enhancement (optional):** Include UTM + landing page in admin notification email — do not add to analytics.
+**CRM enhancement (optional):** Include UTM + landing page in admin notification email - do not add to analytics.
 
 ---
 
@@ -107,7 +107,7 @@ Create in GTM UI (EXTERNAL ACTION REQUIRED):
 
 ## Revenue
 
-**REVENUE DATA REQUIRED** — no revenue tracking in codebase.
+**REVENUE DATA REQUIRED** - no revenue tracking in codebase.
 
 If CRM provides deal value later:
 - Organic Revenue = deals where first_touch_source = organic

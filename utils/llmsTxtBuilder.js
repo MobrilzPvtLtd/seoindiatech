@@ -401,7 +401,7 @@ function categorizePaths(paths) {
 }
 
 /**
- * @param {string[]} paths — canonical sitemap paths (same source as sitemap.xml)
+ * @param {string[]} paths - canonical sitemap paths (same source as sitemap.xml)
  */
 export function generateLlmsTxt(paths) {
   const buckets = categorizePaths(paths)

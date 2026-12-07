@@ -1,7 +1,7 @@
-# Phase 4 — Sitemap lastmod Fix Report
+# Phase 4 - Sitemap lastmod Fix Report
 
 **Date:** 2026-08-12  
-**Scope:** Sitemap `lastmod` handling only — no routes, canonical, content, or metadata changes.
+**Scope:** Sitemap `lastmod` handling only - no routes, canonical, content, or metadata changes.
 
 ---
 
@@ -36,13 +36,13 @@
 
 **Current catalog state:** No `dateModified` fields in `blogCatalog.js` → all blog URLs omit `<lastmod>` until real `dateModified` is added on content edits.
 
-**Website publishing metadata:** `buildPremiumBlogPost.js` still sets `datePublished` and `dateModified: entry.datePublished` for on-page/schema display — **not changed**.
+**Website publishing metadata:** `buildPremiumBlogPost.js` still sets `datePublished` and `dateModified: entry.datePublished` for on-page/schema display - **not changed**.
 
 ---
 
 ## Future dates removed
 
-These 7 URLs previously had **future** `<lastmod>` (now omitted — no `<lastmod>` tag):
+These 7 URLs previously had **future** `<lastmod>` (now omitted - no `<lastmod>` tag):
 
 | URL path | Previous lastmod |
 |----------|------------------|
@@ -63,8 +63,8 @@ These 7 URLs previously had **future** `<lastmod>` (now omitted — no `<lastmod
 | Metric | Before | After |
 |--------|--------|-------|
 | Sitemap URL count | 115 | 115 |
-| URLs added | — | 0 |
-| URLs removed | — | 0 |
+| URLs added | - | 0 |
+| URLs removed | - | 0 |
 | `<lastmod>` tags in sitemap | 28 | **0** |
 
 ---
@@ -112,4 +112,4 @@ XML valid
 Build successful
 ```
 
-**Ready for Phase 5:** Homepage SEO — audit current title, meta, H1, headings, copy, links, and schema before targeted optimisation (homepage ~675 GSC impressions — preserve and improve, not rewrite blindly).
+**Ready for Phase 5:** Homepage SEO - audit current title, meta, H1, headings, copy, links, and schema before targeted optimisation (homepage ~675 GSC impressions - preserve and improve, not rewrite blindly).

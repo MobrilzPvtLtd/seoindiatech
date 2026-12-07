@@ -177,7 +177,7 @@ const SolutionsShowcase = () => {
           </h2>
           <p className="mt-5 text-sm md:text-base text-white/60 max-w-2xl mx-auto">
             SEO-first programs across search, technical foundations, local visibility, e-commerce, and
-            AI search — delivered by one accountable growth team.
+            AI search - delivered by one accountable growth team.
           </p>
         </div>
       </div>

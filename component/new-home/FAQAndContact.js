@@ -8,9 +8,10 @@ import SectionHeader from '@/component/ui/SectionHeader'
 import { PAGE_FAQS } from '@/utils/pageFaqs'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 
-const ReCAPTCHA = dynamic(() => import('react-google-recaptcha'), { ssr: false })
+const ContactRecaptcha = dynamic(() => import('@/component/common/ContactRecaptcha'), { ssr: false })
 
 const FAQAndContact = () => {
   const [form, setForm] = useState({ fullName: '', email: '', phone: '', message: '' })
@@ -59,7 +60,7 @@ const FAQAndContact = () => {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(withFormSource(form, 'faq_contact_form')),
+        body: JSON.stringify(buildContactSubmitBody(e, form, 'faq_contact_form', recaptcha)),
       })
       if (!response.ok) throw new Error('Form submission failed')
       await response.json()
@@ -131,7 +132,8 @@ const FAQAndContact = () => {
                 <p className="text-white/60 text-sm mt-1">We&apos;ll reply within one business day.</p>
               </header>
 
-              <form className="space-y-3" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+              <form className="relative space-y-3" onSubmit={handleSubmit} onFocus={onFormInteraction}>
+                <FormHoneypot />
                 <FormSourceFields formName="faq_contact_form" />
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {fields.filter((f) => f.half).map((f) => (
@@ -228,11 +230,7 @@ const FAQAndContact = () => {
                 </div>
 
                 {showCaptcha && (
-                  <ReCAPTCHA
-                    sitekey="6LdktHIrAAAAALQqNXDH1NVAbwgm0YVsQVEuC9ij"
-                    className="mx-auto"
-                    onChange={setRecaptcha}
-                  />
+                  <ContactRecaptcha className="mx-auto" onChange={setRecaptcha} />
                 )}
 
                 <button

@@ -1,7 +1,7 @@
 # Migration + Technical SEO QA
 
 **Date:** 2026-08-13  
-**Phase:** 1 — Migration & technical validation (before priority page optimization)  
+**Phase:** 1 - Migration & technical validation (before priority page optimization)  
 **Verdict:** **PASS** (with documented 301 alias fix deployed in `netlify.toml`)
 
 ---
@@ -63,4 +63,4 @@
 
 Technical validation **complete**. Priority industry page optimization may proceed per `priority-pages-gsc-optimization.md`.
 
-**Note:** Queries+Page GSC export still not in repository — query-level optimization deferred; page-level GSC used only where documented.
+**Note:** Queries+Page GSC export still not in repository - query-level optimization deferred; page-level GSC used only where documented.

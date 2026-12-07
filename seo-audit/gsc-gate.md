@@ -1,4 +1,4 @@
-# GSC Gate — Hold Wave Activation
+# GSC Gate - Hold Wave Activation
 
 **Do not set `SITEMAP_PUBLISH_MODE=indexed_waves` until this gate passes.**
 
@@ -15,8 +15,8 @@ Compare 14–30 days after any sitemap wave change against this baseline.
 
 Upload to `seo-audit/gsc-exports/`:
 
-1. **Coverage** — Pages with *Crawled – currently not indexed* or *Discovered – currently not indexed*
-2. **Queries + Pages** — Last 28 days export
+1. **Coverage** - Pages with *Crawled – currently not indexed* or *Discovered – currently not indexed*
+2. **Queries + Pages** - Last 28 days export
 
 Name files with date prefix, e.g. `2026-08-13-coverage.csv`.
 

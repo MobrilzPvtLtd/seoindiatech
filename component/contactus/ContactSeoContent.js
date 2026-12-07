@@ -41,7 +41,7 @@ export default function ContactSeoContent() {
                 <Link href="/services/seo" className="text-primary hover:underline font-medium">
                   SEO services in India
                 </Link>
-                , including technical SEO, content, and local programs, visit the SEO services hub—not this contact page.
+                , including technical SEO, content, and local programs, visit the SEO services hub-not this contact page.
               </p>
               <p className="text-muted leading-relaxed mb-6">
                 Book a free consultation for timelines, deliverables, and the right mix of services for your goals. For service details and pricing context, see our{' '}

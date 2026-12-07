@@ -1,8 +1,8 @@
-# Phase 8B — Local SEO Implementation Report
+# Phase 8B - Local SEO Implementation Report
 
 **Date:** 2026-08-12  
 **URL:** https://www.seoindiatech.com/services/local-seo-service  
-**Scope:** Phase 8A approved tightening only — no title/H1/meta repositioning
+**Scope:** Phase 8A approved tightening only - no title/H1/meta repositioning
 
 ---
 
@@ -65,7 +65,7 @@ Visible = schema; no generic template tail.
 
 | Item | Status |
 |------|--------|
-| Contextual link | ✅ `/services/gbp-optimization` — anchor **Google Business Profile optimization** in internal links band |
+| Contextual link | ✅ `/services/gbp-optimization` - anchor **Google Business Profile optimization** in internal links band |
 | Related Services card | ✅ H3 **Google Business Profile Optimization** with supporting copy |
 | Card CTA | ✅ **Explore Google Business Profile Optimization** |
 | Pages not merged | ✅ Both URLs preserved |
@@ -87,7 +87,7 @@ Visible = schema; no generic template tail.
 | `/services/technical-seo` | ✅ |
 | `/services/e-commerce-seo` | ✅ |
 | `/services/international-seo` | ✅ |
-| `/services/gbp-optimization` | ✅ (elevated — card + contextual link) |
+| `/services/gbp-optimization` | ✅ (elevated - card + contextual link) |
 | `/blog/local-seo-checklist-multi-location-europe` | ✅ Preserved |
 | `/blog/google-business-profile-optimization-guide` | ✅ Preserved |
 
@@ -102,7 +102,7 @@ Visible = schema; no generic template tail.
 | BreadcrumbList | Preserved |
 | WebPage | Preserved |
 | Service | Preserved (`serviceType: Local SEO`) |
-| FAQPage | Updated — 8 items from `PAGE_FAQS.localSeo` |
+| FAQPage | Updated - 8 items from `PAGE_FAQS.localSeo` |
 | HowTo | Preserved (9 steps) |
 | LocalBusiness | **Not added** (correct for agency service page) |
 
@@ -113,16 +113,16 @@ No fake ratings/reviews. Single FAQPage block.
 ## Build
 
 ```
-npm run build — PASSED
+npm run build - PASSED
 120 pages generated
-Sitemap validation — 115 URLs passed
+Sitemap validation - 115 URLs passed
 ```
 
 ---
 
 ## Production QA
 
-### Local (`scripts/audit-local-seo-local.mjs`) — pre-deploy
+### Local (`scripts/audit-local-seo-local.mjs`) - pre-deploy
 
 | Check | Result |
 |-------|--------|
@@ -137,7 +137,7 @@ Sitemap validation — 115 URLs passed
 | GBP card + contextual link | ✅ |
 | Parent/sibling links | ✅ |
 
-### Production (`scripts/audit-local-seo-live.mjs` — validated 2026-08-12)
+### Production (`scripts/audit-local-seo-live.mjs` - validated 2026-08-12)
 
 | Check | Result |
 |-------|--------|
@@ -170,9 +170,9 @@ Sitemap validation — 115 URLs passed
 
 ## Remaining Issues
 
-1. **Generic editorial/pillar template** blocks still present — Phase 8A P2; not rewritten in 8B.
-2. **Title** includes "Local SEO Services in India" — preserved per scope.
-3. **Homepage FAQ** 12 vs 13 schema — separate track.
+1. **Generic editorial/pillar template** blocks still present - Phase 8A P2; not rewritten in 8B.
+2. **Title** includes "Local SEO Services in India" - preserved per scope.
+3. **Homepage FAQ** 12 vs 13 schema - separate track.
 
 ---
 

@@ -20,7 +20,7 @@
 
 1. Create/login at [Bing Webmaster Tools](https://www.bing.com/webmasters)
 2. Add property: `https://www.seoindiatech.com`
-3. Verify via HTML meta tag — add to `pages/_document.js` Head
+3. Verify via HTML meta tag - add to `pages/_document.js` Head
 4. Submit sitemap: `https://www.seoindiatech.com/sitemap.xml`
 5. Enable URL Inspection for key templates
 
@@ -55,9 +55,9 @@ Track where Bing provides data (do not fabricate):
 | AI visibility | Impression/click data for AI surfaces | **NOT AVAILABLE** |
 
 Mark observations as:
-- **OBSERVED** — from Bing dashboard export
-- **ESTIMATED** — modeled from referral traffic only
-- **NOT AVAILABLE** — no data source
+- **OBSERVED** - from Bing dashboard export
+- **ESTIMATED** - modeled from referral traffic only
+- **NOT AVAILABLE** - no data source
 
 ---
 
@@ -67,7 +67,7 @@ In GA4 (via GTM), segment referrals from:
 - `bing.com` (organic)
 - Copilot / AI surfaces (when referrer is identifiable)
 
-**Do not invent AI citation counts** — use Bing AI Performance when available.
+**Do not invent AI citation counts** - use Bing AI Performance when available.
 
 ---
 
@@ -78,7 +78,7 @@ In GA4 (via GTM), segment referrals from:
 | Verification | Implemented | Required |
 | Sitemap | Live | Submit after verify |
 | AI visibility | GSC limited | Bing AI Performance tab |
-| Market share India | Primary | Secondary — still worth monitoring |
+| Market share India | Primary | Secondary - still worth monitoring |
 
 ---
 

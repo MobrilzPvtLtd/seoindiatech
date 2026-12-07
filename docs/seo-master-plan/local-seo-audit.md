@@ -1,4 +1,4 @@
-# Local SEO Audit — Phase 8
+# Local SEO Audit - Phase 8
 
 Generated: 2026-08-09
 
@@ -12,7 +12,7 @@ Generated: 2026-08-09
 | **Email** | sales@seoindiatech.com | siteConfig, contact page |
 | **Website** | https://www.seoindiatech.com | canonical |
 
-**Note:** Contact page includes additional locality text "Hazratpur Wajidpur" — see `local-information-needed.md`.
+**Note:** Contact page includes additional locality text "Hazratpur Wajidpur" - see `local-information-needed.md`.
 
 **No local offices invented in other cities.** City pages represent **service areas**, not physical branches.
 
@@ -26,7 +26,7 @@ Generated: 2026-08-09
 | Industry pages audited | 41 |
 | Custom city pages (HIGH uniqueness) | 7 |
 | Template city pages (LOW uniqueness) | 4 |
-| GBP link on site | **None found** — EXTERNAL ACTION REQUIRED |
+| GBP link on site | **None found** - EXTERNAL ACTION REQUIRED |
 | Google Maps link | **None found** |
 
 ---
@@ -35,11 +35,11 @@ Generated: 2026-08-09
 
 | Page | URL | Status |
 |------|-----|--------|
-| Local SEO service | /services/local-seo-service | Premium template — KEEP |
-| GBP Optimization | /services/gbp-optimization | Premium template — KEEP |
-| Small Business SEO | /services/small-business-seo | Premium template — KEEP |
-| Contact | /contact-us | NAP + city links — KEEP |
-| Homepage | / | CityLinksBand + global signals — KEEP |
+| Local SEO service | /services/local-seo-service | Premium template - KEEP |
+| GBP Optimization | /services/gbp-optimization | Premium template - KEEP |
+| Small Business SEO | /services/small-business-seo | Premium template - KEEP |
+| Contact | /contact-us | NAP + city links - KEEP |
+| Homepage | / | CityLinksBand + global signals - KEEP |
 
 ---
 
@@ -51,7 +51,7 @@ Generated: 2026-08-09
 | Phone | +91-8076676731 | Yes | siteConfig, contact, schema |
 | Email | sales@seoindiatech.com | Yes | siteConfig, contact, footer |
 | Website | https://www.seoindiatech.com | Yes | canonical, schema |
-| Street address | E 160, E Block, Sector 63 | **Review** | Contact page adds "Hazratpur Wajidpur" — verify official address |
+| Street address | E 160, E Block, Sector 63 | **Review** | Contact page adds "Hazratpur Wajidpur" - verify official address |
 
 ---
 
@@ -59,17 +59,17 @@ Generated: 2026-08-09
 
 | URL | City | Primary intent | Primary keyword | Unique content | Local relevance | Internal links | Schema | Indexable | Risk | Recommendation |
 |-----|------|----------------|-----------------|----------------|-----------------|----------------|--------|-----------|------|----------------|
-| /seo-services/seo-services-in-chandigarh | Chandigarh | Commercial / local service | SEO services in Chandigarh | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-hyderabad | Hyderabad | Commercial / local service | SEO services in Hyderabad | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-jaipur | Jaipur | Commercial / local service | SEO services in Jaipur | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-mumbai | Mumbai | Commercial / local service | SEO services in Mumbai | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-pune | Pune | Commercial / local service | SEO services in Pune | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-noida | Noida | Commercial / local service | SEO services in Noida | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-delhi | Delhi | Commercial / local service | SEO services in Delhi | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP — unique local content** |
-| /seo-services/seo-services-in-bangalore | Bangalore | Commercial / local service | SEO services in Bangalore | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium — template similarity | **REVIEW — expand with verified local context** |
-| /seo-services/seo-services-in-chennai | Chennai | Commercial / local service | SEO services in Chennai | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium — template similarity | **REVIEW — expand with verified local context** |
-| /seo-services/seo-services-in-kolkata | Kolkata | Commercial / local service | SEO services in Kolkata | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium — template similarity | **REVIEW — expand with verified local context** |
-| /seo-services/seo-services-in-gurgaon | Gurgaon | Commercial / local service | SEO services in Gurgaon | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium — template similarity | **REVIEW — expand with verified local context** |
+| /seo-services/seo-services-in-chandigarh | Chandigarh | Commercial / local service | SEO services in Chandigarh | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-hyderabad | Hyderabad | Commercial / local service | SEO services in Hyderabad | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-jaipur | Jaipur | Commercial / local service | SEO services in Jaipur | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-mumbai | Mumbai | Commercial / local service | SEO services in Mumbai | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-pune | Pune | Commercial / local service | SEO services in Pune | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-noida | Noida | Commercial / local service | SEO services in Noida | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-delhi | Delhi | Commercial / local service | SEO services in Delhi | HIGH (custom) | High | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Low | **KEEP - unique local content** |
+| /seo-services/seo-services-in-bangalore | Bangalore | Commercial / local service | SEO services in Bangalore | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium - template similarity | **REVIEW - expand with verified local context** |
+| /seo-services/seo-services-in-chennai | Chennai | Commercial / local service | SEO services in Chennai | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium - template similarity | **REVIEW - expand with verified local context** |
+| /seo-services/seo-services-in-kolkata | Kolkata | Commercial / local service | SEO services in Kolkata | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium - template similarity | **REVIEW - expand with verified local context** |
+| /seo-services/seo-services-in-gurgaon | Gurgaon | Commercial / local service | SEO services in Gurgaon | LOW (template) | Medium | LocationInternalLinks + footer | Organization + Service + FAQ + Breadcrumb (Phase 8) | Yes | Medium - template similarity | **REVIEW - expand with verified local context** |
 
 ---
 
@@ -80,7 +80,7 @@ All industry URLs use **premium industry profiles** with sector-specific pain po
 | Pattern | Count | Uniqueness | Recommendation |
 |---------|-------|------------|----------------|
 | Premium industry template | 41 | HIGH (per-vertical profiles) | KEEP |
-| Legacy thin template | 0 | — | — |
+| Legacy thin template | 0 | - | - |
 
 Sample industries: dentist, realtor, personal injury, HVAC, plastic surgery, ecommerce-adjacent verticals.
 
@@ -105,9 +105,9 @@ Full list: sitemap `/industries/*` (41 URLs).
 | Entity | Where | Phase 8 status |
 |--------|-------|----------------|
 | Organization | site-wide, city pages | Consistent Noida HQ |
-| Service + areaServed | City pages | **FIXED** — only target city (removed incorrect Noida/Pune on all pages) |
+| Service + areaServed | City pages | **FIXED** - only target city (removed incorrect Noida/Pune on all pages) |
 | BreadcrumbList | City pages | **ADDED** |
-| LocalBusiness per city | Not used | Correct — no fake local offices |
+| LocalBusiness per city | Not used | Correct - no fake local offices |
 | FAQPage | City pages with FAQs | Valid |
 
 ---
@@ -128,9 +128,9 @@ Full list: sitemap `/industries/*` (41 URLs).
 | Page type | Recommendation |
 |-----------|----------------|
 | 7 custom city pages | KEEP indexed |
-| 4 template city pages | KEEP indexed — **REVIEW** for local expansion |
+| 4 template city pages | KEEP indexed - **REVIEW** for local expansion |
 | 41 industry pages | KEEP indexed |
-| City pages without unique value in future | Flag for review — do not auto-noindex |
+| City pages without unique value in future | Flag for review - do not auto-noindex |
 
 ---
 

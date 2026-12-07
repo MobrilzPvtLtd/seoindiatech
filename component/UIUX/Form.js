@@ -3,11 +3,12 @@ import Image from 'next/image'
 import { Send, Check } from 'lucide-react'
 import { ToastContainer, toast } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
-import ReCAPTCHA from 'react-google-recaptcha'
 import Link from 'next/link'
 import { useFormTracking } from '@/hooks/useFormTracking'
 import FormSourceFields from '@/component/common/FormSourceFields'
-import { withFormSource } from '@/utils/formSource'
+import FormHoneypot from '@/component/common/FormHoneypot'
+import ContactRecaptcha from '@/component/common/ContactRecaptcha'
+import { buildContactSubmitBody } from '@/utils/formSubmit'
 
 const Form = () => {
   const [form, setForm] = useState({
@@ -57,7 +58,7 @@ const Form = () => {
       const response = await fetch('/api/submit-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ data: withFormSource(form, 'uiux_form') }),
+        body: JSON.stringify({ data: buildContactSubmitBody(e, form, 'uiux_form', recaptcha) }),
       })
       if (!response.ok) throw new Error('Submission failed')
       trackSubmitSuccess()
@@ -174,6 +175,7 @@ const Form = () => {
             onSubmit={handleSubmit}
             onFocus={onFormInteraction}
           >
+            <FormHoneypot />
             <FormSourceFields formName="uiux_form" />
             <div className="space-y-5">
               <div>
@@ -285,11 +287,7 @@ const Form = () => {
                 </label>
               </div>
 
-              <ReCAPTCHA
-                sitekey="6LdktHIrAAAAALQqNXDH1NVAbwgm0YVsQVEuC9ij"
-                className="mx-auto"
-                onChange={setRecaptcha}
-              />
+              <ContactRecaptcha className="mx-auto" onChange={setRecaptcha} />
             </div>
             {/* Submit Button at the bottom */}
             <div className="pt-4">

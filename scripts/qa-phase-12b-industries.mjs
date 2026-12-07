@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 12B — Industry pages QA (local or production)
+ * Phase 12B - Industry pages QA (local or production)
  *
  * Usage:
  *   node scripts/qa-phase-12b-industries.mjs              # localhost:3458

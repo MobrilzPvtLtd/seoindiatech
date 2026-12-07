@@ -1,4 +1,4 @@
-# Local Information Needed — SEO India Tech
+# Local Information Needed - SEO India Tech
 
 **Date:** 2026-07-30  
 **Rule:** Do not invent missing information. Verify with business before publishing.
@@ -14,7 +14,7 @@
 
 | Field | Status |
 |-------|--------|
-| Official street address | **VERIFY** — align contact page with legal/Google Business Profile |
+| Official street address | **VERIFY** - align contact page with legal/Google Business Profile |
 | Locality sub-area (Hazratpur Wajidpur) | Include only if accurate for GBP |
 
 **Action:** Confirm one canonical address string for NAP, schema, contact, and GBP.
@@ -25,10 +25,10 @@
 
 | Item | Status |
 |------|--------|
-| GBP listing URL | **NOT ON WEBSITE** — provide if claiming/optimizing |
+| GBP listing URL | **NOT ON WEBSITE** - provide if claiming/optimizing |
 | GBP ownership / admin access | **EXTERNAL ACTION REQUIRED** |
 | Primary category | **EXTERNAL ACTION REQUIRED** |
-| Service areas vs. storefront | **VERIFY** — business serves clients nationally/internationally from Noida HQ |
+| Service areas vs. storefront | **VERIFY** - business serves clients nationally/internationally from Noida HQ |
 
 ---
 
@@ -36,8 +36,8 @@
 
 | Source | Status |
 |--------|--------|
-| Contact page | Hidden in UI (`hidden` class) — shows Mon–Fri 9–6, Sat 10–2 |
-| Schema | **Not published** (correct — do not invent openingHours) |
+| Contact page | Hidden in UI (`hidden` class) - shows Mon–Fri 9–6, Sat 10–2 |
+| Schema | **Not published** (correct - do not invent openingHours) |
 
 **Action:** If hours should be public, confirm accuracy before adding to schema or GBP.
 
@@ -59,7 +59,7 @@
 | Item | Status |
 |------|--------|
 | Google review count/rating in schema | **Not present** (correct per Phase 4) |
-| Service page testimonials | Flagged in Phase 5 — **verify client permission** |
+| Service page testimonials | Flagged in Phase 5 - **verify client permission** |
 | Fake reviews | **Do not create** |
 
 ---
@@ -85,7 +85,7 @@ European-focused **blogs** exist; no European **local office** claims found.
 
 | Item | Status |
 |------|--------|
-| European office address | **None stated** — do not add |
+| European office address | **None stated** - do not add |
 | hreflang | Not applicable (single language) |
 | Country-specific regulatory claims | **SOURCE REQUIRED** if added to content |
 
@@ -95,8 +95,8 @@ European-focused **blogs** exist; no European **local office** claims found.
 
 | Claim on site | Status |
 |---------------|--------|
-| "Serves USA, UK, Australia, Europe, UAE, Canada" | Service delivery — not physical offices |
-| City SEO pages | **Service area pages** — not branch locations |
+| "Serves USA, UK, Australia, Europe, UAE, Canada" | Service delivery - not physical offices |
+| City SEO pages | **Service area pages** - not branch locations |
 
 **Do not add** "office in Mumbai/Delhi" unless genuinely true.
 

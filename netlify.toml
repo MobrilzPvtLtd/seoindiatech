@@ -31,7 +31,7 @@
   status = 301
   force = true
 
-# URL aliases — explicit 301 (Next.js plugin may emit 308 otherwise)
+# URL aliases - explicit 301 (Next.js plugin may emit 308 otherwise)
 [[redirects]]
   from = "/contactus"
   to = "/contact-us"

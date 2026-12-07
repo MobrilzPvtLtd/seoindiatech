@@ -1,4 +1,4 @@
-# Content Governance — SEO India Tech
+# Content Governance - SEO India Tech
 
 Rules for all future content creation, updates, and AI-assisted workflows.
 
@@ -68,7 +68,7 @@ Rules for all future content creation, updates, and AI-assisted workflows.
 
 ## 11. Page Length
 
-- Length should satisfy intent — not arbitrary word counts
+- Length should satisfy intent - not arbitrary word counts
 - Do not pad with generic paragraphs to hit 1000/1500/2000 words
 
 ## 12. Consolidation Rules
@@ -88,13 +88,13 @@ Rules for all future content creation, updates, and AI-assisted workflows.
 ## 14. City & Industry Pages
 
 - Minimum: industry-specific challenges, terminology, and conversion context
-- City pages: use factual local data from `locations.js` — do not invent landmarks or statistics
+- City pages: use factual local data from `locations.js` - do not invent landmarks or statistics
 - Flag pages lacking unique local info for review
 
 ## 15. Commercial Conversion
 
 - Service pages: one primary CTA (consultation/contact) + optional secondary (packages)
-- Blogs: contextual transition to relevant service — not aggressive repeated selling
+- Blogs: contextual transition to relevant service - not aggressive repeated selling
 
 ---
 

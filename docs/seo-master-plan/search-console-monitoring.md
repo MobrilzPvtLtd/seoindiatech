@@ -9,14 +9,14 @@
 
 | Requirement | Status |
 |-------------|--------|
-| Valid sitemap (`/sitemap.xml`) | PASS — 113 URLs |
-| Canonical URLs (www HTTPS) | PASS — Phase 7 |
+| Valid sitemap (`/sitemap.xml`) | PASS - 113 URLs |
+| Canonical URLs (www HTTPS) | PASS - Phase 7 |
 | robots.txt | PASS |
 | Indexable commercial pages | PASS |
-| HTTPS + consistent hostname | PASS — `www.seoindiatech.com` |
-| Structured data | PASS — Organization, Service, FAQ, Breadcrumb |
+| HTTPS + consistent hostname | PASS - `www.seoindiatech.com` |
+| Structured data | PASS - Organization, Service, FAQ, Breadcrumb |
 | Clean URL architecture | PASS |
-| GSC verification meta | PASS — `_app.js` |
+| GSC verification meta | PASS - `_app.js` |
 
 ---
 
@@ -43,12 +43,12 @@
 
 ## Weekly GSC Workflow
 
-1. **Performance → Search results** — export 28-day comparison
-2. **Pages** — top 50 landing pages; join with `seo-performance-audit.md` page types
-3. **Queries** — classify using `query-classification.md`
-4. **Indexing → Pages** — review "Not indexed" reasons
-5. **Experience → Core Web Vitals** — field data for key templates
-6. **Sitemaps** — confirm 113 URLs discovered, 0 errors
+1. **Performance → Search results** - export 28-day comparison
+2. **Pages** - top 50 landing pages; join with `seo-performance-audit.md` page types
+3. **Queries** - classify using `query-classification.md`
+4. **Indexing → Pages** - review "Not indexed" reasons
+5. **Experience → Core Web Vitals** - field data for key templates
+6. **Sitemaps** - confirm 113 URLs discovered, 0 errors
 
 ---
 
@@ -57,13 +57,13 @@
 | Status | Action |
 |--------|--------|
 | Indexed | Monitor performance |
-| Crawled — currently not indexed | Review content quality, internal links |
-| Discovered — currently not indexed | Check crawl budget, sitemap |
+| Crawled - currently not indexed | Review content quality, internal links |
+| Discovered - currently not indexed | Check crawl budget, sitemap |
 | Duplicate without user-selected canonical | Fix canonical tags |
 | Alternate page with proper canonical | Expected for redirects |
 | Excluded by noindex | Verify intentional (`/new`, `/old`, 404) |
 | 404 | Fix or redirect |
-| Server error (5xx) | CRITICAL — fix immediately |
+| Server error (5xx) | CRITICAL - fix immediately |
 
 ---
 
@@ -85,9 +85,9 @@
 | GSC Metric | GA4 Equivalent | Join Key |
 |------------|----------------|----------|
 | Clicks | Sessions (organic) | Landing page URL |
-| Impressions | — | GSC only |
-| CTR | — | GSC only |
-| Position | — | GSC only |
+| Impressions | - | GSC only |
+| CTR | - | GSC only |
+| Position | - | GSC only |
 
 Link GSC property to GA4 in Google admin for Search Console reports inside GA4.
 
@@ -103,7 +103,7 @@ Link GSC property to GA4 in Google admin for Search Console reports inside GA4.
 | Manual action | Any notification |
 | CWV regression | Key template moves to "Poor" |
 
-**Do not alert on daily noise** — use 7-day rolling averages.
+**Do not alert on daily noise** - use 7-day rolling averages.
 
 ---
 
@@ -113,4 +113,4 @@ Link GSC property to GA4 in Google admin for Search Console reports inside GA4.
 |------|--------|
 | Live GSC metrics | **GSC_ACCESS_REQUIRED** |
 | API automation | **NOT IMPLEMENTED** |
-| Baseline metrics | **BASELINE DATA REQUIRED** — see `seo-baseline.md`
+| Baseline metrics | **BASELINE DATA REQUIRED** - see `seo-baseline.md`

@@ -1,4 +1,4 @@
-# SEO Implementation Report — SEO India Tech
+# SEO Implementation Report - SEO India Tech
 
 **Site:** https://www.seoindiatech.com  
 **Implementation date:** 2026-08-11  
@@ -15,8 +15,8 @@ Phases A–G of the approved SEO implementation plan are complete. One new comme
 
 | Check | Result |
 |-------|--------|
-| `npm run build` | Pass — 120 pages, 115 sitemap URLs |
-| `npm run check-seo` | Pass — 38 page files |
+| `npm run build` | Pass - 120 pages, 115 sitemap URLs |
+| `npm run check-seo` | Pass - 38 page files |
 | `npm run seo:audit-technical` | 0 CRITICAL, 0 HIGH, 0 MEDIUM open |
 | `npm run seo:keyword-architecture` | 0 issues |
 | `npm run seo:audit-links` | 0 invalid destinations; 100% URL alignment (115/115) |
@@ -33,7 +33,7 @@ Phases A–G of the approved SEO implementation plan are complete. One new comme
 
 ---
 
-## URLs changed (path unchanged — content/metadata/links only)
+## URLs changed (path unchanged - content/metadata/links only)
 
 | URL | Changes |
 |-----|---------|
@@ -87,7 +87,7 @@ Phases A–G of the approved SEO implementation plan are complete. One new comme
 | Optometrist SEO | `/industries/optometrist-seo` | seo for optometrists, eye care seo, … |
 | Noida | `/seo-services/seo-services-in-noida` | seo company noida sector 63 (+ alias) |
 | Delhi | `/seo-services/seo-services-in-delhi` | indian seo company in delhi (+ alias) |
-| Contact | `/contact-us` | enquiry only — not mapped to generic SEO commercial terms |
+| Contact | `/contact-us` | enquiry only - not mapped to generic SEO commercial terms |
 
 Full table: [KEYWORD-URL-MAPPING.md](../../KEYWORD-URL-MAPPING.md) and `utils/seo/keywordArchitecture.js`.
 
@@ -110,8 +110,8 @@ Full table: [KEYWORD-URL-MAPPING.md](../../KEYWORD-URL-MAPPING.md) and `utils/se
 - **Master plan:** 113 → **115** pages (added technical-seo, international-seo).
 - **Hub `/services/seo`:** Links to technical-seo, international-seo, local, ecommerce, content, industries, packages.
 - **Technical / international service pages:** Hub, contact, and relevant blog bridges in matrix.
-- **Industries:** Wineries and optometrist — service + blog internal link blocks.
-- **Locations:** Noida and Delhi — contextual links to national/international service pages.
+- **Industries:** Wineries and optometrist - service + blog internal link blocks.
+- **Locations:** Noida and Delhi - contextual links to national/international service pages.
 - **`utils/internalLinks.js`:** Technical-seo and international-seo in catalog and SEO hub extras.
 - **Orphans:** 65 → **64** matrix orphans (industries/blogs). No artificial nav links added solely to clear orphan count.
 
@@ -145,7 +145,7 @@ Full table: [KEYWORD-URL-MAPPING.md](../../KEYWORD-URL-MAPPING.md) and `utils/se
 
 - Deferred GTM/GA4 loading (existing).
 - Premium templates use `dynamic()` for below-fold sections (existing).
-- **Not validated in field data:** LCP, INP, CLS on homepage, `/services/seo`, `/contact-us` — recommend CrUX / PageSpeed after deploy.
+- **Not validated in field data:** LCP, INP, CLS on homepage, `/services/seo`, `/contact-us` - recommend CrUX / PageSpeed after deploy.
 
 ---
 
@@ -161,30 +161,30 @@ Full table: [KEYWORD-URL-MAPPING.md](../../KEYWORD-URL-MAPPING.md) and `utils/se
 
 ### Modified application code
 
-- `utils/serviceCategories.js` — Technical SEO in SEO hub catalog
-- `utils/seoRoutes.js` — Sitemap route for technical-seo
-- `scripts/sitemap-paths.mjs` — Same
-- `utils/services/premium/serviceCatalog.js` — Hero image map
-- `utils/services/premium/buildPremiumServiceContent.js` — Hero image map
-- `utils/services/premium/serviceOverrides.js` — `technicalSeoPremium`; international metadata
-- `utils/services/premium/hubOverrides.js` — SEO hub expanded content
-- `utils/services/premium/buildPremiumHubContent.js` — Merge editorial, semanticTopics, pillars, FAQ, internalLinks
-- `utils/seo/keywordArchitecture.js` — Technical-seo cluster + hub keywords
-- `component/contactus/ContactSeoContent.js` — De-cannibalization + technical SEO link
-- `utils/pageSeoRegistry.js` — Contact metadata (prior session)
-- `utils/internalLinks.js` — Catalog + hub extras
-- `utils/industries/premium/keywordIndustryOverrides.js` — Wineries + optometrist expansions
-- `utils/industries/premium/index.js` — Merge fix (duplicate key removed)
-- `utils/locations.js` — Noida + Delhi contextual links
-- `utils/blog/index.js` — Unpublished blog slug filter
-- `component/industry-premium/EditorialSections.js` — SemanticTopics `items` support
+- `utils/serviceCategories.js` - Technical SEO in SEO hub catalog
+- `utils/seoRoutes.js` - Sitemap route for technical-seo
+- `scripts/sitemap-paths.mjs` - Same
+- `utils/services/premium/serviceCatalog.js` - Hero image map
+- `utils/services/premium/buildPremiumServiceContent.js` - Hero image map
+- `utils/services/premium/serviceOverrides.js` - `technicalSeoPremium`; international metadata
+- `utils/services/premium/hubOverrides.js` - SEO hub expanded content
+- `utils/services/premium/buildPremiumHubContent.js` - Merge editorial, semanticTopics, pillars, FAQ, internalLinks
+- `utils/seo/keywordArchitecture.js` - Technical-seo cluster + hub keywords
+- `component/contactus/ContactSeoContent.js` - De-cannibalization + technical SEO link
+- `utils/pageSeoRegistry.js` - Contact metadata (prior session)
+- `utils/internalLinks.js` - Catalog + hub extras
+- `utils/industries/premium/keywordIndustryOverrides.js` - Wineries + optometrist expansions
+- `utils/industries/premium/index.js` - Merge fix (duplicate key removed)
+- `utils/locations.js` - Noida + Delhi contextual links
+- `utils/blog/index.js` - Unpublished blog slug filter
+- `component/industry-premium/EditorialSections.js` - SemanticTopics `items` support
 
 ### Modified planning / data
 
 - `docs/seo-master-plan/internal-linking-matrix.json`
 - `docs/seo-master-plan/114-page-master-plan.json`
 - `utils/seo/excelLinkMatrixData.js` (regenerated)
-- `scripts/keyword-architecture-audit.mjs` — Hub title resolution fix
+- `scripts/keyword-architecture-audit.mjs` - Hub title resolution fix
 - `SEO-AUDIT.md`, `KEYWORD-URL-MAPPING.md`, `docs/seo-master-plan/IMPLEMENTATION-PLAN.md`
 - `docs/seo-master-plan/audit-reports/*` (regenerated by audit scripts)
 
@@ -201,8 +201,8 @@ Full table: [KEYWORD-URL-MAPPING.md](../../KEYWORD-URL-MAPPING.md) and `utils/se
 | Europe-focused blog corpus vs India commercial focus | MEDIUM | Classify GSC queries; bridge India-relevant posts only |
 | Cookie / Consent Mode v2 | LOW | Configure in GTM if EU traffic is a target |
 | Duplicate GA4 if GTM also fires GA4 | LOW | Verify single source of truth in GTM UI |
-| May 2026 core update blog | — | Intentionally unpublished; matrix links removed; slug blocked from routes |
-| `next lint` script | — | `next lint` expects wrong path on Next 16; use `check-seo` + audits |
+| May 2026 core update blog | - | Intentionally unpublished; matrix links removed; slug blocked from routes |
+| `next lint` script | - | `next lint` expects wrong path on Next 16; use `check-seo` + audits |
 
 ---
 

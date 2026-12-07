@@ -6,7 +6,7 @@ export const ALLOWED_HOSTS = new Set(['www.seoindiatech.com', 'seoindiatech.com'
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 
-/** Upper bound for lastmod — never emit future dates (local calendar day). */
+/** Upper bound for lastmod - never emit future dates (local calendar day). */
 function todayIsoDate() {
   const d = new Date()
   const yyyy = d.getFullYear()
@@ -16,7 +16,7 @@ function todayIsoDate() {
 }
 
 /**
- * Sitemap lastmod from catalog dateModified only — never datePublished.
+ * Sitemap lastmod from catalog dateModified only - never datePublished.
  * Returns null when missing, invalid, or future (omit <lastmod> in XML).
  */
 function resolveBlogLastmod(entry) {

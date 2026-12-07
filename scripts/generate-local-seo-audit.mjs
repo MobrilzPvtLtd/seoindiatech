@@ -71,11 +71,11 @@ const cityRows = cityPages.map((p) => {
   let risk = 'Low'
   let recommendation = 'KEEP'
   if (score === 'LOW') {
-    risk = 'Medium — template similarity'
-    recommendation = 'REVIEW — expand with verified local context'
+    risk = 'Medium - template similarity'
+    recommendation = 'REVIEW - expand with verified local context'
   }
   if (score === 'HIGH') {
-    recommendation = 'KEEP — unique local content'
+    recommendation = 'KEEP - unique local content'
   }
   return {
     ...p,
@@ -98,7 +98,7 @@ const industryRows = industryPaths.map((url) => ({
   industry: url.replace('/industries/', '').replace(/-seo$/, ''),
   primaryKeyword: `${url.replace('/industries/', '').replace(/-seo$/, '')} SEO`,
   intent: 'Commercial / industry service',
-  uniqueness: 'HIGH — premium industry profiles',
+  uniqueness: 'HIGH - premium industry profiles',
   localRelevance: 'Industry-local via GBP/local sections',
   schema: 'PremiumIndustrySchema',
   recommendation: 'KEEP',
@@ -120,12 +120,12 @@ const napFindings = [
     sources: 'siteConfig/schema vs contact page',
     consistent: !contactHasHazratpur,
     note: contactHasHazratpur
-      ? 'Contact page adds "Hazratpur Wajidpur" — verify official address'
+      ? 'Contact page adds "Hazratpur Wajidpur" - verify official address'
       : undefined,
   },
 ]
 
-const md = `# Local SEO Audit — Phase 8
+const md = `# Local SEO Audit - Phase 8
 
 Generated: ${new Date().toISOString().slice(0, 10)}
 
@@ -139,7 +139,7 @@ Generated: ${new Date().toISOString().slice(0, 10)}
 | **Email** | sales@seoindiatech.com | siteConfig, contact page |
 | **Website** | https://www.seoindiatech.com | canonical |
 
-**Note:** Contact page includes additional locality text "Hazratpur Wajidpur" — see \`local-information-needed.md\`.
+**Note:** Contact page includes additional locality text "Hazratpur Wajidpur" - see \`local-information-needed.md\`.
 
 **No local offices invented in other cities.** City pages represent **service areas**, not physical branches.
 
@@ -153,7 +153,7 @@ Generated: ${new Date().toISOString().slice(0, 10)}
 | Industry pages audited | ${industryRows.length} |
 | Custom city pages (HIGH uniqueness) | ${cityRows.filter((r) => r.uniqueness === 'HIGH').length} |
 | Template city pages (LOW uniqueness) | ${cityRows.filter((r) => r.uniqueness === 'LOW').length} |
-| GBP link on site | **None found** — EXTERNAL ACTION REQUIRED |
+| GBP link on site | **None found** - EXTERNAL ACTION REQUIRED |
 | Google Maps link | **None found** |
 
 ---
@@ -162,11 +162,11 @@ Generated: ${new Date().toISOString().slice(0, 10)}
 
 | Page | URL | Status |
 |------|-----|--------|
-| Local SEO service | /services/local-seo-service | Premium template — KEEP |
-| GBP Optimization | /services/gbp-optimization | Premium template — KEEP |
-| Small Business SEO | /services/small-business-seo | Premium template — KEEP |
-| Contact | /contact-us | NAP + city links — KEEP |
-| Homepage | / | CityLinksBand + global signals — KEEP |
+| Local SEO service | /services/local-seo-service | Premium template - KEEP |
+| GBP Optimization | /services/gbp-optimization | Premium template - KEEP |
+| Small Business SEO | /services/small-business-seo | Premium template - KEEP |
+| Contact | /contact-us | NAP + city links - KEEP |
+| Homepage | / | CityLinksBand + global signals - KEEP |
 
 ---
 
@@ -193,7 +193,7 @@ All industry URLs use **premium industry profiles** with sector-specific pain po
 | Pattern | Count | Uniqueness | Recommendation |
 |---------|-------|------------|----------------|
 | Premium industry template | ${industryRows.length} | HIGH (per-vertical profiles) | KEEP |
-| Legacy thin template | 0 | — | — |
+| Legacy thin template | 0 | - | - |
 
 Sample industries: dentist, realtor, personal injury, HVAC, plastic surgery, ecommerce-adjacent verticals.
 
@@ -218,9 +218,9 @@ Full list: sitemap \`/industries/*\` (${industryRows.length} URLs).
 | Entity | Where | Phase 8 status |
 |--------|-------|----------------|
 | Organization | site-wide, city pages | Consistent Noida HQ |
-| Service + areaServed | City pages | **FIXED** — only target city (removed incorrect Noida/Pune on all pages) |
+| Service + areaServed | City pages | **FIXED** - only target city (removed incorrect Noida/Pune on all pages) |
 | BreadcrumbList | City pages | **ADDED** |
-| LocalBusiness per city | Not used | Correct — no fake local offices |
+| LocalBusiness per city | Not used | Correct - no fake local offices |
 | FAQPage | City pages with FAQs | Valid |
 
 ---
@@ -241,9 +241,9 @@ Full list: sitemap \`/industries/*\` (${industryRows.length} URLs).
 | Page type | Recommendation |
 |-----------|----------------|
 | 7 custom city pages | KEEP indexed |
-| 4 template city pages | KEEP indexed — **REVIEW** for local expansion |
+| 4 template city pages | KEEP indexed - **REVIEW** for local expansion |
 | 41 industry pages | KEEP indexed |
-| City pages without unique value in future | Flag for review — do not auto-noindex |
+| City pages without unique value in future | Flag for review - do not auto-noindex |
 
 ---
 
@@ -253,14 +253,14 @@ Full list: sitemap \`/industries/*\` (${industryRows.length} URLs).
 writeFileSync(join(docsDir, 'local-seo-audit.md'), md, 'utf8')
 
 // City uniqueness doc
-const uniqMd = `# City Content Uniqueness — Phase 8
+const uniqMd = `# City Content Uniqueness - Phase 8
 
 Generated: ${new Date().toISOString().slice(0, 10)}
 
 ## Methodology
 
 - **HIGH:** Custom \`pageContent\` with city-specific areas, industries, and FAQs (7 cities)
-- **LOW:** \`buildCityPage()\` template from \`extraLocations.js\` — only \`localContext\` paragraph differs (4 cities)
+- **LOW:** \`buildCityPage()\` template from \`extraLocations.js\` - only \`localContext\` paragraph differs (4 cities)
 - **MEDIUM:** Partial custom content
 
 ## Scores
@@ -286,7 +286,7 @@ Bangalore, Chennai, Kolkata, Gurgaon share identical H2/H3 structure:
 
 **Only the \`localContext\` sentence and city name substitution differ.**
 
-**Action:** REVIEW — do not auto-rewrite. Expand with **SOURCE REQUIRED** local facts when available.
+**Action:** REVIEW - do not auto-rewrite. Expand with **SOURCE REQUIRED** local facts when available.
 
 ### Custom group (HIGH)
 
@@ -305,7 +305,7 @@ Phrases repeated across multiple custom pages (acceptable if natural):
 - "Google Business Profile" / local SEO process language
 - "3-6 months" timeline language
 
-**Not doorway risk** if each page has substantive unique local sections — template cities need the most attention.
+**Not doorway risk** if each page has substantive unique local sections - template cities need the most attention.
 
 ## Do NOT
 

@@ -2,7 +2,7 @@
 
 **URL:** https://www.seoindiatech.com/services/seo  
 **Audit date:** 2026-08-12  
-**Phase:** 6A — AUDIT ONLY (no code, content, metadata, or schema changes made)  
+**Phase:** 6A - AUDIT ONLY (no code, content, metadata, or schema changes made)  
 **Context:** Homepage Phase 5b now passes primary CTA and contextual authority to `/services/seo`. This page should own **SEO Services India** intent while homepage owns **SEO Company India**.
 
 **Live snapshot:** `seo-audit/phase-6a-live-snapshot.json`  
@@ -21,22 +21,22 @@
 - Substantial content depth: 20+ sections (services grid, pillars, process, results, case study, editorial, FAQ, CTAs)
 - Service schema + WebPage + Organization + BreadcrumbList + HowTo present
 - Internal links to Technical, Local, E-commerce, and International SEO confirmed on live HTML
-- FAQ visible count matches FAQ schema count (6/6 — synchronized, though thin)
+- FAQ visible count matches FAQ schema count (6/6 - synchronized, though thin)
 
 **Top issues**
 
 | Priority | Issue |
 |----------|--------|
-| **P0** | Near-duplicate H2 quick-answer blocks (`provide` vs `offer`) — redundant semantic signals |
+| **P0** | Near-duplicate H2 quick-answer blocks (`provide` vs `offer`) - redundant semantic signals |
 | **P1** | Pillar section describes child services but **does not link** to them (missed internal-link opportunity) |
-| **P1** | FAQ coverage thin (6 questions) vs `PAGE_FAQS.seoHub` (8) — override bypasses richer hub FAQ bank |
+| **P1** | FAQ coverage thin (6 questions) vs `PAGE_FAQS.seoHub` (8) - override bypasses richer hub FAQ bank |
 | **P1** | Residual **SEO company / agency India** phrasing in body copy risks mild cannibalisation once homepage Phase 5b deploys |
-| **P2** | Section titled **“All SEO Services”** lists child *services*, not industries — misleading label |
+| **P2** | Section titled **“All SEO Services”** lists child *services*, not industries - misleading label |
 | **P2** | Priority industry URLs (wineries, optometrist, accountants, doctor-physician) not in page body internal-links band |
 | **P2** | Trust/award claims (4.9 rating, Clutch awards) need substantiation audit before scaling |
-| **P3** | 22 H2s — long page with some template repetition; focus could tighten around services deliverables |
+| **P3** | 22 H2s - long page with some template repetition; focus could tighten around services deliverables |
 
-**Verdict:** Page is a strong foundation for **SEO Services India** and should **not** become a homepage clone. Phase 6B should refine intent separation, strengthen child-service and industry links in body content, fix duplicate answer blocks, and expand FAQ parity — not rebuild the page.
+**Verdict:** Page is a strong foundation for **SEO Services India** and should **not** become a homepage clone. Phase 6B should refine intent separation, strengthen child-service and industry links in body content, fix duplicate answer blocks, and expand FAQ parity - not rebuild the page.
 
 ---
 
@@ -57,21 +57,21 @@
 
 ### Source (`utils/services/premium/seoHubExpandedContent.js`)
 
-Title and meta match live — content is deployed from `HUB_OVERRIDES.seo` merged via `buildPremiumHubContent.js`.
+Title and meta match live - content is deployed from `HUB_OVERRIDES.seo` merged via `buildPremiumHubContent.js`.
 
-**Note:** Meta includes *“Indian SEO agency”* — acceptable secondary phrasing but should stay secondary once homepage owns *SEO company in India*.
+**Note:** Meta includes *“Indian SEO agency”* - acceptable secondary phrasing but should stay secondary once homepage owns *SEO company in India*.
 
 ---
 
 ## Current Heading Structure
 
-### H1 (live — 1)
+### H1 (live - 1)
 
 | H1 |
 |----|
 | SEO Services in India |
 
-### H2 structure (live — 22)
+### H2 structure (live - 22)
 
 | # | H2 | Section / source |
 |---|-----|------------------|
@@ -90,7 +90,7 @@ Title and meta match live — content is deployed from `HUB_OVERRIDES.seo` merge
 | 13 | Case Study: Integrated SEO Growth | `caseStudy` |
 | 14 | SEO Services We Offer | `editorial` (override) |
 | 15 | Enterprise Tools. Proven Credentials. | `toolsTrust` |
-| 16 | All SEO Services | `relatedIndustries` (mislabelled — lists services) |
+| 16 | All SEO Services | `relatedIndustries` (mislabelled - lists services) |
 | 17 | Professional SEO Services in India | `semanticTopics` (override) |
 | 18 | Continue Your Research | `internalLinks` |
 | 19 | What Our Clients Say | `testimonials` |
@@ -116,7 +116,7 @@ Title and meta match live — content is deployed from `HUB_OVERRIDES.seo` merge
 
 | Layer | Signals |
 |-------|---------|
-| **Primary (strong)** | SEO Services in India / SEO services in India — title, H1, FAQ title, multiple H2s |
+| **Primary (strong)** | SEO Services in India / SEO services in India - title, H1, FAQ title, multiple H2s |
 | **Secondary (present)** | SEO services, professional SEO services in India, SEO marketing in India, Indian SEO agency (meta), SEO company (hero paragraph) |
 | **Tertiary (diluting)** | AI SEO, GEO, AEO, generic “digital growth”, comparison/agency template language |
 
@@ -143,15 +143,15 @@ This matches current live title/H1 and should remain the page’s commercial anc
 
 ### Comparison matrix
 
-| Element | Homepage (Phase 5b — local, not yet live) | `/services/seo` (live) | Cannibalisation risk |
+| Element | Homepage (Phase 5b - local, not yet live) | `/services/seo` (live) | Cannibalisation risk |
 |---------|---------------------------------------------|--------------------------|----------------------|
-| Title intent | SEO **Company** in India | SEO **Services** in India | **Low** — distinct modifiers |
-| H1 intent | SEO Company in India… | SEO Services in India | **Low** — distinct |
-| Meta “company/agency” | SEO company in India | Indian SEO **agency** | **Medium** — watch overlap |
+| Title intent | SEO **Company** in India | SEO **Services** in India | **Low** - distinct modifiers |
+| H1 intent | SEO Company in India… | SEO Services in India | **Low** - distinct |
+| Meta “company/agency” | SEO company in India | Indian SEO **agency** | **Medium** - watch overlap |
 | Hero body | SEO strategies, 14+ years | Indian SEO **company** helping businesses | **Medium** |
-| Service grid | SEO service links (homepage) | Full SEO services hub | **Low** — complementary |
+| Service grid | SEO service links (homepage) | Full SEO services hub | **Low** - complementary |
 | FAQ focus | General SEO company FAQs (13) | SEO services FAQs (6) | **Low** |
-| Process / results | Homepage sections | Full 9-step + case study | **Medium** — similar proof patterns |
+| Process / results | Homepage sections | Full 9-step + case study | **Medium** - similar proof patterns |
 
 ### Assessment
 
@@ -194,21 +194,21 @@ The URL architecture is **directionally correct**: homepage = company/entity aut
 
 ### Depth assessment
 
-- **Word count / section count:** High — premium hub template + `seoHubExpandedContent` override. Not thin.
-- **Problem:** Depth is high but **focus is spread** across AI SEO, ASO, GBP, GEO, AEO, and generic agency comparison — slightly wider than a pure “SEO services India” commercial page needs.
-- **Editorial override (`SEO Services We Offer`)** is the best-focused block — technical, on-page, local, ecommerce, international, content, link building. This should be the **semantic core** of Phase 6B refinements.
+- **Word count / section count:** High - premium hub template + `seoHubExpandedContent` override. Not thin.
+- **Problem:** Depth is high but **focus is spread** across AI SEO, ASO, GBP, GEO, AEO, and generic agency comparison - slightly wider than a pure “SEO services India” commercial page needs.
+- **Editorial override (`SEO Services We Offer`)** is the best-focused block - technical, on-page, local, ecommerce, international, content, link building. This should be the **semantic core** of Phase 6B refinements.
 
 ### Duplicate / cannibalising sections on-page
 
-1. **Dual quick answers** — `provide` vs `offer` (P0)
-2. **Services grid vs pillars vs editorial** — three ways to explain similar child services (P2)
-3. **“All SEO Services” vs “Explore Our SEO Services”** — redundant listing (P2)
+1. **Dual quick answers** - `provide` vs `offer` (P0)
+2. **Services grid vs pillars vs editorial** - three ways to explain similar child services (P2)
+3. **“All SEO Services” vs “Explore Our SEO Services”** - redundant listing (P2)
 
 ---
 
 ## Internal Linking
 
-### Existing body links (live — confirmed)
+### Existing body links (live - confirmed)
 
 | Destination | In page body? | How |
 |-------------|---------------|-----|
@@ -227,16 +227,16 @@ The URL architecture is **directionally correct**: homepage = company/entity aut
 
 | Destination | Status |
 |-------------|--------|
-| `/industries/wineries-seo` | Footer/nav only — not in body internal-links override |
+| `/industries/wineries-seo` | Footer/nav only - not in body internal-links override |
 | `/industries/optometrist-seo` | Footer/nav only |
 | `/industries/accountants-seo` | Footer/nav only |
 | `/industries/doctor-physician-seo` | Footer/nav only |
 | `/seo-packages` | Hero secondary CTA only |
-| Pillar → child service URLs | **Not linked** — text only in pillar section |
+| Pillar → child service URLs | **Not linked** - text only in pillar section |
 
 ### Footer / nav
 
-Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide discovery but weak **contextual** relevance on this URL.
+Live HTML includes 40+ `/industries/*` paths via global footer - good sitewide discovery but weak **contextual** relevance on this URL.
 
 ---
 
@@ -263,15 +263,15 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 | `PAGE_FAQS.seoHub` (unused hub bank) | 8 |
 | Override `seoHubExpandedContent.faq` | 6 |
 
-**Synced but thin.** Schema is generated from the same `content.faq.items` array as visible FAQ — correct architecture. Override replaces expanded hub FAQs with a smaller custom set.
+**Synced but thin.** Schema is generated from the same `content.faq.items` array as visible FAQ - correct architecture. Override replaces expanded hub FAQs with a smaller custom set.
 
 ### Schema notes
 
-- **No duplicate FAQPage** on page (VisibleFaq schema disabled — good)
-- **Service schema appropriate** — keep; refine `description` to match visible intro in Phase 6B
+- **No duplicate FAQPage** on page (VisibleFaq schema disabled - good)
+- **Service schema appropriate** - keep; refine `description` to match visible intro in Phase 6B
 - **HowTo** aligns with visible 9-step process
-- **No fake AggregateRating** in Service node (rating appears in UI trust bar, not schema — good)
-- **Awards in toolsTrust** (Clutch, GoodFirms) are UI-only — verify before adding to schema
+- **No fake AggregateRating** in Service node (rating appears in UI trust bar, not schema - good)
+- **Awards in toolsTrust** (Clutch, GoodFirms) are UI-only - verify before adding to schema
 
 ---
 
@@ -288,7 +288,7 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 | Final CTA secondary | Call +91-8076676731 | `tel:` |
 | Sticky mobile | Get a Free Quote | `/contact-us` |
 
-**Assessment:** CTAs are **strong and repeated** — commercial intent supported. Phase 6B could add one mid-page contextual CTA after editorial/pillars linking to audit with *“Get your SEO services roadmap”* phrasing (optional P3).
+**Assessment:** CTAs are **strong and repeated** - commercial intent supported. Phase 6B could add one mid-page contextual CTA after editorial/pillars linking to audit with *“Get your SEO services roadmap”* phrasing (optional P3).
 
 ---
 
@@ -296,13 +296,13 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 
 | Aspect | Finding |
 |--------|---------|
-| Hero | SVG `/images/services/heroes/hub-seo.svg` — lightweight, good LCP |
+| Hero | SVG `/images/services/heroes/hub-seo.svg` - lightweight, good LCP |
 | Pillars / editorial | SVG heroes with descriptive `alt` (e.g. “Technical SEO services illustration”) |
-| Format | Mostly SVG `object-contain` — good performance, limited photographic trust |
-| Decorative stats | Hero stats (+186%, etc.) — composite metrics, same pattern as other premium pages |
+| Format | Mostly SVG `object-contain` - good performance, limited photographic trust |
+| Decorative stats | Hero stats (+186%, etc.) - composite metrics, same pattern as other premium pages |
 | Missing | No `width`/`height` on some dynamic images beyond Next/Image fill pattern |
 
-**P2:** Consider one credible photographic or client-context image with optimised `alt` for trust — not mandatory for SEO services intent.
+**P2:** Consider one credible photographic or client-context image with optimised `alt` for trust - not mandatory for SEO services intent.
 
 ---
 
@@ -323,49 +323,49 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 
 ## Content Gaps
 
-1. **Keyword research** — no dedicated explainers (what, how, deliverables)
-2. **SEO reporting** — mentioned but not a scannable deliverables subsection
-3. **Link building** — editorial paragraph only; no process/outcomes detail
-4. **Industry proof on-page** — generic testimonials; no industry-specific case snippets for priority verticals
-5. **Pricing/packages context** — secondary CTA to packages but no on-page packages summary
-6. **Pillar → service URL links** — content exists without crawl paths
-7. **Priority industry contextual links** — missing from body (wineries, optometrist, accountants, doctor-physician)
-8. **FAQ depth** — 6 vs 8+ hub FAQs; missing cost, timeline, agency-selection overlap with homepage
+1. **Keyword research** - no dedicated explainers (what, how, deliverables)
+2. **SEO reporting** - mentioned but not a scannable deliverables subsection
+3. **Link building** - editorial paragraph only; no process/outcomes detail
+4. **Industry proof on-page** - generic testimonials; no industry-specific case snippets for priority verticals
+5. **Pricing/packages context** - secondary CTA to packages but no on-page packages summary
+6. **Pillar → service URL links** - content exists without crawl paths
+7. **Priority industry contextual links** - missing from body (wineries, optometrist, accountants, doctor-physician)
+8. **FAQ depth** - 6 vs 8+ hub FAQs; missing cost, timeline, agency-selection overlap with homepage
 
 ---
 
 ## Priority Recommendations
 
-### P0 — Critical
+### P0 - Critical
 
 | # | Recommendation |
 |---|----------------|
-| P0-1 | **Remove or merge duplicate quick-answer H2s** — keep one answer block (`provide` OR `offer`); avoid two GeoQuickAnswer-style H2s on same page |
-| P0-2 | **Maintain strict intent split after homepage deploy** — reduce “SEO company/agency India” repetition in hero/meta once homepage Phase 5b is live |
+| P0-1 | **Remove or merge duplicate quick-answer H2s** - keep one answer block (`provide` OR `offer`); avoid two GeoQuickAnswer-style H2s on same page |
+| P0-2 | **Maintain strict intent split after homepage deploy** - reduce “SEO company/agency India” repetition in hero/meta once homepage Phase 5b is live |
 
-### P1 — High
+### P1 - High
 
 | # | Recommendation |
 |---|----------------|
 | P1-1 | **Add crawlable links in pillar section** to `/services/technical-seo`, `/services/local-seo-service`, `/services/e-commerce-seo`, `/services/international-seo` |
-| P1-2 | **Expand FAQ** to 8–12 questions — merge `seoHubExpandedContent.faq` with high-value items from `PAGE_FAQS.seoHub`; keep single source for visible + schema |
+| P1-2 | **Expand FAQ** to 8–12 questions - merge `seoHubExpandedContent.faq` with high-value items from `PAGE_FAQS.seoHub`; keep single source for visible + schema |
 | P1-3 | **Rename “All SEO Services” section** to “Related SEO Programs” or split into true industry links |
 | P1-4 | **Add 2–4 contextual industry links** in internal-links band: wineries, optometrist, accountants, doctor-physician |
 
-### P2 — Medium
+### P2 - Medium
 
 | # | Recommendation |
 |---|----------------|
-| P2-1 | Tighten H2 map — collapse redundant services listings; elevate `SEO Services We Offer` editorial as primary mid-page H2 |
+| P2-1 | Tighten H2 map - collapse redundant services listings; elevate `SEO Services We Offer` editorial as primary mid-page H2 |
 | P2-2 | Add short **keyword research + reporting** deliverables bullets (not long new sections) |
-| P2-3 | Audit trust claims (4.9 rating, Clutch awards) — substantiate or soften |
+| P2-3 | Audit trust claims (4.9 rating, Clutch awards) - substantiate or soften |
 | P2-4 | Reduce AI/ASO/GEO/AEO prominence in above-fold grid if page focus is core SEO services India |
 
-### P3 — Low
+### P3 - Low
 
 | # | Recommendation |
 |---|----------------|
-| P3-1 | Sticky section nav — ensure “Services” and “FAQ” labels match updated H2s |
+| P3-1 | Sticky section nav - ensure “Services” and “FAQ” labels match updated H2s |
 | P3-2 | Optional OG image specific to SEO services (not default logo) |
 | P3-3 | Consolidate case study metrics with homepage results language for brand consistency |
 
@@ -395,7 +395,7 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 ## Proposed Title
 
 `SEO Services in India | Search Engine Optimization | SEO India Tech`  
-(~55 chars — services-first; avoids “company/agency” in title)
+(~55 chars - services-first; avoids “company/agency” in title)
 
 *Alternative if brand cluster needed:* `SEO Services India | Professional SEO Programs | SEO India Tech`
 
@@ -412,7 +412,7 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 ## Proposed H1
 
 `SEO Services in India`  
-(Keep — already correct; optional supporting line below H1, not a second H1)
+(Keep - already correct; optional supporting line below H1, not a second H1)
 
 ---
 
@@ -421,8 +421,8 @@ Live HTML includes 40+ `/industries/*` paths via global footer — good sitewide
 ```text
 H1: SEO Services in India
 
-H2: What Our SEO Services Include          (single quick answer — remove duplicate)
-H2: SEO Services We Offer                  (editorial — core deliverables)
+H2: What Our SEO Services Include          (single quick answer - remove duplicate)
+H2: SEO Services We Offer                  (editorial - core deliverables)
   H3: Technical SEO
   H3: On-Page SEO
   H3: Local SEO
@@ -432,9 +432,9 @@ H2: SEO Services We Offer                  (editorial — core deliverables)
   H3: Link Building
 
 H2: Explore Our SEO Programs               (services grid with links)
-  H3: [each child service — linked]
+  H3: [each child service - linked]
 
-H2: Core SEO Programs                      (pillars — each linked to child URL)
+H2: Core SEO Programs                      (pillars - each linked to child URL)
   H3: Technical SEO → /services/technical-seo
   H3: Local SEO → /services/local-seo-service
   …
@@ -444,7 +444,7 @@ H2: Our SEO Process
 
 H2: SEO Results & Case Studies
 
-H2: SEO Services for Indian & Global Businesses  (semantic topics — not “company”)
+H2: SEO Services for Indian & Global Businesses  (semantic topics - not “company”)
 
 H2: Industries We Serve with SEO           (true industry links)
   H3: SEO for Wineries, Optometrist SEO, etc.

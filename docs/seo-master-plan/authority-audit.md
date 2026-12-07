@@ -1,6 +1,6 @@
-# Authority Audit — SEO India Tech
+# Authority Audit - SEO India Tech
 
-**Phase:** 6 — Off-Page SEO & Authority Building  
+**Phase:** 6 - Off-Page SEO & Authority Building  
 **Date:** 2026-07-30  
 **Domain:** `https://www.seoindiatech.com`
 
@@ -18,7 +18,7 @@ SEO India Tech has invested heavily in **on-site authority** (premium service/in
 | Brand-owned profiles | **Present** | Facebook, Instagram, X, LinkedIn (in `siteConfig.js`) |
 | Linkable on-site assets | **Strong** | 28 blogs, checklists, European/AI guides, `llms.txt` |
 | Entity documentation | **Good** | `llms.txt`, `agents.json`, Organization schema |
-| Toxic link review | **Pending data** | No auto-disavow — export required |
+| Toxic link review | **Pending data** | No auto-disavow - export required |
 
 ---
 
@@ -44,19 +44,19 @@ Complete the audit with these exports (monthly baseline):
 
 | Type | Finding |
 |------|---------|
-| Owned social profiles | LinkedIn company page, Facebook, Instagram, X — likely nofollow profile links |
+| Owned social profiles | LinkedIn company page, Facebook, Instagram, X - likely nofollow profile links |
 | Self-references | Internal cross-links across 113 sitemap URLs |
-| AI discovery files | `llms.txt`, `agents.json`, `agent-instructions.md` — citation aids, not traditional backlinks |
+| AI discovery files | `llms.txt`, `agents.json`, `agent-instructions.md` - citation aids, not traditional backlinks |
 | Third-party citations | **None confirmed** in open branded search (Aug 2026) |
 
 ### Expected profile (to validate with GSC)
 
 For a growing Noida-based agency with global positioning, typical early-stage patterns may include:
 
-- Client websites (footer/agency credit links) — **verify which clients permit this**
-- Local business directories (India/Noida) — quality varies widely
-- Social/profile links — low SEO weight, normal
-- Possible low-quality directory submissions — **review before any disavow**
+- Client websites (footer/agency credit links) - **verify which clients permit this**
+- Local business directories (India/Noida) - quality varies widely
+- Social/profile links - low SEO weight, normal
+- Possible low-quality directory submissions - **review before any disavow**
 
 **Action:** Export GSC "Links" report and classify each referring domain (see Section 17 in `link-prospect-scoring.md` inverted for inbound links).
 
@@ -101,11 +101,11 @@ Casino, pharma spam, adult, unrelated foreign blogs, PBN footprints, mass guest-
 
 ### Review checklist
 
-- [ ] Brand anchors ("SEO India Tech", "seoindiatech.com") — should be healthy share
-- [ ] Naked URL anchors — normal
-- [ ] Partial-match descriptive ("AI SEO guide", "local SEO checklist") — good when editorial
-- [ ] Exact-match commercial ("best SEO company India", "SEO services Noida") — flag if over 15–20% of *new* links (no fixed rule — context matters)
-- [ ] Generic ("click here", "read more") — fine in editorial context
+- [ ] Brand anchors ("SEO India Tech", "seoindiatech.com") - should be healthy share
+- [ ] Naked URL anchors - normal
+- [ ] Partial-match descriptive ("AI SEO guide", "local SEO checklist") - good when editorial
+- [ ] Exact-match commercial ("best SEO company India", "SEO services Noida") - flag if over 15–20% of *new* links (no fixed rule - context matters)
+- [ ] Generic ("click here", "read more") - fine in editorial context
 
 ### Preferred anchor mix (for *new* acquisitions)
 
@@ -139,7 +139,7 @@ Audit each inbound link for:
 
 ## 6. Lost Backlinks
 
-**DATA REQUIRED** — Ahrefs/Semrush "Lost backlinks" report.
+**DATA REQUIRED** - Ahrefs/Semrush "Lost backlinks" report.
 
 ### Reclamation candidates (check monthly)
 
@@ -162,13 +162,13 @@ Known site URLs to protect (high link value potential):
 
 ## 7. Broken Backlinks (Inbound)
 
-**DATA REQUIRED** — Ahrefs "Broken backlinks" report.
+**DATA REQUIRED** - Ahrefs "Broken backlinks" report.
 
 Process:
 
 1. Export broken target URLs on seoindiatech.com
 2. Map to current live URL (113 sitemap paths)
-3. Implement 301 only when content genuinely moved — not for manipulation
+3. Implement 301 only when content genuinely moved - not for manipulation
 4. Notify linking webmasters after fix
 
 ---
@@ -191,7 +191,7 @@ Process:
 
 ## 9. Relevant Industry Domains
 
-SEO India Tech serves 41 industries — **links should only come from genuinely relevant industry publications**, not manufactured industry directories.
+SEO India Tech serves 41 industries - **links should only come from genuinely relevant industry publications**, not manufactured industry directories.
 
 | Vertical | Legitimate link sources (examples) |
 |----------|-----------------------------------|
@@ -216,7 +216,7 @@ SEO India Tech serves 41 industries — **links should only come from genuinely 
 | Noida / NCR business directories | Quality local chambers, startup directories | PROSPECT |
 | India startup ecosystems | YourStory, Inc42 (editorial/PR only) | PROSPECT |
 | Google Business Profile | Maps presence | Verify listing ownership |
-| Local event sponsorships | Noida tech/marketing meetups | PROSPECT — no fake events |
+| Local event sponsorships | Noida tech/marketing meetups | PROSPECT - no fake events |
 
 **Do not:** Create duplicate GBP listings, fake addresses, or mass local citations.
 
@@ -229,7 +229,7 @@ SEO India Tech serves 41 industries — **links should only come from genuinely 
 | Query | Result |
 |-------|--------|
 | `"SEO India Tech" -site:seoindiatech.com` | **No clear third-party mentions indexed** |
-| `seoindiatech.com` backlinks | Requires Ahrefs/GSC — not available in this audit |
+| `seoindiatech.com` backlinks | Requires Ahrefs/GSC - not available in this audit |
 
 ### Owned mentions (linked)
 
@@ -251,7 +251,7 @@ See `competitor-link-gap.md` for full analysis.
 
 ---
 
-## 13. Toxic / Spam Patterns (Review Only — No Auto-Disavow)
+## 13. Toxic / Spam Patterns (Review Only - No Auto-Disavow)
 
 Flag for human review if found in GSC/Ahrefs export:
 
@@ -274,7 +274,7 @@ Flag for human review if found in GSC/Ahrefs export:
 
 ## 14. Link Velocity Patterns
 
-**DATA REQUIRED** — plot new referring domains per month.
+**DATA REQUIRED** - plot new referring domains per month.
 
 ### Healthy pattern for SEO India Tech (early authority phase)
 
@@ -283,7 +283,7 @@ Flag for human review if found in GSC/Ahrefs export:
 | Month 1 | Baseline measurement only; minimal new links |
 | Month 2 | 2–5 quality editorial links from asset launch + PR |
 | Month 3 | 3–8 quality links from follow-up PR + resource pages |
-| Ongoing | Steady, relevance-first growth — no spikes |
+| Ongoing | Steady, relevance-first growth - no spikes |
 
 **Red flag:** 50+ new domains/month without PR campaign explanation.
 
@@ -308,11 +308,11 @@ These support link acquisition but are not backlinks:
 
 ## 16. Immediate Actions (No Outreach Yet)
 
-1. **Export GSC Links report** — establish baseline referring domains and anchors
-2. **Run Ahrefs/Semrush trial** — competitor gap vs. seoindia.co, opositive.io, cyberelite.in
-3. **Set Google Alerts** — "SEO India Tech", "seoindiatech"
-4. **Audit client contracts** — which clients allow portfolio/credit links?
-5. **Verify GBP listing** — consistency with NAP in schema
+1. **Export GSC Links report** - establish baseline referring domains and anchors
+2. **Run Ahrefs/Semrush trial** - competitor gap vs. seoindia.co, opositive.io, cyberelite.in
+3. **Set Google Alerts** - "SEO India Tech", "seoindiatech"
+4. **Audit client contracts** - which clients allow portfolio/credit links?
+5. **Verify GBP listing** - consistency with NAP in schema
 6. **Launch one linkable asset** (see `pr-content-calendar.md` Month 2)
 
 ---

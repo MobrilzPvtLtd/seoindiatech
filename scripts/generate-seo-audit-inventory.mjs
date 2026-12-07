@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 1 audit helper — generates seo-audit/url-inventory.csv (no site code changes).
+ * Phase 1 audit helper - generates seo-audit/url-inventory.csv (no site code changes).
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'fs'
 import { join, dirname } from 'path'
@@ -18,7 +18,7 @@ for (const m of locationsText.matchAll(/slug:\s*"([^"]+)"[\s\S]*?title:\s*"([^"]
   locationMeta[m[1]] = { title: m[2], description: m[3] }
 }
 for (const m of locationsText.matchAll(/heading:\s*"([^"]+)"/g)) {
-  // heading paired with preceding slug in file order — use simpler approach below
+  // heading paired with preceding slug in file order - use simpler approach below
 }
 // heading by slug blocks
 for (const block of locationsText.split(/\n\s*\{/)) {
@@ -160,11 +160,11 @@ for (const path of paths) {
   const priority = PRIORITY_PATHS.has(path) ? 'P0' : path.startsWith('/blog') ? 'P2' : path.startsWith('/industries') ? 'P1' : 'P2'
   let action = 'Monitor'
   if (path === '/') action = 'Optimize for SEO Company India (Phase 4)'
-  if (path === '/services/seo') action = 'Primary India commercial hub — maintain'
+  if (path === '/services/seo') action = 'Primary India commercial hub - maintain'
   if (path === '/services/technical-seo') action = 'Technical SEO cluster page'
   if (path === '/services/local-seo-service') action = 'Local SEO cluster page'
   if (path === '/services/e-commerce-seo') action = 'Ecommerce SEO cluster page'
-  if (path === '/industries/wineries-seo') action = 'Preserve and improve — has GSC visibility'
+  if (path === '/industries/wineries-seo') action = 'Preserve and improve - has GSC visibility'
   if (path === '/industries/optometrist-seo') action = 'Industry depth + internal links'
   if (path === '/industries/accountants-seo') action = 'Industry depth + internal links'
   if (path === '/industries/doctor-physician-seo') action = 'Industry depth + internal links'
@@ -180,7 +180,7 @@ for (const path of paths) {
       meta.title,
       meta.description,
       meta.h1 || '(rendered in template)',
-      'Premium template — variable',
+      'Premium template - variable',
       'Nav + matrix + contextual',
       'next/image + SVG',
       meta.schema,

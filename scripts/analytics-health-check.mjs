@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Analytics health check — static codebase validation.
+ * Analytics health check - static codebase validation.
  * Run: npm run seo:analytics-health
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'fs'
@@ -60,15 +60,15 @@ if (
   fail('GTM container ID', 'Mismatch between gtmGa4Map.js, DeferredGtm.js and _document.js')
 }
 
-// GA4 gtag.js — intentional direct load (deferred) alongside GTM
+// GA4 gtag.js - intentional direct load (deferred) alongside GTM
 const deferredGtm = read('component/tracking/DeferredGtm.js')
 const allSource = walk(join(root, 'component')).concat(walk(join(root, 'pages'))).map((f) => readFileSync(f, 'utf8')).join('\n')
 const gtagHits = (allSource.match(/gtag\s*\(/g) || []).length
 const ga4Direct = /G-[A-Z0-9]{6,}/.test(allSource) && !allSource.includes('// G-')
 if (deferredGtm.includes('injectGa4') && gtmMapSrc.includes('G-VMZHW0JYVN')) {
-  pass('GA4 gtag.js', 'Deferred gtag.js loads G-VMZHW0JYVN — disable duplicate GA4 Config tag in GTM UI if pageviews double-count')
+  pass('GA4 gtag.js', 'Deferred gtag.js loads G-VMZHW0JYVN - disable duplicate GA4 Config tag in GTM UI if pageviews double-count')
 } else if (gtagHits > 0 || ga4Direct) {
-  warn('Direct GA4', 'Direct gtag/GA4 ID found — verify no duplicate with GTM')
+  warn('Direct GA4', 'Direct gtag/GA4 ID found - verify no duplicate with GTM')
 } else {
   pass('No duplicate GA4', 'GA4 managed via GTM only (no direct gtag in components/pages)')
 }
@@ -109,14 +109,14 @@ if (formsTracked === formFiles.length) {
   fail('Form tracking', `Only ${formsTracked}/${formFiles.length} forms have useFormTracking`)
 }
 
-// PII safety — events must not push form field values as parameters
+// PII safety - events must not push form field values as parameters
 const eventsSrc = read('utils/analytics/events.js')
 const pushBlocks = eventsSrc.match(/pushEvent\([^)]+\)/gs) || []
 const piiInParams = pushBlocks.some((b) => /\b(fullName|message|streetAddress)\b/.test(b))
 if (!piiInParams) {
   pass('PII safety', 'events.js pushEvent calls do not include form field parameters')
 } else {
-  fail('PII safety', 'events.js may push PII — review pushEvent parameters')
+  fail('PII safety', 'events.js may push PII - review pushEvent parameters')
 }
 
 // Google Search Console verification
@@ -132,9 +132,9 @@ const envExample = existsSync(join(root, '.env.example')) ? read('.env.example')
 if (/msvalidate\.01/i.test(docSrc)) {
   pass('Bing verification', 'msvalidate.01 meta tag wired in _document.js')
 } else if (envExample.includes('NEXT_PUBLIC_BING_SITE_VERIFICATION')) {
-  pass('Bing verification', 'Env hook ready — set NEXT_PUBLIC_BING_SITE_VERIFICATION in Netlify after Bing Webmaster setup')
+  pass('Bing verification', 'Env hook ready - set NEXT_PUBLIC_BING_SITE_VERIFICATION in Netlify after Bing Webmaster setup')
 } else {
-  warn('Bing verification', 'BING_ACCESS_REQUIRED — add verification code to environment')
+  warn('Bing verification', 'BING_ACCESS_REQUIRED - add verification code to environment')
 }
 
 // GA4 Measurement ID env hook
@@ -145,7 +145,7 @@ if (envExample.includes('NEXT_PUBLIC_GA4_MEASUREMENT_ID') && gtmMapSrc.includes(
   } else if (gtmMapSrc.includes('G-VMZHW0JYVN')) {
     pass('GA4 Measurement ID', 'Default in code: G-VMZHW0JYVN (override with NEXT_PUBLIC_GA4_MEASUREMENT_ID)')
   } else {
-    pass('GA4 Measurement ID', 'Env hook ready — set NEXT_PUBLIC_GA4_MEASUREMENT_ID in Netlify')
+    pass('GA4 Measurement ID', 'Env hook ready - set NEXT_PUBLIC_GA4_MEASUREMENT_ID in Netlify')
   }
 } else {
   warn('GA4 Measurement ID', 'GA4_MEASUREMENT_ID_REQUIRED')
@@ -153,12 +153,12 @@ if (envExample.includes('NEXT_PUBLIC_GA4_MEASUREMENT_ID') && gtmMapSrc.includes(
 
 // Meta Pixel / LinkedIn
 if (/fbq\s*\(|facebook\.net\/en_US\/fbevents/i.test(allSource)) {
-  warn('Meta Pixel', 'fbq detected — verify in GTM, not duplicated')
+  warn('Meta Pixel', 'fbq detected - verify in GTM, not duplicated')
 } else {
   pass('Meta Pixel', 'No direct fbq in source (may be GTM-managed)')
 }
 if (/linkedin\.com\/insight|_linkedin_partner_id/i.test(allSource)) {
-  warn('LinkedIn Insight', 'Tag detected — verify GTM configuration')
+  warn('LinkedIn Insight', 'Tag detected - verify GTM configuration')
 } else {
   pass('LinkedIn Insight', 'No direct tag in source (may be GTM-managed)')
 }
@@ -167,7 +167,7 @@ if (/linkedin\.com\/insight|_linkedin_partner_id/i.test(allSource)) {
 if (/cookiebot|onetrust|consentmode|CookieConsent/i.test(allSource)) {
   pass('Consent management', 'Consent-related code detected')
 } else {
-  warn('Consent management', 'No consent banner detected — configure in GTM if required for EU traffic')
+  warn('Consent management', 'No consent banner detected - configure in GTM if required for EU traffic')
 }
 
 // GTM → GA4 mapping
@@ -198,9 +198,9 @@ if (read('component/tracking/DeferredGtm.js').includes('dataLayer')) {
   fail('dataLayer init', 'Missing')
 }
 
-// CRM — email only, no analytics CRM leak
+// CRM - email only, no analytics CRM leak
 if (read('pages/api/submit-form.js').includes('sendContactFormEmail')) {
-  pass('CRM/email integration', 'Form API sends email — preserved')
+  pass('CRM/email integration', 'Form API sends email - preserved')
 } else {
   warn('CRM/email integration', 'Review submit-form handler')
 }
@@ -210,6 +210,6 @@ for (const c of checks) {
   const icon = c.status === 'PASS' ? '✓' : c.status === 'WARN' ? '!' : '✗'
   console.log(`${icon} [${c.status}] ${c.name}: ${c.detail}`)
 }
-console.log(`\n${checks.length} checks — ${failed} failed, ${checks.filter((c) => c.status === 'WARN').length} warnings`)
+console.log(`\n${checks.length} checks - ${failed} failed, ${checks.filter((c) => c.status === 'WARN').length} warnings`)
 
 if (failed > 0) process.exit(1)

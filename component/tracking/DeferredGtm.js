@@ -20,7 +20,7 @@ function injectGa4() {
 
   window.gtag = window.gtag || gtag
   gtag('js', new Date())
-  // SPA page views handled by AnalyticsProvider — avoid duplicate automatic hits.
+  // SPA page views handled by AnalyticsProvider - avoid duplicate automatic hits.
   gtag('config', ga4Id, { send_page_view: false })
 
   const script = document.createElement('script')

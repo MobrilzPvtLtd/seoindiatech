@@ -18,12 +18,12 @@
 
 ## Rules
 
-1. **All lowercase** — no `Google` or `Email`
+1. **All lowercase** - no `Google` or `Email`
 2. **Hyphens not underscores** for multi-word values (consistency)
-3. **No spaces** — use hyphens
-4. **No internal UTM links** — do not add UTM params to internal site navigation
+3. **No spaces** - use hyphens
+4. **No internal UTM links** - do not add UTM params to internal site navigation
 5. **Document every campaign** in this file or a campaign registry spreadsheet
-6. **Consistent source names** — use same `utm_source` for same platform always
+6. **Consistent source names** - use same `utm_source` for same platform always
 
 ---
 
@@ -49,7 +49,7 @@
 ```
 
 Examples:
-- `gbp_profile` — permanent GBP website link
+- `gbp_profile` - permanent GBP website link
 - `linkedin-leads-2026q2`
 - `pr-forbes-mention-july2026`
 

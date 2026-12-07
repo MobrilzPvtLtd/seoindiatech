@@ -1,9 +1,9 @@
-# Industry Pages Master Audit — 41 URLs
+# Industry Pages Master Audit - 41 URLs
 
 **Scope:** All `/industries/*` URLs in `public/sitemap.xml` (41 pages)  
 **Audit date:** 2026-08-12  
-**Phase:** 10B — AUDIT ONLY (no code, content, metadata, or schema changes)  
-**Locked rule:** Do not optimize an industry page simply because it exists — optimize when there is clear search intent, commercial value, existing demand, or defensible content opportunity.
+**Phase:** 10B - AUDIT ONLY (no code, content, metadata, or schema changes)  
+**Locked rule:** Do not optimize an industry page simply because it exists - optimize when there is clear search intent, commercial value, existing demand, or defensible content opportunity.
 
 **Master matrix (machine-readable):** `seo-audit/phase-10b-industry-master-matrix.json`  
 **Audit script:** `scripts/audit-industries-master.mjs`
@@ -12,14 +12,14 @@
 
 ## Executive Summary
 
-All **41 industry pages** returned **HTTP 200**, are **indexable**, and share a single premium template pipeline (`utils/industries/premium/buildPremiumContent.js` + per-slug profiles). Pages are **long-form** (~3,900–5,500 words estimated) with **20 FAQs** (visible = schema) on 40 pages; **plumber-seo** has 19 visible FAQs (schema still 20 — minor parity gap to verify in Phase 12).
+All **41 industry pages** returned **HTTP 200**, are **indexable**, and share a single premium template pipeline (`utils/industries/premium/buildPremiumContent.js` + per-slug profiles). Pages are **long-form** (~3,900–5,500 words estimated) with **20 FAQs** (visible = schema) on 40 pages; **plumber-seo** has 19 visible FAQs (schema still 20 - minor parity gap to verify in Phase 12).
 
 **Classification snapshot (automated + manual interpretation)**
 
 | Grade | Count | Meaning in this audit |
 |-------|-------|-------------------------|
 | **A** | 5 | Handwritten premium override present |
-| **B** | 36 | Profile-driven template pages — moderate shared H2 shell |
+| **B** | 36 | Profile-driven template pages - moderate shared H2 shell |
 | **C** | 0 | No pages hit exact-match ≥75% template H2 threshold |
 | **D** | 0 | No fetch errors or thin pages |
 
@@ -27,20 +27,20 @@ All **41 industry pages** returned **HTTP 200**, are **indexable**, and share a 
 |----------|-------|---------|
 | **P0** | 0 | No HTTP failures; no service-style duplicate quick-answer H2 pair detected |
 | **P1** | 5 | Override pages (existing bespoke work) |
-| **P2** | 36 | Template batch — defer individual optimization until Phase 12 template fix |
-| **P3** | 0 | — |
+| **P2** | 36 | Template batch - defer individual optimization until Phase 12 template fix |
+| **P3** | 0 | - |
 
 **Critical template finding (Phase 12 driver):** The **“replace the industry name” test is structurally positive** for 36 template pages even though the automated exact-match ratio is only **5/21 H2s (~24%)**. Headings like *Why {Industry} Businesses Invest in SEO Now* and *Complete {Industry} SEO Strategy* are identical across verticals once industry labels are swapped. This is **mass templated SEO footprint risk**, not 41 unique content programs.
 
 **Critical category bleed (P0 for Phase 12 template):** The `popular-markets` category applies **medical defaults** to non-medical verticals:
 
-- `CLIENT_TERMS['popular-markets']` → **patients** (used in H1 for property management, realtor, HVAC, plumber — wrong)
+- `CLIENT_TERMS['popular-markets']` → **patients** (used in H1 for property management, realtor, HVAC, plumber - wrong)
 - Default meta description includes **“Procedure pages”** on **37/41** pages (including property management, HVAC, etc.)
 - `industryTestimonials` for `popular-markets` uses **healthcareTestimonials**
 
 Override pages (plastic surgery, optometrist, doctor, wineries, accountants) mostly escape the worst bleed via custom meta/H1.
 
-**GSC:** All impression/click fields are `null` (`GSC_REQUIRED`). **Top 5 P1 for commercial batching cannot be finalized until GSC export is imported** — current P1 list reflects override presence only, not demand.
+**GSC:** All impression/click fields are `null` (`GSC_REQUIRED`). **Top 5 P1 for commercial batching cannot be finalized until GSC export is imported** - current P1 list reflects override presence only, not demand.
 
 **Verdict for Phase 12:** **Template-level fix first** (category client terms, default meta, testimonial mapping, technical SEO sibling links, FAQ depth policy) before individual page batches. Individual page work only for verticals with GSC demand + defensible intent after template fix.
 
@@ -92,7 +92,7 @@ Every template page follows the same section order with industry label interpola
 7. Complete {Industry} SEO Strategy
 8. {Industry} SEO for Every Business Type
 
-**Unlike service pages**, industry pages do **not** render a separate top `answerFirst` block — so the service-style duplicate *What is X?* + *who needs it?* pair was **not detected** (`quickAnswerDuplicateCount: 0`). Semantic overlap still exists between `geoAnswer` and `semanticTopics.definition` (H3-level).
+**Unlike service pages**, industry pages do **not** render a separate top `answerFirst` block - so the service-style duplicate *What is X?* + *who needs it?* pair was **not detected** (`quickAnswerDuplicateCount: 0`). Semantic overlap still exists between `geoAnswer` and `semanticTopics.definition` (H3-level).
 
 ### Template H2 signature (exact match across ≥75% of pages)
 
@@ -104,7 +104,7 @@ Only **5 H2s** appear on 31+ pages with identical text:
 - We Also Serve These Verticals
 - What Our Clients Say
 
-Industry-specific H2s prevent the automated swap test from flagging `C` grade — but **structural duplication remains**.
+Industry-specific H2s prevent the automated swap test from flagging `C` grade - but **structural duplication remains**.
 
 ---
 
@@ -122,10 +122,10 @@ Industry-specific H2s prevent the automated swap test from flagging `C` grade �
 | Link to `/services/seo` | 41/41 |
 | Link to `/services/local-seo-service` | 41/41 |
 | Link to `/services/technical-seo` | **4/41** (optometrist, doctor, wineries, accountants overrides only) |
-| `MedicalBusiness` schema | 8/41 (healthcare slugs — appropriate) |
+| `MedicalBusiness` schema | 8/41 (healthcare slugs - appropriate) |
 | Default meta with “Procedure pages” | **37/41** |
 
-### Override slugs (Grade A / P1 — pre-existing bespoke work)
+### Override slugs (Grade A / P1 - pre-existing bespoke work)
 
 | Slug | Override | Technical SEO link | Notes |
 |------|----------|-------------------|-------|
@@ -135,13 +135,13 @@ Industry-specific H2s prevent the automated swap test from flagging `C` grade �
 | wineries-seo | Yes | Yes | Thinnest page (3,913 words); custom hero |
 | accountants-seo | Yes | Yes | Custom hero/meta |
 
-**Provisional Top 5 P1 (override-only — GSC pending):** plastic-surgery-seo, optometrist-seo, doctor-physician-seo, wineries-seo, accountants-seo
+**Provisional Top 5 P1 (override-only - GSC pending):** plastic-surgery-seo, optometrist-seo, doctor-physician-seo, wineries-seo, accountants-seo
 
 ---
 
 ## Category-Level Template Issues (Phase 12 targets)
 
-### `popular-markets` (12 slugs) — highest bleed risk
+### `popular-markets` (12 slugs) - highest bleed risk
 
 Category context in catalog describes **medical/professional practices** but includes **Property Management**, **Realtor**, **HVAC**, **Plumber**.
 
@@ -155,7 +155,7 @@ Category context in catalog describes **medical/professional practices** but inc
 
 | Issue | Notes |
 |-------|-------|
-| Meta “Procedure pages” | 12/12 — clearly wrong for garage door, deck builder, etc. |
+| Meta “Procedure pages” | 12/12 - clearly wrong for garage door, deck builder, etc. |
 | H1 “Qualified Customers” | Correct client term |
 | Template structure | Pure swap-industry-name |
 
@@ -164,7 +164,7 @@ Category context in catalog describes **medical/professional practices** but inc
 | Issue | Notes |
 |-------|-------|
 | Meta “Procedure pages” | 5/5 except wineries override |
-| Wineries override | Grade A — already differentiated |
+| Wineries override | Grade A - already differentiated |
 
 ### `service-sector` (12 slugs)
 
@@ -172,7 +172,7 @@ Category context in catalog describes **medical/professional practices** but inc
 |-------|-------|
 | Meta “Procedure pages” | 11/12 except accountants override |
 | H1 “Qualified Clients” | Correct client term |
-| CPA vs accountants | Both exist — potential keyword overlap to assess with GSC |
+| CPA vs accountants | Both exist - potential keyword overlap to assess with GSC |
 
 ---
 
@@ -226,7 +226,7 @@ Category context in catalog describes **medical/professional practices** but inc
 
 - **Swap Test:** Automated exact-match threshold (Neg = did not hit ≥75% identical H2s). Manual structural swap test = **positive for 36 B pages**.
 - **T-H2:** Count of H2s matching the 5-signature exact-match set (of ~21 total H2s per page).
-- **GSC columns:** Omitted — all null until export imported.
+- **GSC columns:** Omitted - all null until export imported.
 
 ---
 
@@ -234,12 +234,12 @@ Category context in catalog describes **medical/professional practices** but inc
 
 When approved, expected **template-level** scope before individual batches:
 
-1. **Category-aware client terms** — map `popular-markets` per slug or split category; stop “patients” on realtor/HVAC/property management
-2. **Category-aware default meta** — remove “Procedure pages” from non-medical verticals
-3. **Testimonial mapping** — non-medical `popular-markets` slugs should not use `healthcareTestimonials`
-4. **Technical SEO sibling link** — add `/services/technical-seo` to default industry internal link band (37 pages missing)
-5. **FAQ policy** — consider 8 synced FAQs (service pattern) vs 20 expanded generics; fix plumber visible/schema gap
-6. **Do not mass-rewrite** 41 pages — template fix + GSC-led batches only
+1. **Category-aware client terms** - map `popular-markets` per slug or split category; stop “patients” on realtor/HVAC/property management
+2. **Category-aware default meta** - remove “Procedure pages” from non-medical verticals
+3. **Testimonial mapping** - non-medical `popular-markets` slugs should not use `healthcareTestimonials`
+4. **Technical SEO sibling link** - add `/services/technical-seo` to default industry internal link band (37 pages missing)
+5. **FAQ policy** - consider 8 synced FAQs (service pattern) vs 20 expanded generics; fix plumber visible/schema gap
+6. **Do not mass-rewrite** 41 pages - template fix + GSC-led batches only
 
 **Out of scope unless user unlocks:** noindex, deletions, new industry URLs, title/H1 mass changes without GSC evidence.
 

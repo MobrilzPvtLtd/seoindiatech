@@ -1,18 +1,18 @@
-# AI Search Monitoring Checklist — SEO India Tech
+# AI Search Monitoring Checklist - SEO India Tech
 
 Operational guide for tracking organic and AI-assisted discovery.  
 Crawl permission does **not** guarantee citations or rankings.
 
 ## Weekly
 
-- [ ] **Google Search Console** — impressions, clicks, average position for priority URLs
-- [ ] **Google Search Console** — indexing report (new errors, excluded pages)
-- [ ] **Analytics** — organic landing pages and conversion events (forms, calls)
-- [ ] **Analytics** — referral traffic from AI-related sources (filter: `chatgpt`, `perplexity`, `copilot`, `gemini`, `openai`)
+- [ ] **Google Search Console** - impressions, clicks, average position for priority URLs
+- [ ] **Google Search Console** - indexing report (new errors, excluded pages)
+- [ ] **Analytics** - organic landing pages and conversion events (forms, calls)
+- [ ] **Analytics** - referral traffic from AI-related sources (filter: `chatgpt`, `perplexity`, `copilot`, `gemini`, `openai`)
 
 ## Bi-weekly
 
-- [ ] **Bing Webmaster Tools** — crawl errors and index coverage
+- [ ] **Bing Webmaster Tools** - crawl errors and index coverage
 - [ ] **Bing Webmaster Tools → AI Performance** (when available on property)
   - Pages cited in AI-generated answers
   - Grounding queries that surfaced your URLs
@@ -21,7 +21,7 @@ Crawl permission does **not** guarantee citations or rankings.
 
 ## Monthly
 
-- [ ] Review top 20 service/blog URLs by traffic — confirm Quick Answer block still accurate
+- [ ] Review top 20 service/blog URLs by traffic - confirm Quick Answer block still accurate
 - [ ] Review `llms.txt` and `agents.json` for broken URLs after deploys
 - [ ] Run `npm run seo:validate-llm` and `npm run seo:audit-links`
 - [ ] Compare GSC query themes vs Excel Answer-Style Query Set gaps
@@ -40,13 +40,13 @@ Crawl permission does **not** guarantee citations or rankings.
 2. Submit sitemap: `https://www.seoindiatech.com/sitemap.xml`
 3. Open **AI Performance** report (Bing) when enabled for the property
 4. Monitor:
-   - **Cited URLs** — which pages appear in Copilot/Bing AI answers
-   - **Grounding queries** — queries that triggered your content
+   - **Cited URLs** - which pages appear in Copilot/Bing AI answers
+   - **Grounding queries** - queries that triggered your content
    - **Referral traffic** from Bing organic and AI surfaces
 
 ## ChatGPT Search / OAI-SearchBot
 
-- `robots.txt` allows `OAI-SearchBot` — supports discovery only
+- `robots.txt` allows `OAI-SearchBot` - supports discovery only
 - Track referrals from OpenAI domains in analytics where possible
 - Do not block OAI-SearchBot unless business policy requires it
 - No separate "AI sitemap" or hidden AI-only content needed

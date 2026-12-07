@@ -1,8 +1,8 @@
-# Technical SEO Audit — SEO India Tech (Phase 1)
+# Technical SEO Audit - SEO India Tech (Phase 1)
 
 **Site:** https://www.seoindiatech.com  
 **Audit date:** 2026-08-12  
-**Scope:** Full codebase inspection — **no code changes in this phase**  
+**Scope:** Full codebase inspection - **no code changes in this phase**  
 **GSC baseline (provided):** ~28.3K impressions · 67 clicks · 0.2% CTR · avg. position 43.7
 
 **Related outputs:** [url-inventory.csv](./url-inventory.csv) · [keyword-url-map.md](./keyword-url-map.md)
@@ -17,7 +17,7 @@
 | Language | JavaScript (React 19) |
 | Styling | Tailwind CSS v4, `@tailwindcss/typography` |
 | Hosting | **Netlify** (`netlify.toml`, `@netlify/plugin-nextjs`) |
-| Rendering | **Hybrid SSG + selective CSR** — blogs, industries, cities, service hubs use `getStaticPaths`/`getStaticProps`; homepage below-fold sections use `dynamic()` |
+| Rendering | **Hybrid SSG + selective CSR** - blogs, industries, cities, service hubs use `getStaticPaths`/`getStaticProps`; homepage below-fold sections use `dynamic()` |
 | Analytics | Deferred GTM + GA4 (`G-VMZHW0JYVN`) via `component/tracking/DeferredGtm.js` |
 | Canonical host | `https://www.seoindiatech.com` (`utils/siteConfig.js`) |
 
@@ -36,7 +36,7 @@
 | City | `/seo-services/[slug]` | SSG (11 cities) |
 | Blog | `/blog/[slug]` | SSG (28 published posts) |
 | Solution | `/solution/*` | Static |
-| API | `/api/*` | Server — blocked in robots |
+| API | `/api/*` | Server - blocked in robots |
 | Legacy stubs | `/new`, `/old` | noindex + 301 to `/` |
 
 **Indexable URL count (sitemap):** **115**
@@ -85,7 +85,7 @@ See **[url-inventory.csv](./url-inventory.csv)** for the full list with metadata
 | `/services/e-commerce-seo` | WooCommerce SEO Agency in India \| E-Commerce SEO \| SEO India Tech |
 | `/industries/wineries-seo` | SEO for Wineries \| Wine Industry Search Optimization \| SEO India Tech |
 | `/industries/optometrist-seo` | SEO for Optometrists & Eye Care Practices \| SEO India Tech |
-| `/industries/accountants-seo` | Premium template (built from catalog — no keyword override file) |
+| `/industries/accountants-seo` | Premium template (built from catalog - no keyword override file) |
 | `/industries/doctor-physician-seo` | Premium template (profile-driven content) |
 | `/contact-us` | Contact SEO India Tech \| Free Consultation & Project Enquiry |
 
@@ -107,7 +107,7 @@ Documented in [url-inventory.csv](./url-inventory.csv). Priority commercial page
 | `/services/local-seo-service` | Local SEO Services That Put You in the Map Pack | Single H1 |
 | `/services/e-commerce-seo` | (WooCommerce/ecommerce hero in override) | Premium template sections |
 | `/industries/wineries-seo` | Search Engine Optimization for Wineries and Wine Brands | Override; could simplify to *SEO for Wineries* |
-| `/contact-us` | Let's Start a Conversation | Enquiry-focused — appropriate |
+| `/contact-us` | Let's Start a Conversation | Enquiry-focused - appropriate |
 
 **Premium templates** use consistent section H2s: Why It Matters, Programs, Process, FAQ, CTA. Heading hierarchy generally logical; `npm run check-headings` passes.
 
@@ -117,10 +117,10 @@ Documented in [url-inventory.csv](./url-inventory.csv). Priority commercial page
 
 | Check | Status |
 |-------|--------|
-| Implementation | `SEO.js` — `canonical` prop or `absoluteUrl(path)` |
+| Implementation | `SEO.js` - `canonical` prop or `absoluteUrl(path)` |
 | Host | `https://www.seoindiatech.com` |
 | Trailing slash | Stripped on paths (homepage = bare domain) |
-| Homepage | `https://www.seoindiatech.com` (no trailing slash — minor vs path URLs) |
+| Homepage | `https://www.seoindiatech.com` (no trailing slash - minor vs path URLs) |
 | Conflicts detected | None in automated audit |
 
 ---
@@ -154,7 +154,7 @@ Documented in [url-inventory.csv](./url-inventory.csv). Priority commercial page
 
 - Crawlable root, sitemap declared: `https://www.seoindiatech.com/sitemap.xml`
 - AI crawlers explicitly allowed (GPTBot, Google-Extended, etc.)
-- `/api/` blocked — correct
+- `/api/` blocked - correct
 - Optional LOW: `_next/static` not disallowed (generally fine)
 
 ---
@@ -202,7 +202,7 @@ Documented in [url-inventory.csv](./url-inventory.csv). Priority commercial page
 |-------|----------|
 | Matrix → unpublished May 2026 blog | **FIXED** (removed from matrix) |
 | 2 planned blog cross-links missing in HTML | LOW |
-| No widespread broken internal links in priority templates | — |
+| No widespread broken internal links in priority templates | - |
 
 ---
 
@@ -266,11 +266,11 @@ Documented in [url-inventory.csv](./url-inventory.csv). Priority commercial page
 
 | Issue | Severity | Notes |
 |-------|----------|-------|
-| Accidental sitewide noindex | None found | — |
+| Accidental sitewide noindex | None found | - |
 | New URLs not yet in Google index | Expected | Discovery lag after deploy |
-| Contact page commercial impressions | MEDIUM | Do **not** noindex — de-cannibalize via intent separation |
+| Contact page commercial impressions | MEDIUM | Do **not** noindex - de-cannibalize via intent separation |
 | Homepage vs `/services/seo` overlap | MEDIUM | Both visible for India SEO terms |
-| 64 low-inbound industry/blog URLs | LOW | Not an index block — crawl priority |
+| 64 low-inbound industry/blog URLs | LOW | Not an index block - crawl priority |
 
 ---
 
@@ -293,13 +293,13 @@ Implemented in `SEO.js`: `og:title`, `og:description`, `og:url`, `og:image`, `og
 | Area | Finding | Severity |
 |------|---------|----------|
 | LCP | Hero images, `lcpImage` preload on key pages | Verify in field data |
-| INP | GTM deferred; framer-motion; Lenis smooth scroll sitewide | MEDIUM — test mobile INP |
+| INP | GTM deferred; framer-motion; Lenis smooth scroll sitewide | MEDIUM - test mobile INP |
 | CLS | `next/image` dimensions on blogs; hero sections need field check | MEDIUM |
 | Fonts | `next/font` with `display: swap` | PASS |
 | Third-party | GTM/GA4 deferred | LOW |
 | Below-fold `dynamic()` | Homepage many sections client-loaded | LOW SEO risk (content in initial HTML for hero) |
 
-**Automated audit:** `npm run seo:audit-technical` — 0 CRITICAL, 0 HIGH, 0 MEDIUM open; 1 LOW.
+**Automated audit:** `npm run seo:audit-technical` - 0 CRITICAL, 0 HIGH, 0 MEDIUM open; 1 LOW.
 
 ---
 
@@ -320,8 +320,8 @@ Implemented in `SEO.js`: `og:title`, `og:description`, `og:url`, `og:image`, `og
 |-------|--------|
 | Critical content in SSG HTML | PASS for services, industries, blogs |
 | SeoHead in initial response | PASS |
-| Homepage hero | SSR (`Hero` not dynamic) — H1 in HTML |
-| Below-fold homepage | `dynamic()` — acceptable for supplementary sections |
+| Homepage hero | SSR (`Hero` not dynamic) - H1 in HTML |
+| Below-fold homepage | `dynamic()` - acceptable for supplementary sections |
 | Client-only risk | LOW on money pages |
 
 ---
@@ -334,7 +334,7 @@ Implemented in `SEO.js`: `og:title`, `og:description`, `og:url`, `og:image`, `og
 | Sitemap reachable | **Yes** (static `public/sitemap.xml`) |
 | Important URLs return 200 | Verified on priority set (live + codebase) |
 | Orphan commercial pages | `/services/technical-seo` now in sitemap + matrix |
-| GSC "URL unknown" on new URLs | **Discovery delay** — not a robots block |
+| GSC "URL unknown" on new URLs | **Discovery delay** - not a robots block |
 
 ---
 
@@ -344,8 +344,8 @@ Implemented in `SEO.js`: `og:title`, `og:description`, `og:url`, `og:image`, `og
 |---|---------|----------|-------|
 | 1 | Homepage title/H1 target *AI/digital marketing* not *SEO Company India* | HIGH | Phase 4 |
 | 2 | Homepage vs `/services/seo` keyword overlap | HIGH | Phase 4 + mapping |
-| 3 | Contact page has GSC impressions — keep indexable, enquiry-focused | HIGH | Maintain |
-| 4 | Wineries page has impressions — preserve URL, improve content | HIGH | Phase 6 |
+| 3 | Contact page has GSC impressions - keep indexable, enquiry-focused | HIGH | Maintain |
+| 4 | Wineries page has impressions - preserve URL, improve content | HIGH | Phase 6 |
 | 5 | Accountants/doctor-physician lack dedicated metadata overrides | MEDIUM | Phase 7 |
 | 6 | 64 matrix orphan pages (industries/blogs) | MEDIUM | Phase 8 |
 | 7 | Homepage canonical without trailing slash | LOW | Phase 3 optional |

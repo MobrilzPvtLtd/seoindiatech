@@ -1,7 +1,7 @@
-# Phase 8 Final Report — Local SEO, Industry SEO & City Pages
+# Phase 8 Final Report - Local SEO, Industry SEO & City Pages
 
 **Date:** 2026-07-30  
-**Status:** Complete — Phase 9 not started (awaiting approval)
+**Status:** Complete - Phase 9 not started (awaiting approval)
 
 ---
 
@@ -18,7 +18,7 @@ Phase 8 audited **11 city pages**, **41 industry pages**, and core local commerc
 | Group | Cities | Uniqueness |
 |-------|--------|------------|
 | Custom content (HIGH) | Chandigarh, Hyderabad, Jaipur, Mumbai, Pune, Noida, Delhi | Unique local sections, areas, FAQs |
-| Template content (LOW) | Bangalore, Chennai, Kolkata, Gurgaon | `buildCityPage()` — city name + one localContext sentence |
+| Template content (LOW) | Bangalore, Chennai, Kolkata, Gurgaon | `buildCityPage()` - city name + one localContext sentence |
 
 Full table: [`local-seo-audit.md`](./local-seo-audit.md)
 
@@ -31,8 +31,8 @@ Full table: [`local-seo-audit.md`](./local-seo-audit.md)
 | Finding | Detail |
 |---------|--------|
 | Template | Premium industry profiles (`buildPremiumContent`) |
-| Uniqueness | HIGH — per-vertical pain points, services, FAQs, local sections |
-| Doorway risk | Low — distinct slugs and sector content |
+| Uniqueness | HIGH - per-vertical pain points, services, FAQs, local sections |
+| Doorway risk | Low - distinct slugs and sector content |
 | Recommendation | KEEP all indexed |
 
 ---
@@ -41,7 +41,7 @@ Full table: [`local-seo-audit.md`](./local-seo-audit.md)
 
 | Group | Finding | Action |
 |-------|---------|--------|
-| 4 template cities | Near-identical H2/body structure | **REVIEW** — flagged, not rewritten |
+| 4 template cities | Near-identical H2/body structure | **REVIEW** - flagged, not rewritten |
 | 7 custom cities | Substantive unique local content | KEEP |
 | Cross-city phrases | Shared process language (GBP, timelines) | Acceptable |
 | Industry × city combos | **None created** | PASS |
@@ -54,7 +54,7 @@ Detail: [`city-content-uniqueness.md`](./city-content-uniqueness.md)
 
 | Page type | Primary pattern | Status |
 |-----------|-----------------|--------|
-| City pages | `SEO services in [City]` in title/H1 | Natural — not stuffed |
+| City pages | `SEO services in [City]` in title/H1 | Natural - not stuffed |
 | Industry pages | `[Industry] SEO` via premium SEO titles | PASS |
 | Secondary variants | Used sparingly in custom city body copy | Monitor template cities |
 
@@ -79,10 +79,10 @@ Detail: [`city-content-uniqueness.md`](./city-content-uniqueness.md)
 
 | Item | Status |
 |------|--------|
-| GBP link on website | **Not present** — add after verification |
+| GBP link on website | **Not present** - add after verification |
 | GBP profile optimization | **EXTERNAL ACTION REQUIRED** |
 | Own GBP completeness | Cannot audit without access |
-| GBP service page for clients | `/services/gbp-optimization` — live |
+| GBP service page for clients | `/services/gbp-optimization` - live |
 
 Full plan: [`gbp-action-plan.md`](./gbp-action-plan.md)
 
@@ -92,10 +92,10 @@ Full plan: [`gbp-action-plan.md`](./gbp-action-plan.md)
 
 | Issue | Before | After |
 |-------|--------|-------|
-| `areaServed` on city pages | Incorrectly included Noida + Pune on **every** city | **FIXED** — only target city + India |
-| `streetAddress` in city page Organization node | Included ", Noida" in street line | **FIXED** — matches siteConfig |
+| `areaServed` on city pages | Incorrectly included Noida + Pune on **every** city | **FIXED** - only target city + India |
+| `streetAddress` in city page Organization node | Included ", Noida" in street line | **FIXED** - matches siteConfig |
 | BreadcrumbList on city pages | Missing | **ADDED** |
-| LocalBusiness per city | Not used | Correct — no fake local offices |
+| LocalBusiness per city | Not used | Correct - no fake local offices |
 | Fake review schema | None | PASS |
 
 ---
@@ -119,7 +119,7 @@ Detail: [`local-information-needed.md`](./local-information-needed.md)
 Legitimate prospects documented (not auto-submitted):
 
 - Google Business Profile (priority)
-- LinkedIn, Facebook (existing — verify NAP)
+- LinkedIn, Facebook (existing - verify NAP)
 - Clutch, GoodFirms (prospect)
 - Noida chamber (if membership)
 
@@ -144,7 +144,7 @@ From Phase 6 overlap:
 
 | URL pattern | Priority | Action |
 |-------------|----------|--------|
-| `/seo-services/seo-services-in-bangalore` | Medium | REVIEW — expand with sourced local facts |
+| `/seo-services/seo-services-in-bangalore` | Medium | REVIEW - expand with sourced local facts |
 | `/seo-services/seo-services-in-chennai` | Medium | REVIEW |
 | `/seo-services/seo-services-in-kolkata` | Medium | REVIEW |
 | `/seo-services/seo-services-in-gurgaon` | Medium | REVIEW |
@@ -159,7 +159,7 @@ From Phase 6 overlap:
 |------|----------|
 | Canonical address (Hazratpur Wajidpur) | `local-information-needed.md` |
 | GBP URL and admin access | `gbp-action-plan.md` |
-| Public business hours | Hidden on contact — verify before schema |
+| Public business hours | Hidden on contact - verify before schema |
 | Testimonial verification | Phase 5 carryover |
 
 ---
@@ -184,9 +184,9 @@ From Phase 6 overlap:
 | Align Organization address in city schema with siteConfig | MEDIUM | `SeoSchema.js` |
 | Visual breadcrumbs on city pages | MEDIUM | `pages/seo-services/[slug].js` |
 | Link city pages to GBP + local SEO blogs | MEDIUM | `utils/internalLinks.js` |
-| Local SEO audit script | — | `scripts/generate-local-seo-audit.mjs` |
-| `npm run seo:audit-local` | — | `package.json` |
-| 7 documentation files | — | `docs/seo-master-plan/` |
+| Local SEO audit script | - | `scripts/generate-local-seo-audit.mjs` |
+| `npm run seo:audit-local` | - | `package.json` |
+| 7 documentation files | - | `docs/seo-master-plan/` |
 
 ---
 
@@ -211,7 +211,7 @@ From Phase 6 overlap:
 E 160, E Block, Sector 63, Noida, Uttar Pradesh 201301, India  
 Phone: +91-8076676731 | Email: sales@seoindiatech.com
 
-City pages represent **service areas served from this HQ** — not branch offices.
+City pages represent **service areas served from this HQ** - not branch offices.
 
 ---
 

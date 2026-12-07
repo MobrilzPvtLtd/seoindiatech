@@ -1,8 +1,8 @@
-# Priority Pages + Migration — Production QA
+# Priority Pages + Migration - Production QA
 
 **Date:** 2026-08-13  
 **Verdict:** **PASS**  
-**Commit:** `d4bf850` — `seo: migration technical fixes and GSC-supported priority pages`  
+**Commit:** `d4bf850` - `seo: migration technical fixes and GSC-supported priority pages`  
 **Production:** https://www.seoindiatech.com
 
 ---
@@ -58,7 +58,7 @@
 
 ## Locked service pages
 
-Homepage + 6 service hubs — HTTP 200, titles unchanged.
+Homepage + 6 service hubs - HTTP 200, titles unchanged.
 
 ---
 

@@ -4,7 +4,7 @@ import { buildSpeakableSpecification } from '@/utils/aiSeo'
 const SITE_URL = 'https://www.seoindiatech.com'
 
 /**
- * Industry landing pages are agency Service offers — not LocalBusiness/MedicalBusiness locations.
+ * Industry landing pages are agency Service offers - not LocalBusiness/MedicalBusiness locations.
  * MedicalBusiness caused GSC/audit errors (missing address, invalid provider, medicalSpecialty).
  */
 export default function PremiumIndustrySchema({ content, url }) {

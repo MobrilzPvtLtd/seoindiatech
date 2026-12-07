@@ -1,8 +1,8 @@
-# Phase 13 — Production QA
+# Phase 13 - Production QA
 
 **Date:** 2026-08-12  
 **Verdict:** **PASS**  
-**Commit:** `5532ed0` — `seo: optimize top 5 industry ranking opportunities`  
+**Commit:** `5532ed0` - `seo: optimize top 5 industry ranking opportunities`  
 **Branch:** `master` → `origin/master`  
 **Production:** https://www.seoindiatech.com
 
@@ -41,7 +41,7 @@ Use this window to measure Phase 13 impact over 30/60/90 days.
 
 ---
 
-## Top 5 Industry Pages — Production
+## Top 5 Industry Pages - Production
 
 | URL | HTTP | Indexable | Title | Meta | FAQ | GBP blog link |
 |-----|------|-----------|-------|------|-----|---------------|
@@ -63,7 +63,7 @@ All canonicals self-referencing. Robots: `index, follow`.
 
 ---
 
-## Locked Service Pages — Regression
+## Locked Service Pages - Regression
 
 | URL | HTTP | Title (unchanged) |
 |-----|------|-------------------|

@@ -11,7 +11,7 @@
   "deployment": {
     "platform": "Netlify",
     "status": "live",
-    "verifiedBy": "Production poll — HVAC title with 'HVAC Contractor Marketing' detected after push (~90s)",
+    "verifiedBy": "Production poll - HVAC title with 'HVAC Contractor Marketing' detected after push (~90s)",
     "productionBase": "https://www.seoindiatech.com"
   },
   "gscBaseline": {
@@ -39,12 +39,12 @@
         "live": "SEO for Wineries | Winery SEO Services | SEO India Tech",
         "expected": "SEO for Wineries | Winery SEO Services | SEO India Tech",
         "pass": true,
-        "note": "Protected — unchanged"
+        "note": "Protected - unchanged"
       },
       "metaDescription": {
         "live": "SEO for wineries and wine brands: tasting room visits, direct-to-consumer sales, and wine tourism. Winery SEO strategies for vineyards across India, USA, and Europe.",
         "pass": true,
-        "note": "Protected — unchanged"
+        "note": "Protected - unchanged"
       },
       "faqVisible": 20,
       "faqSchema": 20,
@@ -89,12 +89,12 @@
         "live": "SEO for Optometrists & Eye Care Practices | SEO India Tech",
         "expected": "SEO for Optometrists & Eye Care Practices | SEO India Tech",
         "pass": true,
-        "note": "Protected — unchanged"
+        "note": "Protected - unchanged"
       },
       "metaDescription": {
         "live": "Eye care SEO for optometry practices: local visibility, service pages, and patient-focused content. Help patients find your clinic through search.",
         "pass": true,
-        "note": "Protected — unchanged"
+        "note": "Protected - unchanged"
       },
       "faqVisible": 20,
       "faqSchema": 20,

@@ -1,4 +1,4 @@
-# Keyword → URL Mapping — SEO India Tech (Phase 2)
+# Keyword → URL Mapping - SEO India Tech (Phase 2)
 
 **Site:** https://www.seoindiatech.com  
 **Date:** 2026-08-12  
@@ -12,18 +12,18 @@
 
 | Role | Canonical URL | Alias (301 only) |
 |------|----------------|------------------|
-| Homepage — company/agency brand | `/` | — |
-| India commercial SEO hub | `/services/seo` | — |
-| Technical SEO India | `/services/technical-seo` | — |
-| Local SEO | `/services/local-seo-service` | — |
+| Homepage - company/agency brand | `/` | - |
+| India commercial SEO hub | `/services/seo` | - |
+| Technical SEO India | `/services/technical-seo` | - |
+| Local SEO | `/services/local-seo-service` | - |
 | E-commerce / WooCommerce SEO India | `/services/e-commerce-seo` | `/services/woocommerce-seo` |
-| International SEO | `/services/international-seo` | — |
-| Wineries industry | `/industries/wineries-seo` | — |
-| Optometrist industry | `/industries/optometrist-seo` | — |
-| Accountants industry | `/industries/accountants-seo` | — |
-| Doctor/Physician industry | `/industries/doctor-physician-seo` | — |
+| International SEO | `/services/international-seo` | - |
+| Wineries industry | `/industries/wineries-seo` | - |
+| Optometrist industry | `/industries/optometrist-seo` | - |
+| Accountants industry | `/industries/accountants-seo` | - |
+| Doctor/Physician industry | `/industries/doctor-physician-seo` | - |
 | Contact / enquiry | `/contact-us` | `/contactus` |
-| SEO packages (pricing intent) | `/seo-packages` | — |
+| SEO packages (pricing intent) | `/seo-packages` | - |
 
 **Do not create:** duplicate winery pages, duplicate India SEO landing pages, or new city pages for this phase.
 
@@ -31,13 +31,13 @@
 
 ## Primary keyword mapping
 
-### Homepage — `/`
+### Homepage - `/`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
-| **Primary** | SEO Company India | Commercial — hire an Indian SEO company |
+| **Primary** | SEO Company India | Commercial - hire an Indian SEO company |
 | Secondary | SEO Agency India | Commercial |
-| Secondary | SEO Services India | Commercial (supporting — hub is primary for this phrase) |
+| Secondary | SEO Services India | Commercial (supporting - hub is primary for this phrase) |
 | Secondary | SEO Company | Commercial (generic) |
 | Secondary | SEO Agency | Commercial (generic) |
 
@@ -45,16 +45,16 @@
 
 ---
 
-### SEO Services — `/services/seo`
+### SEO Services - `/services/seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
-| **Primary** | SEO Services India | Commercial — full-service SEO programs in India |
+| **Primary** | SEO Services India | Commercial - full-service SEO programs in India |
 | Secondary | SEO Services in India | Commercial (variant) |
 | Secondary | SEO India / SEO in India / India SEO | Commercial (India cluster) |
 | Secondary | SEO Agency in India / Indian SEO Agency | Commercial |
 | Secondary | Indian SEO Company / SEO India Company | Commercial |
-| Secondary | SEO marketing India / SEO marketing in India | Commercial — SEO as growth channel |
+| Secondary | SEO marketing India / SEO marketing in India | Commercial - SEO as growth channel |
 | Secondary | Professional SEO services India | Commercial |
 | Secondary | Search engine optimization services in India | Commercial |
 
@@ -62,11 +62,11 @@
 
 ---
 
-### Technical SEO — `/services/technical-seo`
+### Technical SEO - `/services/technical-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
-| **Primary** | Technical SEO Services India | Commercial — technical SEO agency/company |
+| **Primary** | Technical SEO Services India | Commercial - technical SEO agency/company |
 | Secondary | Technical SEO Company India | Commercial |
 | Secondary | Technical SEO Agency India | Commercial |
 | Secondary | Technical SEO Consultant India | Commercial |
@@ -76,11 +76,11 @@
 
 ---
 
-### Local SEO — `/services/local-seo-service`
+### Local SEO - `/services/local-seo-service`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
-| **Primary** | Local SEO Services | Commercial — local/map/GBP programs |
+| **Primary** | Local SEO Services | Commercial - local/map/GBP programs |
 | Secondary | Local SEO India | Commercial |
 | Secondary | Local SEO Services in India | Commercial |
 | Secondary | Local SEO Company India | Commercial |
@@ -90,18 +90,18 @@
 
 ---
 
-### E-commerce SEO — `/services/e-commerce-seo`
+### E-commerce SEO - `/services/e-commerce-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
-| **Primary** | Ecommerce SEO Agency in India | Commercial — online store SEO |
+| **Primary** | Ecommerce SEO Agency in India | Commercial - online store SEO |
 | Secondary | WooCommerce SEO Agency in India | Commercial (alias URL 301s here) |
 | Secondary | Ecommerce SEO Services | Commercial |
 | Secondary | Product SEO / category SEO | Commercial (on-page topics) |
 
 ---
 
-### Wineries — `/industries/wineries-seo`
+### Wineries - `/industries/wineries-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
@@ -109,11 +109,11 @@
 | Secondary | Winery SEO | Industry commercial |
 | Secondary | Search engine optimization for wineries | Industry commercial (long-tail) |
 
-**GSC note:** Page already receives impressions — **preserve URL**, improve content depth. **Do not create a second winery page.**
+**GSC note:** Page already receives impressions - **preserve URL**, improve content depth. **Do not create a second winery page.**
 
 ---
 
-### Optometrist — `/industries/optometrist-seo`
+### Optometrist - `/industries/optometrist-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
@@ -123,7 +123,7 @@
 
 ---
 
-### Accountants — `/industries/accountants-seo`
+### Accountants - `/industries/accountants-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
@@ -133,7 +133,7 @@
 
 ---
 
-### Doctor / Physician — `/industries/doctor-physician-seo`
+### Doctor / Physician - `/industries/doctor-physician-seo`
 
 | Role | Keyword | Intent |
 |------|---------|--------|
@@ -143,7 +143,7 @@
 
 ---
 
-## Contact page — `/contact-us`
+## Contact page - `/contact-us`
 
 | Role | Keywords | Intent |
 |------|----------|--------|
@@ -163,7 +163,7 @@
 | SEO marketing India | `/` vs `/services/seo` | **MEDIUM** | Hub semantic section; homepage avoids heavy commercial targeting |
 | Technical SEO India | `/services/technical-seo` vs technical blog | **LOW** | Blog informational → service page |
 | Local SEO Services | `/services/local-seo-service` vs city pages | **MEDIUM** | Service page primary; cities for geo modifiers only |
-| SEO for Wineries / Winery SEO | `/industries/wineries-seo` only | **LOW** | Single URL — maintain |
+| SEO for Wineries / Winery SEO | `/industries/wineries-seo` only | **LOW** | Single URL - maintain |
 | WooCommerce SEO | `/services/e-commerce-seo` only | **LOW** | 301 alias consolidates |
 | Optometrist / Accountants / Doctor SEO | Each single industry URL | **LOW** | No duplicates |
 
@@ -173,14 +173,14 @@
 
 | Keyword / intent | Status | Recommendation |
 |------------------|--------|----------------|
-| Generic "SEO consultant India" (standalone) | Partially covered by `/services/seo` | Expand hub FAQ/copy — not a new URL |
-| "Best SEO company India" | No dedicated page | Map to `/services/seo` or homepage trust section — **CONTENT GAP** (copy only) |
+| Generic "SEO consultant India" (standalone) | Partially covered by `/services/seo` | Expand hub FAQ/copy - not a new URL |
+| "Best SEO company India" | No dedicated page | Map to `/services/seo` or homepage trust section - **CONTENT GAP** (copy only) |
 | Europe-focused blog keywords | Many `/blog/*` Europe URLs | Classify in GSC; do not auto-create India duplicates |
 | Individual city SEO (e.g. Mumbai) | `/seo-services/seo-services-in-mumbai` exists | Monitor GSC per city before expanding |
 
 ---
 
-## Internal link direction (planned — Phase 8)
+## Internal link direction (planned - Phase 8)
 
 ```
 Homepage (SEO Company India)
@@ -208,7 +208,7 @@ Blogs → link to primary commercial URL for the topic cluster.
 | Technical SEO Services India | `/services/technical-seo` | Maintain |
 | Local SEO Services | `/services/local-seo-service` | Maintain |
 | Ecommerce SEO Agency in India | `/services/e-commerce-seo` | Maintain |
-| SEO for Wineries | `/industries/wineries-seo` | Improve — has rankings |
+| SEO for Wineries | `/industries/wineries-seo` | Improve - has rankings |
 | Winery SEO | `/industries/wineries-seo` | Same URL |
 | Optometrist SEO | `/industries/optometrist-seo` | Improve |
 | Accountants SEO | `/industries/accountants-seo` | Improve |

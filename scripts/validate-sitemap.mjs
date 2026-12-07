@@ -1,5 +1,5 @@
 /**
- * Validates sitemap URLs — only seoindiatech.com domains allowed.
+ * Validates sitemap URLs - only seoindiatech.com domains allowed.
  * Run: npm run check-sitemap
  */
 import { readFileSync, writeFileSync } from 'fs'

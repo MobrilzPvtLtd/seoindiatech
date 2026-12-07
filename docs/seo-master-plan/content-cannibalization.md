@@ -1,4 +1,4 @@
-# Content Cannibalization Review — Phase 5
+# Content Cannibalization Review - Phase 5
 
 No automatic merges or redirects were executed. Recommendations only.
 
@@ -8,7 +8,7 @@ No automatic merges or redirects were executed. Recommendations only.
 
 | URL A | URL B | Overlap | Recommendation | Rationale |
 |-------|-------|---------|----------------|-----------|
-| `/blog/how-google-ai-overviews-are-changing-seo` | `/blog/google-ai-overviews-changing-business-seo` | High keyword overlap (Google AI Overviews + SEO) | **KEEP BOTH — REWRITE DIFFERENT INTENT** | Legacy = beginner-friendly explainer for website owners; Premium = 2026 business SEO strategy with deeper sections. Phase 5 added cross-link from legacy → premium. |
+| `/blog/how-google-ai-overviews-are-changing-seo` | `/blog/google-ai-overviews-changing-business-seo` | High keyword overlap (Google AI Overviews + SEO) | **KEEP BOTH - REWRITE DIFFERENT INTENT** | Legacy = beginner-friendly explainer for website owners; Premium = 2026 business SEO strategy with deeper sections. Phase 5 added cross-link from legacy → premium. |
 
 **Action taken:** Cross-link added in legacy conclusion. No redirect.
 
@@ -30,7 +30,7 @@ No automatic merges or redirects were executed. Recommendations only.
 |-------|-------|---------|----------------|-----------|
 | `/blog/local-seo-guide-indian-businesses-2026` | `/blog/seo-checklist-small-businesses-europe` | Medium (local SEO checklist) | **KEEP BOTH** | Different geographies and audiences (India vs Europe). |
 
-| `/blog/local-seo-checklist-multi-location-europe` | `/blog/google-business-profile-optimization-guide` | Low | **NO ACTION** | Complementary — multi-location vs single GBP deep dive. |
+| `/blog/local-seo-checklist-multi-location-europe` | `/blog/google-business-profile-optimization-guide` | Low | **NO ACTION** | Complementary - multi-location vs single GBP deep dive. |
 
 ---
 

@@ -1,4 +1,4 @@
-# Keyword Architecture — Technical SEO Implementation Report
+# Keyword Architecture - Technical SEO Implementation Report
 
 **Date:** 2026-07-30  
 **Site:** https://www.seoindiatech.com  
@@ -14,11 +14,11 @@ Implemented a single canonical URL per keyword cluster architecture. `/services/
 
 | File | Change |
 |------|--------|
-| `utils/seo/keywordArchitecture.js` | **New** — keyword → canonical URL registry |
-| `utils/services/premium/hubOverrides.js` | **New** — `/services/seo` hub SEO override |
+| `utils/seo/keywordArchitecture.js` | **New** - keyword → canonical URL registry |
+| `utils/services/premium/hubOverrides.js` | **New** - `/services/seo` hub SEO override |
 | `utils/services/premium/buildPremiumHubContent.js` | Hub override merge |
 | `utils/services/premium/serviceOverrides.js` | Metadata + international SEO override |
-| `utils/industries/premium/keywordIndustryOverrides.js` | **New** — optometrist & winery overrides |
+| `utils/industries/premium/keywordIndustryOverrides.js` | **New** - optometrist & winery overrides |
 | `utils/industries/premium/index.js` | Register industry overrides |
 | `utils/serviceCategories.js` | International SEO catalog entry |
 | `utils/services/premium/serviceCatalog.js` | International SEO image mapping |
@@ -115,7 +115,7 @@ Existing schema stack retained (`SeoHead`, `JsonLd`, `PremiumServiceSchema`, loc
 
 | Risk | Severity | Notes |
 |------|----------|-------|
-| Rankings not guaranteed | — | Architecture improves clarity; Google indexing/ranking takes time |
+| Rankings not guaranteed | - | Architecture improves clarity; Google indexing/ranking takes time |
 | City pages still use `/seo-services/*` not `/locations/*` | Low | Redirects cover alias; no mass URL migration |
 | WooCommerce/web-design clusters on e-commerce & UI/UX URLs | Low | Intentional; aliases redirect |
 | Core Web Vitals | Medium | Not re-audited in this pass; run `npm run seo:performance-audit` |

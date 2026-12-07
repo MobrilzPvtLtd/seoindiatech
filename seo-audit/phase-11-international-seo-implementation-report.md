@@ -1,8 +1,8 @@
-# Phase 11 — International SEO Implementation Report
+# Phase 11 - International SEO Implementation Report
 
 **URL:** https://www.seoindiatech.com/services/international-seo  
 **Date:** 2026-08-12  
-**Scope:** Tightening / structural SEO only — no repositioning
+**Scope:** Tightening / structural SEO only - no repositioning
 
 ---
 
@@ -106,8 +106,8 @@ FAQPage uses same 8 FAQs as visible accordion from `PAGE_FAQS.internationalSeo`.
 ## Build
 
 ```
-npm run build — PASS
-Sitemap — 115 URLs (validated)
+npm run build - PASS
+Sitemap - 115 URLs (validated)
 ```
 
 ---
@@ -140,7 +140,7 @@ Sitemap — 115 URLs (validated)
 | Schema stack | ✅ WebSite, Organization, BreadcrumbList, WebPage, Service, FAQPage, HowTo |
 | Industry pages regression (12B re-check) | ✅ PASS |
 
-**Verdict: Phase 11 production QA PASS — phase closed.**
+**Verdict: Phase 11 production QA PASS - phase closed.**
 
 ---
 
@@ -148,4 +148,4 @@ Sitemap — 115 URLs (validated)
 
 None.
 
-**STOP** — Next gate is **GSC export** before Phase 13 Top 5 industry selection.
+**STOP** - Next gate is **GSC export** before Phase 13 Top 5 industry selection.

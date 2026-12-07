@@ -1,4 +1,4 @@
-# Local Citation Plan — SEO India Tech
+# Local Citation Plan - SEO India Tech
 
 **Date:** 2026-07-30  
 **Rule:** Legitimate citations only. **Do not auto-submit.** Human review before each listing.
@@ -20,35 +20,35 @@
 
 ## Priority Citation Categories
 
-### HIGH — Legitimate business platforms
+### HIGH - Legitimate business platforms
 
 | Platform | Type | Relevance | Status |
 |----------|------|-----------|--------|
 | Google Business Profile | Maps/local | Critical | EXTERNAL ACTION REQUIRED |
-| LinkedIn Company Page | Social/business | High | **Exists** — verify NAP in about section |
-| Facebook Business | Social/local | Medium | **Exists** — verify |
-| Clutch.co | B2B reviews | High for agencies | PROSPECT — verify legitimacy |
+| LinkedIn Company Page | Social/business | High | **Exists** - verify NAP in about section |
+| Facebook Business | Social/local | Medium | **Exists** - verify |
+| Clutch.co | B2B reviews | High for agencies | PROSPECT - verify legitimacy |
 | GoodFirms | B2B directory | Medium | PROSPECT |
 | Sortlist | Agency marketplace | Medium | PROSPECT |
 
-### MEDIUM — India / Noida business
+### MEDIUM - India / Noida business
 
 | Platform | Type | Relevance | Status |
 |----------|------|-----------|--------|
 | NASSCOM (if member) | Industry association | High if eligible | VERIFY membership |
-| Local chamber of commerce (Noida/GNoida) | Local authority | Medium | PROSPECT — membership required |
+| Local chamber of commerce (Noida/GNoida) | Local authority | Medium | PROSPECT - membership required |
 | IndiaMART (if B2B appropriate) | Directory | Low–Medium | REVIEW fit |
-| JustDial | Local directory | Medium in India | PROSPECT — quality varies |
+| JustDial | Local directory | Medium in India | PROSPECT - quality varies |
 | Sulekha | Local services | Medium | PROSPECT |
 
-### MEDIUM — SEO/marketing industry
+### MEDIUM - SEO/marketing industry
 
 | Platform | Type | Relevance | Status |
 |----------|------|-----------|--------|
 | Moz Local / Yext (if used) | Citation management | Tool-based | Optional |
 | DesignRush, TopSEOs (if vetted) | Agency lists | Medium | **REJECT** paid spam farms |
 
-### LOW — Optional
+### LOW - Optional
 
 | Platform | Notes |
 |----------|-------|
@@ -71,13 +71,13 @@
 
 ## Citation Workflow
 
-1. **Freeze NAP** — one canonical address string (after `local-information-needed.md` resolved)
-2. **Claim GBP first** — anchor citation
-3. **Audit existing listings** — search `"SEO India Tech" Noida` for duplicates
-4. **Fix inconsistencies** — merge duplicates, correct phone/URL
-5. **Add tier-1 platforms** — LinkedIn, Facebook (update, don't duplicate)
-6. **Evaluate Clutch/GoodFirms** — only with real client reviews
-7. **Monthly NAP audit** — spreadsheet of live listings
+1. **Freeze NAP** - one canonical address string (after `local-information-needed.md` resolved)
+2. **Claim GBP first** - anchor citation
+3. **Audit existing listings** - search `"SEO India Tech" Noida` for duplicates
+4. **Fix inconsistencies** - merge duplicates, correct phone/URL
+5. **Add tier-1 platforms** - LinkedIn, Facebook (update, don't duplicate)
+6. **Evaluate Clutch/GoodFirms** - only with real client reviews
+7. **Monthly NAP audit** - spreadsheet of live listings
 
 ---
 
@@ -100,13 +100,13 @@ notes:
 |-------------|-----------------|--------|
 | Local dental/medical associations | Healthcare SEO clients | Only if genuine membership/speaking |
 | Real estate boards | Realtor SEO | Same |
-| Bar associations | Legal SEO | Same — no fake affiliations |
+| Bar associations | Legal SEO | Same - no fake affiliations |
 
 ---
 
 ## European Citations
 
-No European **office** — do not create EU local listings.
+No European **office** - do not create EU local listings.
 
 European **marketing directories** (agency lists) only if:
 
@@ -123,6 +123,6 @@ European **marketing directories** (agency lists) only if:
 | NAP consistency score | 100% on tier-1 platforms |
 | Duplicate listings | 0 |
 | Toxic citations | 0 |
-| GBP reviews (ethical) | Growth over time — not fabricated |
+| GBP reviews (ethical) | Growth over time - not fabricated |
 
 **Do not use citation count as primary KPI.**

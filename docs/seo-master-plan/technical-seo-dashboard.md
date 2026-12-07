@@ -1,4 +1,4 @@
-# Technical SEO Dashboard — SEO India Tech
+# Technical SEO Dashboard - SEO India Tech
 
 **Last updated:** Phase 7 (2026-07-30)  
 **Regenerate audit:** `npm run seo:audit-technical`
@@ -33,9 +33,9 @@
 | Crawl errors | GSC Coverage | 0 critical |
 | Sitemap submitted URLs | GSC Sitemaps | 113 |
 | 404 spike | GSC / server logs | No unexplained increase |
-| CWV — LCP | GSC Core Web Vitals | Good URL ≥ 75% |
-| CWV — INP | GSC Core Web Vitals | Good URL ≥ 75% |
-| CWV — CLS | GSC Core Web Vitals | Good URL ≥ 75% |
+| CWV - LCP | GSC Core Web Vitals | Good URL ≥ 75% |
+| CWV - INP | GSC Core Web Vitals | Good URL ≥ 75% |
+| CWV - CLS | GSC Core Web Vitals | Good URL ≥ 75% |
 | Orphan count | `seo:audit-technical` | Decrease over time |
 | Schema errors | Rich Results Test / GSC | 0 invalid |
 | Canonical mismatch | GSC Page indexing | 0 |
@@ -60,7 +60,7 @@
 
 | Priority | Item | Owner |
 |----------|------|-------|
-| MEDIUM | Orphan city/industry pages — add matrix links | SEO / content |
+| MEDIUM | Orphan city/industry pages - add matrix links | SEO / content |
 | MEDIUM | CLS field verification on hero templates | Dev |
 | LOW | Optional `Disallow: /_next/` in robots | Dev |
 | LOW | Remove redundant `/services/pay-per-click` page file | Dev (needs approval) |
@@ -82,6 +82,6 @@
 
 ## Related Documents
 
-- [`technical-seo-audit.md`](./technical-seo-audit.md) — full URL/issue log
-- [`url-normalization.md`](./url-normalization.md) — URL rules
-- [`audit-reports/technical-seo-audit-latest.json`](./audit-reports/technical-seo-audit-latest.json) — machine-readable
+- [`technical-seo-audit.md`](./technical-seo-audit.md) - full URL/issue log
+- [`url-normalization.md`](./url-normalization.md) - URL rules
+- [`audit-reports/technical-seo-audit-latest.json`](./audit-reports/technical-seo-audit-latest.json) - machine-readable

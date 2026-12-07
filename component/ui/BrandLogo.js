@@ -7,7 +7,7 @@ import logoImage from '@/assets/brand/sit-transparent.png'
 const LOGO_FALLBACK_SRC = '/images/brand/sit-transparent.png'
 
 /**
- * Official transparent PNG logo — bundled for Netlify; no white background shell.
+ * Official transparent PNG logo - bundled for Netlify; no white background shell.
  */
 export default function BrandLogo({
   variant = 'onLight',

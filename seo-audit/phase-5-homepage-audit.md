@@ -2,8 +2,8 @@
 
 **URL:** https://www.seoindiatech.com/  
 **Audit date:** 2026-08-12  
-**Phase:** AUDIT ONLY — no code, content, metadata, or schema changes made.  
-**GSC context:** Homepage receives ~675 impressions — preserve existing signals; optimise targeted, not wholesale rewrite.
+**Phase:** AUDIT ONLY - no code, content, metadata, or schema changes made.  
+**GSC context:** Homepage receives ~675 impressions - preserve existing signals; optimise targeted, not wholesale rewrite.
 
 ---
 
@@ -14,21 +14,21 @@ The homepage is technically sound (HTTP 200, indexable, valid canonical, in site
 | Dimension | Live production (GSC baseline) | Local codebase (not deployed) |
 |-----------|-------------------------------|-------------------------------|
 | Title | AI-Powered SEO & Digital Marketing Agency | SEO Company in India \| SEO Agency & SEO Services |
-| H1 | Search & Performance Marketing Agency | SEO Company in India — That Drives Sustainable Growth |
+| H1 | Search & Performance Marketing Agency | SEO Company in India - That Drives Sustainable Growth |
 | Primary CTA | Explore AI-Powered Services → `/services/ai-seo` | Explore SEO Services in India → `/services/seo` |
 | SeoHub band | 4 hub cards | 8 hub cards (technical, local, ecommerce, wineries added) |
 | Offerings quick links | None | SEO / Technical / Local text links |
 
 **Top findings:**
 
-1. **P0 — Intent misalignment on live site:** Homepage does not clearly target primary keyword *SEO Company India* in title or H1 (GSC impressions exist on current URL — change carefully, not abruptly).
-2. **P1 — FAQ schema mismatch:** JSON-LD FAQPage has 7 questions; visible FAQ section renders 12 from `PAGE_FAQS.home` (8+ shown via `minCount={8}`).
-3. **P1 — Internal linking:** Live homepage body lacks direct links to `/services/technical-seo`; ecommerce and priority industries depend on footer/nav/city band, not hero/hub.
-4. **P2 — Heading semantics:** Several sections use marketing/AI framing in H2s while keyword map assigns commercial India SEO to homepage.
-5. **P2 — OG image:** Default logo (`sit-transparent.png`), not hero visual — weak social preview for commercial queries.
-6. **P3 — Performance:** Client-side Hero, framer-motion across sections, many dynamic imports — monitor LCP/INP (fonts use `display: swap`; hero image has `priority` + preload).
+1. **P0 - Intent misalignment on live site:** Homepage does not clearly target primary keyword *SEO Company India* in title or H1 (GSC impressions exist on current URL - change carefully, not abruptly).
+2. **P1 - FAQ schema mismatch:** JSON-LD FAQPage has 7 questions; visible FAQ section renders 12 from `PAGE_FAQS.home` (8+ shown via `minCount={8}`).
+3. **P1 - Internal linking:** Live homepage body lacks direct links to `/services/technical-seo`; ecommerce and priority industries depend on footer/nav/city band, not hero/hub.
+4. **P2 - Heading semantics:** Several sections use marketing/AI framing in H2s while keyword map assigns commercial India SEO to homepage.
+5. **P2 - OG image:** Default logo (`sit-transparent.png`), not hero visual - weak social preview for commercial queries.
+6. **P3 - Performance:** Client-side Hero, framer-motion across sections, many dynamic imports - monitor LCP/INP (fonts use `display: swap`; hero image has `priority` + preload).
 
-**Recommendation arc:** Deploy codebase SEO positioning in a controlled implementation phase with before/after monitoring in GSC — not a blind rewrite.
+**Recommendation arc:** Deploy codebase SEO positioning in a controlled implementation phase with before/after monitoring in GSC - not a blind rewrite.
 
 ---
 
@@ -69,7 +69,7 @@ The homepage is technically sound (HTTP 200, indexable, valid canonical, in site
 
 ## Title Tag
 
-### CURRENT (live — GSC baseline)
+### CURRENT (live - GSC baseline)
 
 `AI-Powered SEO & Digital Marketing Agency | SEO India Tech`  
 (~58 characters)
@@ -79,13 +79,13 @@ The homepage is technically sound (HTTP 200, indexable, valid canonical, in site
 - Primary intent targets **AI/digital marketing agency**, not **SEO Company India** (approved homepage primary).
 - Competes with generic “digital marketing agency” queries rather than commercial India SEO company terms.
 - Secondary keywords *SEO Agency India* / *SEO Services India* absent from title.
-- Live title likely drives current ~675 impressions on mixed AI/agency queries — not aligned with keyword map priority.
+- Live title likely drives current ~675 impressions on mixed AI/agency queries - not aligned with keyword map priority.
 
 ### RECOMMENDATION
 
 Shift primary slot to *SEO Company in India* while retaining brand and one secondary modifier (*SEO Services* or *SEO Agency*). Avoid stacking more than two keyword phrases. Keep length ≤ ~60 characters.
 
-### PROPOSED TITLE (recommendation only — do not implement in this phase)
+### PROPOSED TITLE (recommendation only - do not implement in this phase)
 
 `SEO Company in India | SEO Agency & Services | SEO India Tech`  
 (~54 characters)
@@ -105,7 +105,7 @@ Shift primary slot to *SEO Company in India* while retaining brand and one secon
 
 ### PROBLEM
 
-- Leads with “global digital growth partner” — broad, not *SEO company India*.
+- Leads with “global digital growth partner” - broad, not *SEO company India*.
 - Emphasises AI/performance/technology over core SEO services (technical, local, ecommerce).
 - No soft CTA (audit, consultation).
 - “Worldwide” emphasis may dilute India commercial intent for primary cluster.
@@ -116,10 +116,10 @@ Lead with SEO company + India, name 2–3 service lines, one trust signal (14+ y
 
 ### PROPOSED META DESCRIPTION (recommendation only)
 
-`SEO company in India for SEO services, technical SEO, local SEO & e-commerce SEO. Indian SEO agency, 14+ years experience. Free audit — SEO India Tech.`  
+`SEO company in India for SEO services, technical SEO, local SEO & e-commerce SEO. Indian SEO agency, 14+ years experience. Free audit - SEO India Tech.`  
 (~148 characters)
 
-*Codebase version is already close to this — validate CTR after deploy.*
+*Codebase version is already close to this - validate CTR after deploy.*
 
 ---
 
@@ -132,13 +132,13 @@ Lead with SEO company + India, name 2–3 service lines, one trust signal (14+ y
 
 ### ISSUE
 
-- Does not state **SEO company** or **India** — weak match for *SEO Company India* cluster.
+- Does not state **SEO company** or **India** - weak match for *SEO Company India* cluster.
 - “Performance marketing agency” overlaps paid-media intent, not organic SEO hire intent.
-- Subline on live: “Result-Oriented, AI-Powered Digital Marketing Agency” — reinforces non-SEO-company framing.
+- Subline on live: “Result-Oriented, AI-Powered Digital Marketing Agency” - reinforces non-SEO-company framing.
 
 ### RECOMMENDATION
 
-One clear H1 stating SEO company + India (or Indian SEO company) with a natural growth/outcome line — avoid stuffing *SEO Agency India* and *SEO Services India* into the H1 itself; use subline and body.
+One clear H1 stating SEO company + India (or Indian SEO company) with a natural growth/outcome line - avoid stuffing *SEO Agency India* and *SEO Services India* into the H1 itself; use subline and body.
 
 ### PROPOSED H1 (recommendation only)
 
@@ -169,14 +169,14 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 12. SEO Resources & Services  
 13. Our Latest Blogs  
 
-**H3 (selected — homepage body)**  
+**H3 (selected - homepage body)**  
 - Offerings: AI Powered Digital Solutions; Impressive Digital Footprint; Expert-Led Consultancy  
 - Why Us: Unprecedented Results; Data-Driven Approach; Customized Strategies  
 - Solutions: AI SEO & LLM Optimization; Search Engine Optimization (SEO); Performance Marketing; Branding & Digital Growth  
 - Problems: Not Getting Results…; Getting Traffic, But Not Leads…; No Clear Digital Strategy… *(duplicate titles appear in mobile/desktop layouts)*  
 - Benefits: Data-Driven Campaigns; Smart and Strategic use of AI; Success Stories…; Unmatched Assistance 24×7  
 - Process: Audit & Discovery; Strategy & Roadmap; Execute & Optimize; Report & Refine; Scale & Grow  
-- SeoHub: SEO Services; SEO Insights & Guides; SEO Services by Industry; SEO Packages *(live — 4 cards)*  
+- SeoHub: SEO Services; SEO Insights & Guides; SEO Services by Industry; SEO Packages *(live - 4 cards)*  
 - Blog cards: 4 recent post titles  
 - Footer nav: Services; Solutions; Company  
 
@@ -188,7 +188,7 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 - H1 and hero subcopy target SEO Company India.  
 - SeoHubBand: 8 H3 cards (adds Technical SEO, Local SEO, Ecommerce SEO, SEO for Wineries).  
 - OfferingsSection: text links to `/services/seo`, `/services/technical-seo`, `/services/local-seo-service`.  
-- Industries featured pills: wineries, optometrist, accountants, doctor-physician (live may still show prior featured set in body — industry URLs appear in HTML via nav/footer).
+- Industries featured pills: wineries, optometrist, accountants, doctor-physician (live may still show prior featured set in body - industry URLs appear in HTML via nav/footer).
 
 ### Heading issues (do not fix in this phase)
 
@@ -197,8 +197,8 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 | Most H2s emphasise AI/digital marketing, not SEO company India | P1 |
 | Duplicate H3 problem titles (ProblemsSection mobile/desktop) | P2 |
 | “SEO INDIA TECH” inconsistent casing vs “SEO India Tech” brand | P3 |
-| SeoHub H2 generic (“SEO Resources & Services”) — could name India SEO services | P2 |
-| No H2 explicitly “SEO Services in India” — commercial depth delegated to `/services/seo` | P2 |
+| SeoHub H2 generic (“SEO Resources & Services”) - could name India SEO services | P2 |
+| No H2 explicitly “SEO Services in India” - commercial depth delegated to `/services/seo` | P2 |
 
 ---
 
@@ -206,12 +206,12 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 
 | Section | Purpose | Intent served | SEO value | Commercial value | Weakness | Recommendation |
 |---------|---------|---------------|-----------|------------------|----------|----------------|
-| **Hero** | First impression + primary CTA | Live: agency/performance; Code: SEO company India | High — title/H1 zone | High | Live misaligned with keyword map | Targeted title/H1/CTA to `/services/seo` (codebase ready) |
+| **Hero** | First impression + primary CTA | Live: agency/performance; Code: SEO company India | High - title/H1 zone | High | Live misaligned with keyword map | Targeted title/H1/CTA to `/services/seo` (codebase ready) |
 | **TrustedBy** | Social proof logos | Trust | Low keyword | Medium | Logo alts generic | Keep; ensure alt = client name |
 | **Offerings** | 3 value pillars | Broad marketing | Low | Medium | Live: no service deep links | Codebase quick links good; keep section, soften AI-only H2 |
 | **AboutBand** | Company story | Brand + experience | Medium (14+ years) | Medium | H2 “AI Powered Digital Marketing Company” | Refine H2 to mention SEO company without dropping AI |
 | **WhyUsSection** | 3 reasons | Trust | Low | Medium | Generic reasons | Keep structure; one bullet on SEO delivery |
-| **SolutionsShowcase** | 4 solution pillars + links | Commercial services | High — links to seo, ai-seo, ppc, digital-marketing | High | SEO pillar H3 good; AI SEO listed first | Keep SEO block; ensure CTA “Start SEO Growth” prominent |
+| **SolutionsShowcase** | 4 solution pillars + links | Commercial services | High - links to seo, ai-seo, ppc, digital-marketing | High | SEO pillar H3 good; AI SEO listed first | Keep SEO block; ensure CTA “Start SEO Growth” prominent |
 | **ResultsSection** | Case-style metrics | Proof | Medium | High | Links go to `/contact-us`, not `/services/seo` | P2: optional link to SEO hub |
 | **ProblemsSection** | Pain points | Problem-aware | Medium | Medium | Duplicate H3s; AI revolution H2 | Keep; dedupe mobile/desktop headings in implementation |
 | **Industries** | Industry pills | Industry commercial | High for GSC industries | High | H2 AI-heavy; live featured set may differ from GSC priorities | Keep wineries/optometrist/accountants/doctor featured (codebase) |
@@ -219,7 +219,7 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 | **ProcessSection** | 5-step process | Educational | Medium | Medium | Good semantic structure | Keep; optional mention of SEO audit step |
 | **Testimonials** | Client quotes | Trust | Low | Medium | CTA to ai-seo + contact | P2: add `/services/seo` secondary CTA |
 | **AuthorityBand** | Enterprise positioning | Trust | Low | Medium | Contact-only CTA | Keep |
-| **SeoHubBand** | Internal hub links | Commercial SEO navigation | **High** | High | Live only 4 hubs — missing technical/local/ecommerce/wineries | Deploy 8-hub config (codebase) |
+| **SeoHubBand** | Internal hub links | Commercial SEO navigation | **High** | High | Live only 4 hubs - missing technical/local/ecommerce/wineries | Deploy 8-hub config (codebase) |
 | **Blog** | Recent posts | Informational | Medium (topical) | Low | Europe-heavy recent posts | Keep; links to blog hub only |
 | **CityLinksBand** | 11 city links | Local SEO geo | Medium | Medium | No link to `/services/local-seo-service` in band | P2: add local SEO service link in band intro |
 | **FAQAndContact** | FAQs + form | Long-tail + conversion | High if schema aligned | High | Schema/visible FAQ count mismatch | Align FAQPage JSON-LD with visible FAQs |
@@ -253,7 +253,7 @@ One clear H1 stating SEO company + India (or Indian SEO company) with a natural 
 | SEO Company India | **Strong** | Title + H1 |
 | SEO Agency India | **Good** | Title + body |
 | SEO Services India | **Good** | Title, CTA, body |
-| Cannibalisation vs `/services/seo` | **Medium risk** | Homepage and hub both target India SEO — acceptable if homepage = company brand, hub = services depth |
+| Cannibalisation vs `/services/seo` | **Medium risk** | Homepage and hub both target India SEO - acceptable if homepage = company brand, hub = services depth |
 
 **Do not force all secondary keywords into homepage.** Subline + one FAQ + internal links suffice.
 
@@ -266,9 +266,9 @@ Audit of **homepage body + layout footer** (header mega-menu also injects many U
 | Destination | Live body | Codebase body | Current anchor (live) | Recommended anchor |
 |-------------|-----------|---------------|----------------------|-------------------|
 | `/services/seo` | Hero CTA → **ai-seo** on live; footer “SEO Services” | Hero + Offerings + Benefits + Solutions | “Explore AI-Powered Services” (live) | “SEO services in India” |
-| `/services/technical-seo` | **Not in body** | Offerings text link + SeoHub card | — | “Technical SEO services” |
+| `/services/technical-seo` | **Not in body** | Offerings text link + SeoHub card | - | “Technical SEO services” |
 | `/services/local-seo-service` | Footer “Local SEO”; CityLinksBand | Offerings + SeoHub + footer | “Local SEO” | “Local SEO services” |
-| `/services/e-commerce-seo` | Not in body/footer list | SeoHub card | — | “Ecommerce SEO” |
+| `/services/e-commerce-seo` | Not in body/footer list | SeoHub card | - | “Ecommerce SEO” |
 | `/industries/wineries-seo` | In HTML (nav/industry paths) | Industries pill + SeoHub | Industry name pill | “SEO for wineries” |
 | `/industries/optometrist-seo` | In HTML | Featured pill | Optometrist | “SEO for optometrists” |
 | `/industries/accountants-seo` | In HTML | Featured pill | Accountants | “SEO for accountants” |
@@ -298,7 +298,7 @@ Single `@graph` in `pages/index.js`:
 ### Visible FAQ (`FAQAndContact` + `PAGE_FAQS.home`)
 
 - **12 questions** in `PAGE_FAQS.home`; component shows **minCount 8** (typically 8–12 visible).
-- First visible FAQ on codebase: “Is SEO India Tech a good SEO company in India…” — **matches intent** but **not all visible FAQs are in JSON-LD**.
+- First visible FAQ on codebase: “Is SEO India Tech a good SEO company in India…” - **matches intent** but **not all visible FAQs are in JSON-LD**.
 
 ### Issues
 
@@ -320,17 +320,17 @@ Single `@graph` in `pages/index.js`:
 | Asset / location | File | ALT | Loading | Notes |
 |------------------|------|-----|---------|-------|
 | Hero visual (desktop) | `/images/hero-home.webp` | “Google AI Overviews - AI-powered search visibility…” | `priority`, `fetchPriority=high`, preload via `lcpImage` | Good LCP focus; alt is AI-overview-centric not SEO company |
-| Hero process cards | JPG/PNG services images | Step label (GMB, SEO Rankings, AI & GEO) | `lazy` (desktop only) | Hidden on mobile — OK |
+| Hero process cards | JPG/PNG services images | Step label (GMB, SEO Rankings, AI & GEO) | `lazy` (desktop only) | Hidden on mobile - OK |
 | SolutionsShowcase | score.png, AI_SEO.png, etc. | `sol.title` | Default next/image | Reasonable |
 | AboutBand | about.png, seo-banner.jpg, herobg.jpg | Descriptive alts | Lazy | Good |
 | BenefitsSection | dashboard.png, geo.png, etc. | `imageAlt` per card | Lazy | Good |
 | Blog thumbnails | SVG heroes | `post.title` | Lazy | OK |
-| TrustedBy logos | various | `logo.alt` | — | Verify partner names |
-| OG/Twitter image | `sit-transparent.png` | — | — | **P2:** logo not hero — weak share preview |
+| TrustedBy logos | various | `logo.alt` | - | Verify partner names |
+| OG/Twitter image | `sit-transparent.png` | - | - | **P2:** logo not hero - weak share preview |
 
-**CLS risks:** Low for hero (aspect ratio set); framer-motion transforms on cards — monitor INP.
+**CLS risks:** Low for hero (aspect ratio set); framer-motion transforms on cards - monitor INP.
 
-**Oversized assets:** Hero webp + multiple PNG service images — consider continued webp migration (P3).
+**Oversized assets:** Hero webp + multiple PNG service images - consider continued webp migration (P3).
 
 ---
 
@@ -346,12 +346,12 @@ Single `@graph` in `pages/index.js`:
 | `lang` | `en` | Consider `en-IN` for India focus (P3) |
 | OG / Twitter | Present | Mirror title/description; image = logo |
 | Breadcrumb (visible) | None on homepage body | JSON-LD breadcrumb only |
-| JS rendering | Next.js SSR/SSG for shell; Hero is client component | H1 in initial HTML — OK |
+| JS rendering | Next.js SSR/SSG for shell; Hero is client component | H1 in initial HTML - OK |
 | Third-party JS | Deferred GTM (`DeferredGtm`) | Good |
 | Fonts | Google fonts, `display: swap` | Good |
 | Core Web Vitals risks | framer-motion widespread; many `dynamic()` sections; large hero on desktop | Field test recommended post-deploy |
-| Broken links | None detected in live fetch of sitemap URLs | — |
-| Redirects | None on homepage | — |
+| Broken links | None detected in live fetch of sitemap URLs | - |
+| Redirects | None on homepage | - |
 
 ---
 
@@ -367,7 +367,7 @@ Genuine gaps for **commercial SEO company intent** (not word-count padding):
 | Results/case studies don’t link to SEO service page | P2 | Optional “See SEO services” on ResultsSection |
 | Footer services omit technical SEO & ecommerce | P2 | Add when implementing IA pass |
 | OG image not representative of SEO offering | P2 | Custom OG (1200×630) with brand + SEO message |
-| “Best SEO company India” query partially uncovered | P2 | FAQ already asks “good SEO company” on codebase — ensure in schema |
+| “Best SEO company India” query partially uncovered | P2 | FAQ already asks “good SEO company” on codebase - ensure in schema |
 
 **Not gaps:** Word count, new city pages, new industry pages, duplicate winery content.
 
@@ -383,24 +383,24 @@ Genuine gaps for **commercial SEO company intent** (not word-count padding):
 | F4 | **P1** | Align FAQPage JSON-LD with visible homepage FAQs (12 or curated 8) |
 | F5 | **P1** | Deploy Offerings quick links to seo / technical / local |
 | F6 | **P1** | Featured industries: wineries, optometrist, accountants, doctor-physician (codebase) |
-| F7 | **P2** | Refine H2s — reduce pure “AI digital marketing” dominance in About/Industries/Offerings |
+| F7 | **P2** | Refine H2s - reduce pure “AI digital marketing” dominance in About/Industries/Offerings |
 | F8 | **P2** | Add technical SEO + ecommerce to footer service list |
 | F9 | **P2** | Custom OG image for homepage sharing |
 | F10 | **P2** | ResultsSection secondary link to `/services/seo` |
 | F11 | **P2** | Deduplicate ProblemsSection H3 titles (mobile/desktop) |
 | F12 | **P3** | Consider `lang="en-IN"` |
-| F13 | **P3** | Hero image alt — balance AI overview with SEO company message |
+| F13 | **P3** | Hero image alt - balance AI overview with SEO company message |
 | F14 | **P3** | Field CWV test after deploy (LCP hero, INP motion) |
 
 ---
 
 ## Recommended Implementation Order
 
-1. **Title, meta description, H1, hero CTA** — deploy codebase SEO Company positioning; GSC monitoring plan.  
-2. **SeoHubBand + Offerings internal links** — technical, local, ecommerce, wineries without changing URL architecture.  
-3. **FAQ schema sync** — match visible FAQs; keep first question SEO-company-focused.  
-4. **Industry featured pills** — GSC priority verticals on homepage body.  
-5. **Secondary polish** — H2 tone, footer services, OG image, ResultsSection link, ProblemsSection dedupe, CWV field test.
+1. **Title, meta description, H1, hero CTA** - deploy codebase SEO Company positioning; GSC monitoring plan.  
+2. **SeoHubBand + Offerings internal links** - technical, local, ecommerce, wineries without changing URL architecture.  
+3. **FAQ schema sync** - match visible FAQs; keep first question SEO-company-focused.  
+4. **Industry featured pills** - GSC priority verticals on homepage body.  
+5. **Secondary polish** - H2 tone, footer services, OG image, ResultsSection link, ProblemsSection dedupe, CWV field test.
 
 ---
 

@@ -77,7 +77,7 @@ scored.sort((a, b) => b.score - a.score)
 const top5 = new Set(['wineries-seo', 'hvac-seo', 'optometrist-seo', 'plumber-seo', 'automotive-seo'])
 
 for (const { slug, g, inExport, score } of scored) {
-  const note = MISSING_EXPORT.includes(slug) ? 'No row in Pages export — not assumed zero' : g ? '' : 'In export summary but metrics not in top-10 handoff'
+  const note = MISSING_EXPORT.includes(slug) ? 'No row in Pages export - not assumed zero' : g ? '' : 'In export summary but metrics not in top-10 handoff'
   industryRows.push([
     slug,
     `https://www.seoindiatech.com/industries/${slug}`,
@@ -126,8 +126,8 @@ for (const p of SITE_PAGES) {
     bucket(p.position, p.impressions),
     ctrOpp(p.impressions, p.ctr ?? 0, p.position),
     'High',
-    'Low — primary URL for intent',
-    'PROTECT — strengthen internal links only; no title/H1 changes without query export',
+    'Low - primary URL for intent',
+    'PROTECT - strengthen internal links only; no title/H1 changes without query export',
     'Monitor',
   ])
 }
@@ -154,7 +154,7 @@ for (const s of lockedServices) {
     '',
     'High',
     'Low if intent locked',
-    'PROTECT — no speculative metadata changes',
+    'PROTECT - no speculative metadata changes',
     'Monitor',
   ])
 }

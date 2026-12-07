@@ -1,4 +1,4 @@
-# Content Information Needed — E-E-A-T Gaps
+# Content Information Needed - E-E-A-T Gaps
 
 Pages or topics where stronger trust signals require **verified information from the business**. Do not invent credentials, clients, awards, or results.
 
@@ -15,23 +15,23 @@ Pages or topics where stronger trust signals require **verified information from
 
 | Page | Missing | Status |
 |------|---------|--------|
-| `/services/seo` | Testimonial quotes — verify real clients and consent | Client approval required |
-| `/services/ai-seo` | Testimonial quotes — verify real clients and consent | Client approval required |
+| `/services/seo` | Testimonial quotes - verify real clients and consent | Client approval required |
+| `/services/ai-seo` | Testimonial quotes - verify real clients and consent | Client approval required |
 | Multiple services | `toolsTrust.certifications` and `toolsTrust.awards` arrays | Verify or remove unverifiable entries |
 | `/seo-packages` | Specific pricing tiers if shown publicly | Business decision required |
 
-## Blog — YMYL Topics
+## Blog - YMYL Topics
 
 | Page | Missing | Status |
 |------|---------|--------|
 | `/blog/seo-healthcare-businesses-europe` | Qualified medical/healthcare reviewer name and credentials | Expert reviewer required |
 | `/blog/seo-law-firms-complete-guide` | Legal industry reviewer or practicing attorney byline | Expert reviewer required |
 
-## Blog — Author
+## Blog - Author
 
 | Page | Missing | Status |
 |------|---------|--------|
-| All blogs | Author `Rahul Sharma` — confirm title, experience, LinkedIn/profile URL | Company verification required |
+| All blogs | Author `Rahul Sharma` - confirm title, experience, LinkedIn/profile URL | Company verification required |
 | Legacy home `BlogSection.js` | Placeholder "John Doe" author on old home component | Replace with verified author or remove |
 
 ## European Market Content

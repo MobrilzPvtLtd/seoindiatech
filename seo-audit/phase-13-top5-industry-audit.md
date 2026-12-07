@@ -1,8 +1,8 @@
-# Phase 13 — Top 5 Industry Audit & Implementation Record
+# Phase 13 - Top 5 Industry Audit & Implementation Record
 
 **Date:** 2026-08-12  
 **Pre-audit:** `seo-audit/phase-13a-top5-industry-opportunity-audit.md`  
-**GSC:** Page-level export — queries marked `GSC_QUERY_DATA_UNAVAILABLE`
+**GSC:** Page-level export - queries marked `GSC_QUERY_DATA_UNAVAILABLE`
 
 ---
 
@@ -16,9 +16,9 @@
 | 4 | plumber-seo | 53 | 0 | 0% | 79.40 | Rich profile; template shell |
 | 5 | automotive-seo | 40 | 0 | 0% | 69.75 | Best position in batch |
 
-**Backup:** accountants-seo (34 impr, 1 click, 2.94% CTR) — swap only if query export disproves intent on a Tier-1 page.
+**Backup:** accountants-seo (34 impr, 1 click, 2.94% CTR) - swap only if query export disproves intent on a Tier-1 page.
 
-**Not selected (provisional list rejected):** plastic-surgery-seo, doctor-physician-seo — lower composite priority in this GSC window.
+**Not selected (provisional list rejected):** plastic-surgery-seo, doctor-physician-seo - lower composite priority in this GSC window.
 
 ---
 
@@ -28,7 +28,7 @@
 
 | Element | Status |
 |---------|--------|
-| Title / H1 / meta | A-grade override — **unchanged in Phase 13** |
+| Title / H1 / meta | A-grade override - **unchanged in Phase 13** |
 | Content depth | ~3,913 words; industry-specific override |
 | FAQ / schema | 20 / 20 parity |
 | Service links | seo, local, e-commerce, technical ✅ |
@@ -44,7 +44,7 @@
 |---------|--------|------------------|
 | Title | HVAC SEO Services \| Local, AI & GEO SEO Experts \| SEO India Tech | **HVAC SEO Services \| HVAC Contractor Marketing & Map Pack SEO** |
 | Meta | Generic template default | **HVAC contractor-focused meta** (emergency AC, install, seasonal, Maps) |
-| Override | No — profile-driven | `seoTitle` + `metaDescription` in profile |
+| Override | No - profile-driven | `seoTitle` + `metaDescription` in profile |
 | Content | Strong emergency/install signals | Unchanged body |
 
 **Phase 13 action:** CTR title/meta + GBP blog link via `INDUSTRY_BLOG_SLUGS`.
@@ -55,7 +55,7 @@
 
 | Element | Status |
 |---------|--------|
-| Title / meta / H1 | A-grade override — **unchanged** |
+| Title / meta / H1 | A-grade override - **unchanged** |
 | Clicks | 1 (only converting page in batch) |
 | FAQ / schema | 20 / 20 |
 
@@ -93,7 +93,7 @@
 |--------|-------------|------------|
 | SEO Company India | `/` | None |
 | SEO Services India | `/services/seo` | None |
-| Local SEO | `/services/local-seo-service` | Low — industry pages support, not replace |
+| Local SEO | `/services/local-seo-service` | Low - industry pages support, not replace |
 | Winery SEO | `/industries/wineries-seo` | Low vs service hubs |
 | HVAC / Plumber / Auto SEO | respective `/industries/*` | Low |
 
@@ -109,9 +109,9 @@
 
 ## Files Modified
 
-- `utils/industries/premium/buildPremiumContent.js` — `profile.seoTitle` override
-- `utils/industries/profiles/popularMarkets.js` — hvac-seo, plumber-seo title/meta
-- `utils/industries/profiles/automobileHome.js` — automotive-seo title/meta
-- `utils/industries/premium/keywordIndustryOverrides.js` — wineries GBP blog link
-- `utils/internalLinks.js` — `INDUSTRY_BLOG_SLUGS` for Top 5
-- `utils/blog/premium/blogCatalog.js` — wineries + automotive on relevant posts
+- `utils/industries/premium/buildPremiumContent.js` - `profile.seoTitle` override
+- `utils/industries/profiles/popularMarkets.js` - hvac-seo, plumber-seo title/meta
+- `utils/industries/profiles/automobileHome.js` - automotive-seo title/meta
+- `utils/industries/premium/keywordIndustryOverrides.js` - wineries GBP blog link
+- `utils/internalLinks.js` - `INDUSTRY_BLOG_SLUGS` for Top 5
+- `utils/blog/premium/blogCatalog.js` - wineries + automotive on relevant posts

@@ -1,5 +1,5 @@
 /**
- * Expanded content for /services/seo hub — primary commercial SEO landing page.
+ * Expanded content for /services/seo hub - primary commercial SEO landing page.
  */
 
 export const seoHubExpandedContent = {
@@ -11,14 +11,14 @@ export const seoHubExpandedContent = {
   hero: {
     h1: 'SEO Services in India',
     paragraphs: [
-      'SEO India Tech is an Indian SEO company helping businesses across India and worldwide earn visibility, qualified traffic, and revenue from search. Our programs combine technical SEO, on-page optimisation, local search, content, and ethical link building—aligned to how your customers actually search.',
-      'Whether you need a full SEO roadmap or specialist support, explore technical SEO, local SEO, international SEO, and e-commerce SEO below—or book a free audit for a clear plan with priorities and KPIs.',
+      'SEO India Tech is an Indian SEO company helping businesses across India and worldwide earn visibility, qualified traffic, and revenue from search. Our programs combine technical SEO, on-page optimisation, local search, content, and ethical link building-aligned to how your customers actually search.',
+      'Whether you need a full SEO roadmap or specialist support, explore technical SEO, local SEO, international SEO, and e-commerce SEO below-or book a free audit for a clear plan with priorities and KPIs.',
     ],
   },
   answerFirst: {
     question: 'What SEO services does SEO India Tech provide?',
     answer:
-      'SEO India Tech delivers integrated SEO programs for businesses in India and worldwide—including technical SEO, local SEO, e-commerce SEO, international SEO, content SEO, and AI search optimization. Each program combines audits, implementation, and weekly reporting tied to qualified traffic, leads, and revenue.',
+      'SEO India Tech delivers integrated SEO programs for businesses in India and worldwide-including technical SEO, local SEO, e-commerce SEO, international SEO, content SEO, and AI search optimization. Each program combines audits, implementation, and weekly reporting tied to qualified traffic, leads, and revenue.',
     takeaways: [
       'Technical, local, e-commerce, and international SEO programs',
       'On-page SEO, content strategy, and ethical link building',
@@ -36,7 +36,7 @@ export const seoHubExpandedContent = {
       {
         heading: 'Technical SEO',
         paragraphs: [
-          'Technical SEO fixes crawlability, indexation, site speed, canonicals, and structured data—the foundation before content or links can perform reliably.',
+          'Technical SEO fixes crawlability, indexation, site speed, canonicals, and structured data-the foundation before content or links can perform reliably.',
           'Our technical SEO team works with marketing and development stakeholders so fixes ship without breaking tracking or conversions.',
         ],
       },
@@ -44,7 +44,7 @@ export const seoHubExpandedContent = {
         heading: 'On-page SEO',
         paragraphs: [
           'On-page SEO aligns titles, headings, internal links, and content with search intent for your priority service and product pages.',
-          'We map keyword clusters to URLs so each important topic has one clear landing page—not competing duplicates.',
+          'We map keyword clusters to URLs so each important topic has one clear landing page-not competing duplicates.',
         ],
       },
       {
@@ -57,7 +57,7 @@ export const seoHubExpandedContent = {
       {
         heading: 'Ecommerce SEO',
         paragraphs: [
-          'Ecommerce SEO focuses on category pages, product detail pages, faceted navigation, and technical health for online stores—including WooCommerce.',
+          'Ecommerce SEO focuses on category pages, product detail pages, faceted navigation, and technical health for online stores-including WooCommerce.',
           'We prioritise pages that drive revenue and fix indexation issues that waste crawl budget.',
         ],
       },
@@ -65,7 +65,7 @@ export const seoHubExpandedContent = {
         heading: 'International SEO',
         paragraphs: [
           'International SEO supports Indian brands targeting USA, UK, Europe, and other export markets with hreflang-ready structures and market-specific keyword plans.',
-          'Each region gets distinct research—not translated copies of Indian pages.',
+          'Each region gets distinct research-not translated copies of Indian pages.',
         ],
       },
       {
@@ -78,7 +78,7 @@ export const seoHubExpandedContent = {
       {
         heading: 'Link building',
         paragraphs: [
-          'Ethical link building earns mentions from relevant publications, partners, and directories—never paid link schemes or spam.',
+          'Ethical link building earns mentions from relevant publications, partners, and directories-never paid link schemes or spam.',
           'We align outreach with content assets and digital PR that support your brand, not short-term tricks.',
         ],
       },
@@ -92,7 +92,7 @@ export const seoHubExpandedContent = {
       {
         title: 'SEO strategy for Indian businesses',
         description:
-          'We start with your market, margins, and sales cycle—then map keywords to URLs, content, and local signals that match how buyers in India search.',
+          'We start with your market, margins, and sales cycle-then map keywords to URLs, content, and local signals that match how buyers in India search.',
       },
       {
         title: 'SEO for global businesses',
@@ -102,7 +102,7 @@ export const seoHubExpandedContent = {
       {
         title: 'SEO marketing in India',
         description:
-          'Search is often the highest-intent channel in your marketing mix. We integrate SEO with content, paid media, and analytics so you can see what drives pipeline—not vanity traffic alone.',
+          'Search is often the highest-intent channel in your marketing mix. We integrate SEO with content, paid media, and analytics so you can see what drives pipeline-not vanity traffic alone.',
       },
     ],
   },

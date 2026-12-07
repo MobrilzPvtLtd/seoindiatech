@@ -7,7 +7,7 @@ const SERVICE_ANSWERS = {
   seo: {
     question: 'What are SEO services?',
     answer:
-      'SEO services improve how a website ranks in organic search results on Google and Bing. SEO India Tech delivers technical audits, keyword strategy, content, link building, and reporting so businesses earn qualified traffic from high-intent searches—not just clicks.',
+      'SEO services improve how a website ranks in organic search results on Google and Bing. SEO India Tech delivers technical audits, keyword strategy, content, link building, and reporting so businesses earn qualified traffic from high-intent searches-not just clicks.',
     takeaways: [
       'Combines technical health, content, and authority signals',
       'Supports both traditional rankings and AI answer discovery',
@@ -57,7 +57,7 @@ const SERVICE_ANSWERS = {
   'gbp-optimization': {
     question: 'What is Google Business Profile optimization?',
     answer:
-      'Google Business Profile (GBP) optimization improves how your business appears on Google Maps and local search—categories, services, photos, posts, reviews, and Q&A. SEO India Tech aligns GBP data with your website and citations so customers find accurate information and convert.',
+      'Google Business Profile (GBP) optimization improves how your business appears on Google Maps and local search-categories, services, photos, posts, reviews, and Q&A. SEO India Tech aligns GBP data with your website and citations so customers find accurate information and convert.',
     takeaways: [
       'Directly influences map pack visibility',
       'Requires ongoing review and post management',
@@ -81,7 +81,7 @@ const SERVICE_ANSWERS = {
     takeaways: [
       'Targets buyer questions across the funnel',
       'Supports rankings, AI citations, and lead generation',
-      'Measured by traffic quality and conversions—not word count',
+      'Measured by traffic quality and conversions-not word count',
     ],
   },
   'small-business-seo': {
@@ -97,10 +97,10 @@ const SERVICE_ANSWERS = {
   'international-seo': {
     question: 'What Is International SEO and Who Needs It?',
     answer:
-      'International SEO helps businesses rank in target countries and languages—not just in their home market. SEO India Tech builds hreflang-ready site structures, country-specific keyword plans, and technical foundations so each market can be discovered independently without thin doorway pages or duplicated geo clones.',
+      'International SEO helps businesses rank in target countries and languages-not just in their home market. SEO India Tech builds hreflang-ready site structures, country-specific keyword plans, and technical foundations so each market can be discovered independently without thin doorway pages or duplicated geo clones.',
     takeaways: [
       'Indian exporters and brands targeting USA, UK, Europe, and other export markets',
-      'Businesses needing distinct keyword research per country—not translated copies of domestic pages',
+      'Businesses needing distinct keyword research per country-not translated copies of domestic pages',
       'Sites scaling globally with hreflang, URL structure, and reporting separated by country or language',
     ],
   },
@@ -125,7 +125,7 @@ const BLOG_ANSWERS = {
   'geo-generative-engine-optimization-guide': {
     question: 'What is Generative Engine Optimization (GEO)?',
     answer:
-      'GEO is the practice of structuring content so generative AI systems can discover, understand, and cite your brand when users ask questions. It includes topical depth, original insights, definitions, FAQs, internal links, and trustworthy sourcing—without replacing fundamental SEO and technical site health.',
+      'GEO is the practice of structuring content so generative AI systems can discover, understand, and cite your brand when users ask questions. It includes topical depth, original insights, definitions, FAQs, internal links, and trustworthy sourcing-without replacing fundamental SEO and technical site health.',
   },
   'chatgpt-seo-ai-search-organic-traffic': {
     question: 'How does ChatGPT and AI search affect organic traffic?',
@@ -150,7 +150,7 @@ const BLOG_ANSWERS = {
   'complete-eeat-guide-business-websites': {
     question: 'What is E-E-A-T for business websites?',
     answer:
-      'E-E-A-T stands for Experience, Expertise, Authoritativeness, and Trustworthiness—quality signals Google uses especially for YMYL topics. Demonstrate it with clear authorship, accurate facts, transparent business information, reputable sources, and content that reflects real experience.',
+      'E-E-A-T stands for Experience, Expertise, Authoritativeness, and Trustworthiness-quality signals Google uses especially for YMYL topics. Demonstrate it with clear authorship, accurate facts, transparent business information, reputable sources, and content that reflects real experience.',
   },
   'local-vs-national-vs-international-seo': {
     question: 'What is the difference between local, national, and international SEO?',
@@ -160,12 +160,12 @@ const BLOG_ANSWERS = {
   'what-is-ai-seo-why-business-needs-it': {
     question: 'What is AI SEO and why does your business need it?',
     answer:
-      'AI SEO optimizes content for both traditional search rankings and AI answer systems like Google AI Overviews and ChatGPT. Businesses need it because search is shifting toward summarized answers—clear definitions, FAQs, and trustworthy expertise help you stay visible when users do not click through to multiple sites.',
+      'AI SEO optimizes content for both traditional search rankings and AI answer systems like Google AI Overviews and ChatGPT. Businesses need it because search is shifting toward summarized answers-clear definitions, FAQs, and trustworthy expertise help you stay visible when users do not click through to multiple sites.',
   },
   'ppc-vs-seo-which-is-better': {
     question: 'Is PPC or SEO better for your business?',
     answer:
-      'PPC is better when you need immediate visibility or want to test demand with paid ads. SEO is better for compounding organic traffic and lower long-term cost per lead. Most businesses use PPC for short-term wins and SEO for sustainable growth—they are complementary, not either-or.',
+      'PPC is better when you need immediate visibility or want to test demand with paid ads. SEO is better for compounding organic traffic and lower long-term cost per lead. Most businesses use PPC for short-term wins and SEO for sustainable growth-they are complementary, not either-or.',
   },
   'how-google-ai-overviews-are-changing-seo': {
     question: 'How are Google AI Overviews changing SEO?',
@@ -184,7 +184,7 @@ export function getServiceAnswerFirst(slug, serviceName) {
     takeaways: [
       'Integrates with SEO, content, and analytics',
       'Delivered with weekly KPI reporting',
-      'Aligned to leads and revenue—not vanity metrics',
+      'Aligned to leads and revenue-not vanity metrics',
     ],
   }
 }

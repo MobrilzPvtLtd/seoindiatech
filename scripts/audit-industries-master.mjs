@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 10B — Master audit of all 41 industry pages (audit only)
+ * Phase 10B - Master audit of all 41 industry pages (audit only)
  */
 import { readFileSync, writeFileSync } from 'fs'
 import { join, dirname } from 'path'
@@ -106,7 +106,7 @@ function auditHtml(slug, html, status) {
     },
     gscImpressions: null,
     gscClicks: null,
-    gscNote: 'GSC_REQUIRED — connect Search Console export for Phase 13 ranking',
+    gscNote: 'GSC_REQUIRED - connect Search Console export for Phase 13 ranking',
   }
 }
 
@@ -175,7 +175,7 @@ function classify(row, templateH2s) {
     return {
       grade: 'C',
       priority: row.quickAnswerDuplicate ? 'P0' : 'P1',
-      reason: 'High template H2 overlap — swap-industry-name test positive',
+      reason: 'High template H2 overlap - swap-industry-name test positive',
       templateH2Ratio,
       swapTestLikely,
     }
@@ -186,7 +186,7 @@ function classify(row, templateH2s) {
   if (templateH2Ratio < 0.65) {
     return { grade: 'B', priority: 'P2', reason: 'Moderate template overlap', templateH2Ratio, swapTestLikely }
   }
-  return { grade: 'B', priority: 'P2', reason: 'Moderate — profile-driven content', templateH2Ratio, swapTestLikely }
+  return { grade: 'B', priority: 'P2', reason: 'Moderate - profile-driven content', templateH2Ratio, swapTestLikely }
 }
 
 const rows = []
@@ -230,7 +230,7 @@ const summary = {
   overrideSlugs: [...OVERRIDE_SLUGS],
   templateH2SignatureCount: templateH2s.size,
   templateH2SignatureSample: [...templateH2s].slice(0, 12),
-  gscNote: 'All GSC fields null — import GSC URL data before Top 5 selection',
+  gscNote: 'All GSC fields null - import GSC URL data before Top 5 selection',
   topP1Candidates: rows
     .filter((r) => r.priority === 'P1' || r.grade === 'A')
     .map((r) => ({ slug: r.slug, grade: r.grade, priority: r.priority, hasOverride: r.hasOverride }))

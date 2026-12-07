@@ -33,13 +33,13 @@ for (const p of snapshot) {
 
   let primaryCluster = gscLimited
     ? gscPage
-      ? `GSC_DATA_LIMITED — page-level only (${gscPage.impressions} impressions, pos ${gscPage.position}); queries not in repo`
-      : 'GSC_DATA_LIMITED — preserve URL primary intent'
+      ? `GSC_DATA_LIMITED - page-level only (${gscPage.impressions} impressions, pos ${gscPage.position}); queries not in repo`
+      : 'GSC_DATA_LIMITED - preserve URL primary intent'
     : 'GSC_QUERY_DATA_UNAVAILABLE'
 
   let recTitle = 'Keep current'
-  if (p.phase13Protected) recTitle = 'PROTECT Phase 13 — keep current'
-  else if (p.hasOverride) recTitle = 'PROTECT override — keep current'
+  if (p.phase13Protected) recTitle = 'PROTECT Phase 13 - keep current'
+  else if (p.hasOverride) recTitle = 'PROTECT override - keep current'
   else if (IMPLEMENTED_TITLE.has(p.slug)) {
     if (p.slug === 'movers-and-moving-company-seo')
       recTitle = 'Moving Company SEO Services | Local & Long-Distance Mover Marketing'
@@ -47,15 +47,15 @@ for (const p of snapshot) {
       recTitle = 'Flooring Company SEO Services | Hardwood, Tile & LVP Marketing'
     if (p.slug === 'garage-door-seo') recTitle = 'Garage Door SEO Services | Repair & Installation Marketing'
   }   else if (p.isTemplateTitle && gscPage)
-    recTitle = 'Defer title change — upload Queries+Page export first'
-  else if (p.isTemplateTitle) recTitle = 'Defer title change — GSC_DATA_LIMITED'
+    recTitle = 'Defer title change - upload Queries+Page export first'
+  else if (p.isTemplateTitle) recTitle = 'Defer title change - GSC_DATA_LIMITED'
 
   let recMeta = p.hasOverride || p.phase13Protected ? 'Keep current' : 'See profile meta if implemented; else defer'
   if (IMPLEMENTED_TITLE.has(p.slug)) recMeta = 'Industry-specific meta implemented in profile'
 
   let recH1 = 'Keep current H1'
   let h2h3 = 'No change without query export'
-  let content = 'No body rewrite — preserve industry profile content'
+  let content = 'No body rewrite - preserve industry profile content'
   if (IMPLEMENTED_TITLE.has(p.slug)) content = 'No body rewrite; title/meta CTR alignment only'
 
   const internal =
@@ -64,16 +64,16 @@ for (const p of snapshot) {
     p.slug.match(/dentist|optometrist|doctor|chiropractor|physiotherapy|orthodontist|plastic/)
       ? 'seo-healthcare-businesses-europe OR google-business-profile-optimization-guide'
       : 'google-business-profile-optimization-guide'
-  const faq = p.faqVisible === p.faqSchema ? 'No change — parity OK' : 'Fix FAQ visible/schema parity'
-  const alt = 'Review hero SVG ALT on next content pass — no mass ALT changes'
-  const schema = 'No change — preserve valid FAQPage/Service'
+  const faq = p.faqVisible === p.faqSchema ? 'No change - parity OK' : 'Fix FAQ visible/schema parity'
+  const alt = 'Review hero SVG ALT on next content pass - no mass ALT changes'
+  const schema = 'No change - preserve valid FAQPage/Service'
   const status = IMPLEMENTED_TITLE.has(p.slug)
-    ? 'IMPLEMENTED — title/meta + internal blog link'
+    ? 'IMPLEMENTED - title/meta + internal blog link'
     : p.phase13Protected || (p.hasOverride && !p.isTemplateTitle)
-      ? 'PROTECTED — internal blog link only where override permits'
+      ? 'PROTECTED - internal blog link only where override permits'
       : p.isTemplateTitle
-        ? 'MONITOR — GSC_DATA_LIMITED; internal links added; defer title until query export'
-        : 'MONITOR — internal links added'
+        ? 'MONITOR - GSC_DATA_LIMITED; internal links added; defer title until query export'
+        : 'MONITOR - internal links added'
 
   rows.push({
     url,
@@ -92,7 +92,7 @@ for (const p of snapshot) {
   })
 }
 
-let md = `# Priority Pages — GSC Optimization Plan\n\n`
+let md = `# Priority Pages - GSC Optimization Plan\n\n`
 md += `**Date:** 2026-08-13 · **Pages:** 24 industry URLs · **Query source:** GSC page export (Queries+Page not in repo)\n\n`
 md += `---\n\n`
 

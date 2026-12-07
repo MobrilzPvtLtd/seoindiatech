@@ -1,6 +1,6 @@
 /**
  * First-touch and session attribution via sessionStorage/localStorage.
- * No PII stored — UTM params and landing page only.
+ * No PII stored - UTM params and landing page only.
  */
 
 const SESSION_KEY = 'sit_attribution_session'
@@ -44,7 +44,7 @@ export function initAttribution(pathname) {
       localStorage.setItem(FIRST_TOUCH_KEY, JSON.stringify(snapshot))
     }
   } catch {
-    // storage blocked — skip silently
+    // storage blocked - skip silently
   }
 }
 

@@ -988,7 +988,7 @@ export const locations = [
     <h2>Where an SEO services company in Delhi starts</h2>
     <p>
     As an SEO services company in Delhi, we begin with an audit and a clear plan for your top
-    services. Delhi NCR buyers often compare multiple vendors before they call—so we align service
+    services. Delhi NCR buyers often compare multiple vendors before they call-so we align service
     pages, local signals, and technical health before scaling content or links.
     </p>
     <p>

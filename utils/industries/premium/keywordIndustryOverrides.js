@@ -12,7 +12,7 @@ export const optometristSeoPremium = {
     h1: 'SEO for Optometrists That Brings Patients to Your Practice',
     paragraphs: [
       'Patients search for eye exams, vision care, and specialty treatments before they book. SEO for optometrists helps your practice appear in local map results and organic listings when those searches happen.',
-      'We build compliant, patient-friendly pages for services, locations, and FAQs—aligned with local SEO and Google Business Profile best practices for eye care providers.',
+      'We build compliant, patient-friendly pages for services, locations, and FAQs-aligned with local SEO and Google Business Profile best practices for eye care providers.',
     ],
   },
   semanticTopics: {
@@ -28,7 +28,7 @@ export const optometristSeoPremium = {
       {
         title: 'Healthcare content SEO',
         description:
-          'Service pages and FAQs explain treatments in plain language—useful for patients and search engines without medical claims you cannot support.',
+          'Service pages and FAQs explain treatments in plain language-useful for patients and search engines without medical claims you cannot support.',
       },
       {
         title: 'Google Business Profile for clinics',
@@ -38,7 +38,7 @@ export const optometristSeoPremium = {
       {
         title: 'Patient-focused content',
         description:
-          'Content answers common questions about appointments, insurance, and services—reducing friction before the first visit.',
+          'Content answers common questions about appointments, insurance, and services-reducing friction before the first visit.',
       },
     ],
   },
@@ -69,7 +69,7 @@ export const wineriesSeoPremium = {
   hero: {
     h1: 'SEO for Wineries',
     paragraphs: [
-      'Winery customers search for tastings, tours, wine clubs, and regional wine experiences before they visit or buy. Winery SEO connects those high-intent searches to your brand—not generic wine blogs.',
+      'Winery customers search for tastings, tours, wine clubs, and regional wine experiences before they visit or buy. Winery SEO connects those high-intent searches to your brand-not generic wine blogs.',
       'We optimize vineyard and winery websites for local discovery, product visibility, and seasonal campaigns while keeping content authentic and useful for wine enthusiasts.',
     ],
   },
@@ -81,7 +81,7 @@ export const wineriesSeoPremium = {
       {
         heading: 'Why Wineries Need SEO',
         paragraphs: [
-          'Most wine buyers start online—searching for wineries near them, regional wine routes, or specific varietals before they book a tasting or place an order. Without winery SEO, those visits go to competitors with stronger local and organic visibility.',
+          'Most wine buyers start online-searching for wineries near them, regional wine routes, or specific varietals before they book a tasting or place an order. Without winery SEO, those visits go to competitors with stronger local and organic visibility.',
           'SEO for wineries compounds over time: each optimized service page, event listing, and regional guide builds authority that supports both map pack results and commercial wine queries.',
         ],
       },
@@ -89,7 +89,7 @@ export const wineriesSeoPremium = {
         heading: 'Local SEO for Wineries',
         paragraphs: [
           'Tasting rooms and vineyard estates depend on regional discovery. Local SEO for wineries aligns Google Business Profile categories, hours, photos, and review responses with the experiences you actually offer.',
-          'We build location and experience pages that capture "wineries near me," wine trail, and regional tourism searches—without thin duplicate templates that hurt rankings.',
+          'We build location and experience pages that capture "wineries near me," wine trail, and regional tourism searches-without thin duplicate templates that hurt rankings.',
         ],
       },
       {
@@ -103,7 +103,7 @@ export const wineriesSeoPremium = {
         heading: 'Ecommerce SEO for Wineries',
         paragraphs: [
           'Direct-to-consumer wine sales need compliant product pages, category architecture, and structured data that support commercial queries. Ecommerce SEO for wineries connects catalog pages to seasonal campaigns and email capture.',
-          'We integrate with your store platform—WooCommerce or custom—to fix crawl issues, optimize titles and meta for product discovery, and align paid and organic landing pages.',
+          'We integrate with your store platform-WooCommerce or custom-to fix crawl issues, optimize titles and meta for product discovery, and align paid and organic landing pages.',
         ],
       },
       {
@@ -123,7 +123,7 @@ export const wineriesSeoPremium = {
       {
         title: 'SEO for wineries',
         description:
-          'Brand and regional queries need clear service pages for tastings, events, and wine club sign-ups—not only homepage copy.',
+          'Brand and regional queries need clear service pages for tastings, events, and wine club sign-ups-not only homepage copy.',
       },
       {
         title: 'Local SEO for wineries',
@@ -179,8 +179,8 @@ export const accountantsSeoPremium = {
   hero: {
     h1: 'SEO for Accountants That Brings Qualified Client Enquiries',
     paragraphs: [
-      'Business owners search for accountants, tax advisors, and bookkeeping services before they book a consultation. Accountants SEO helps your firm appear when those high-intent searches happen—in local map results and organic listings.',
-      'We build compliant, professional pages for services, industries served, and FAQs—aligned with local SEO and Google Business Profile best practices for accounting practices.',
+      'Business owners search for accountants, tax advisors, and bookkeeping services before they book a consultation. Accountants SEO helps your firm appear when those high-intent searches happen-in local map results and organic listings.',
+      'We build compliant, professional pages for services, industries served, and FAQs-aligned with local SEO and Google Business Profile best practices for accounting practices.',
     ],
   },
   semanticTopics: {
@@ -201,7 +201,7 @@ export const accountantsSeoPremium = {
       {
         title: 'Compliance-aware content',
         description:
-          'Professional copy that explains services clearly without misleading claims—essential for YMYL financial topics.',
+          'Professional copy that explains services clearly without misleading claims-essential for YMYL financial topics.',
       },
       {
         title: 'Google Business Profile for firms',
@@ -238,7 +238,7 @@ export const doctorPhysicianSeoPremium = {
     h1: 'SEO for Doctors and Physicians Who Need Patient Discovery',
     paragraphs: [
       'Patients search for specialists, primary care, and procedure-specific care before they book. Physician SEO helps your practice appear in local map results and organic listings when those searches happen.',
-      'We build compliant, patient-friendly pages for services, locations, and FAQs—aligned with local SEO, Google Business Profile, and healthcare content standards.',
+      'We build compliant, patient-friendly pages for services, locations, and FAQs-aligned with local SEO, Google Business Profile, and healthcare content standards.',
     ],
   },
   semanticTopics: {
@@ -254,7 +254,7 @@ export const doctorPhysicianSeoPremium = {
       {
         title: 'Healthcare content SEO',
         description:
-          'Service and condition pages explain care in plain language—useful for patients and search engines without unsupported medical claims.',
+          'Service and condition pages explain care in plain language-useful for patients and search engines without unsupported medical claims.',
       },
       {
         title: 'Google Business Profile for clinics',

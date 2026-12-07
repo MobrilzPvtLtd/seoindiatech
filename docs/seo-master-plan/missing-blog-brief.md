@@ -10,11 +10,11 @@
 
 ## Recommended Title
 
-**Google Core Update (May 2026): SEO, Content Strategy & Agentic AI — What Businesses Should Know**
+**Google Core Update (May 2026): SEO, Content Strategy & Agentic AI - What Businesses Should Know**
 
 ## Search Intent
 
-Informational / commercial investigation — readers want to understand whether the May 2026 core update affects their rankings, how to adjust content strategy, and what “agentic AI” means for SEO workflows.
+Informational / commercial investigation - readers want to understand whether the May 2026 core update affects their rankings, how to adjust content strategy, and what “agentic AI” means for SEO workflows.
 
 ## Primary Topic
 
@@ -34,7 +34,7 @@ Google core update implications for SEO and content strategy in an agentic AI se
 ### H2: What is a Google core update?
 - H3: How core updates differ from other algorithm changes
 
-### H2: May 2026 update — what we know (and what requires verification)
+### H2: May 2026 update - what we know (and what requires verification)
 - H3: Official Google documentation and Search Console signals
 - H3: What to avoid claiming without sources
 

@@ -1,8 +1,8 @@
-# Phase 9B — E-commerce SEO Implementation Report
+# Phase 9B - E-commerce SEO Implementation Report
 
 **Date:** 2026-08-12  
 **URL:** https://www.seoindiatech.com/services/e-commerce-seo  
-**Scope:** Phase 9A approved tightening only — title/H1/meta preserved
+**Scope:** Phase 9A approved tightening only - title/H1/meta preserved
 
 ---
 
@@ -93,7 +93,7 @@ No Shopify-specific claims added.
 | BreadcrumbList | Preserved |
 | WebPage | Preserved |
 | Service | Preserved (`serviceType: E-Commerce SEO`) |
-| FAQPage | Updated — 8 items from `PAGE_FAQS.ecommerceSeo` |
+| FAQPage | Updated - 8 items from `PAGE_FAQS.ecommerceSeo` |
 | HowTo | Preserved (9 steps) |
 | Product | **Not added** |
 
@@ -102,16 +102,16 @@ No Shopify-specific claims added.
 ## Build
 
 ```
-npm run build — PASSED
+npm run build - PASSED
 120 pages generated
-Sitemap validation — 115 URLs passed
+Sitemap validation - 115 URLs passed
 ```
 
 ---
 
 ## Production QA
 
-### Local QA — pre-deploy
+### Local QA - pre-deploy
 
 | Check | Result |
 |-------|--------|
@@ -121,7 +121,7 @@ Sitemap validation — 115 URLs passed
 | Checklist link | ✅ |
 | Parent/sibling links | ✅ |
 
-### Production (`scripts/audit-ecommerce-seo-live.mjs` — validated 2026-08-12)
+### Production (`scripts/audit-ecommerce-seo-live.mjs` - validated 2026-08-12)
 
 | Check | Result |
 |-------|--------|
@@ -156,9 +156,9 @@ Sitemap validation — 115 URLs passed
 
 ## Remaining Issues
 
-1. Generic editorial/pillar template blocks — not rewritten in 9B.
-2. Generic case study title — optional future override.
-3. Title/H1 agency-first wording — preserved per locked scope.
+1. Generic editorial/pillar template blocks - not rewritten in 9B.
+2. Generic case study title - optional future override.
+3. Title/H1 agency-first wording - preserved per locked scope.
 
 ---
 

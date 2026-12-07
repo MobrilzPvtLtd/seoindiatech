@@ -1,7 +1,7 @@
-# Link Prospect Scoring Model — SEO India Tech
+# Link Prospect Scoring Model - SEO India Tech
 
 **Date:** 2026-07-30  
-**Purpose:** Qualify outreach targets before any contact — reject spam, prioritize editorial value.
+**Purpose:** Qualify outreach targets before any contact - reject spam, prioritize editorial value.
 
 ---
 
@@ -29,7 +29,7 @@ Each prospect receives one rating:
 | **Organic traffic signals** | 10% | Consistent traffic (Ahrefs/Semrush) | Near zero |
 | **Link placement quality** | 5% | In-content editorial | Footer/sidebar link farm |
 | **Brand value** | 5% | Builds trust, right audience | Damages brand association |
-| **Spam risk (inverse)** | — | Clean profile | PBN/spam indicators |
+| **Spam risk (inverse)** | - | Clean profile | PBN/spam indicators |
 
 **Weighted average → map to HIGH/MEDIUM/LOW/REJECT**
 
@@ -58,7 +58,7 @@ Each prospect receives one rating:
 
 ## Sample Scored Prospects
 
-*Illustrative — verify live before outreach.*
+*Illustrative - verify live before outreach.*
 
 ### HIGH prospects
 

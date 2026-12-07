@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase: Sitemap + URL Architecture Audit (audit-only — no site changes).
+ * Phase: Sitemap + URL Architecture Audit (audit-only - no site changes).
  * Outputs: seo-audit/sitemap-audit.md, seo-audit/url-inventory.csv
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'fs'
@@ -212,17 +212,17 @@ function priorityFor(path) {
 
 function actionFor(path, cityAudit) {
   if (path === '/') return 'Maintain SEO Company India positioning'
-  if (path === '/services/seo') return 'Primary commercial SEO hub — strongest internal links'
+  if (path === '/services/seo') return 'Primary commercial SEO hub - strongest internal links'
   if (path.startsWith('/seo-services/')) {
     const loc = allLocations.find((l) => l.slug === path.replace('/seo-services/', ''))
     return cityAudit[loc?.slug] || 'Audit city uniqueness before optimization'
   }
-  if (path === '/industries/wineries-seo') return 'Optimize existing — GSC visibility'
+  if (path === '/industries/wineries-seo') return 'Optimize existing - GSC visibility'
   if (['optometrist-seo', 'accountants-seo', 'doctor-physician-seo'].some((s) => path.endsWith(s)))
-    return 'Optimize existing industry page — GSC visibility'
+    return 'Optimize existing industry page - GSC visibility'
   if (path.startsWith('/industries/')) return 'Audit template depth + internal links'
   if (path.startsWith('/blog/')) return 'Map to parent service; no new blogs'
-  if (path === '/contact-us') return 'Enquiry-only — do not noindex'
+  if (path === '/contact-us') return 'Enquiry-only - do not noindex'
   return 'Monitor'
 }
 
@@ -258,10 +258,10 @@ for (const loc of allLocations) {
   const isTemplate = extraText.includes(`buildCityPage(\n    '${loc.city}'`) || extraText.includes(`buildCityPage(\n    "${loc.city}"`)
   const uniqueContent = loc.pageContent && loc.pageContent.length > 800 && !isTemplate
   cityAudit[loc.slug] = isTemplate
-    ? 'TEMPLATE — thin/doorway risk; audit before optimize (do not delete)'
+    ? 'TEMPLATE - thin/doorway risk; audit before optimize (do not delete)'
     : uniqueContent
-      ? 'UNIQUE long-form — lower thin risk; still audit cannibalisation vs /services/seo'
-      : 'MEDIUM — partial unique content; audit local proof and differentiation'
+      ? 'UNIQUE long-form - lower thin risk; still audit cannibalisation vs /services/seo'
+      : 'MEDIUM - partial unique content; audit local proof and differentiation'
 }
 
 const futureLastmods = []
@@ -342,7 +342,7 @@ function buildAuditMarkdown() {
   push('')
   push(`**Site:** ${BASE}`)
   push(`**Audit date:** ${AUDIT_DATE}`)
-  push('**Phase:** AUDIT ONLY — no URLs deleted, no noindex, no redirects, no URL structure changes.')
+  push('**Phase:** AUDIT ONLY - no URLs deleted, no noindex, no redirects, no URL structure changes.')
   push('')
   push('---')
   push('')
@@ -380,13 +380,13 @@ function buildAuditMarkdown() {
     push('**Canonical notes:**')
     canonicalIssues.slice(0, 10).forEach((c) => push(`- ${c.path}: live canonical ${c.canonical}`))
   } else {
-    push('**Canonical:** All checked URLs self-canonical or match expected path (homepage apex without trailing slash — sitewide pattern).')
+    push('**Canonical:** All checked URLs self-canonical or match expected path (homepage apex without trailing slash - sitewide pattern).')
   }
 
   push('')
   push('---')
   push('')
-  push('## 2. lastmod audit — CRITICAL')
+  push('## 2. lastmod audit - CRITICAL')
   push('')
   push('**Rule:** lastmod must reflect actual content modification, never future publishing schedules.')
   push('')
@@ -397,16 +397,16 @@ function buildAuditMarkdown() {
   push('| Path | lastmod in sitemap | Issue |')
   push('|------|-------------------|-------|')
   futureLastmods.forEach((f) => {
-    push(`| ${f.path} | ${f.date} | **Future date** — from blogCatalog.datePublished |`)
+    push(`| ${f.path} | ${f.date} | **Future date** - from blogCatalog.datePublished |`)
   })
   push('')
   push('**Root cause:** utils/sitemapBuilder.js maps blog slugs to BLOG_CATALOG.datePublished. Staggered future dates are editorial calendar, not modification timestamps.')
   push('')
-  push('**Pages without lastmod:** All non-blog URLs — no lastmod tag. Acceptable; omitting is better than false dates.')
+  push('**Pages without lastmod:** All non-blog URLs - no lastmod tag. Acceptable; omitting is better than false dates.')
   push('')
   push('### Recommended lastmod implementation (document only)')
   push('')
-  push('1. Remove future datePublished from sitemap — use dateModified on real edits, or omit lastmod.')
+  push('1. Remove future datePublished from sitemap - use dateModified on real edits, or omit lastmod.')
   push('2. Never set lastmod on sitemap regeneration alone.')
   push('3. Blog: lastmod only if datePublished <= today or dateModified is set.')
   push('4. Premium pages: optional content version metadata when override files change.')
@@ -445,21 +445,21 @@ function buildAuditMarkdown() {
   push('')
   push('## 5. City page audit')
   push('')
-  push('**Do not delete or noindex** — recommendations only.')
+  push('**Do not delete or noindex** - recommendations only.')
   push('')
   push('| City | Slug | Content type | Thin risk | Recommendation |')
   push('|------|------|--------------|-----------|----------------|')
   allLocations.forEach((loc) => {
     const isTemplate = extraText.includes(`'${loc.city}'`) && extraText.includes('buildCityPage')
-    const risk = isTemplate ? 'HIGH — template' : loc.pageContent?.length > 1500 ? 'LOW' : 'MEDIUM'
+    const risk = isTemplate ? 'HIGH - template' : loc.pageContent?.length > 1500 ? 'LOW' : 'MEDIUM'
     push(`| ${loc.city} | ${loc.slug} | ${isTemplate ? 'buildCityPage template' : 'Custom block'} | ${risk} | ${cityAudit[loc.slug]} |`)
   })
 
   push('')
   push('### City cross-findings')
   push('')
-  push('- Bangalore, Chennai, Kolkata, Gurgaon: identical buildCityPage() template — doorway/thin risk.')
-  push('- Chandigarh, Hyderabad, Jaipur, Mumbai, Pune, Noida, Delhi: longer custom content — lower thin risk.')
+  push('- Bangalore, Chennai, Kolkata, Gurgaon: identical buildCityPage() template - doorway/thin risk.')
+  push('- Chandigarh, Hyderabad, Jaipur, Mumbai, Pune, Noida, Delhi: longer custom content - lower thin risk.')
   push('- No unique local case studies in codebase for any city.')
   push('- Cannibalisation risk MEDIUM vs /services/seo and /services/local-seo-service.')
   push('- Delhi/Noida have stronger title differentiation.')
@@ -471,9 +471,9 @@ function buildAuditMarkdown() {
   push('')
   push(`**Total:** ${paths.filter((p) => p.startsWith('/industries/')).length} industry URLs`)
   push('')
-  push('**Priority (GSC):** wineries-seo, optometrist-seo, accountants-seo, doctor-physician-seo — custom keywordIndustryOverrides.')
+  push('**Priority (GSC):** wineries-seo, optometrist-seo, accountants-seo, doctor-physician-seo - custom keywordIndustryOverrides.')
   push('')
-  push(`**Remaining ~${paths.filter((p) => p.startsWith('/industries/')).length - 4} pages:** premium template — optimize only where GSC shows demand; do not create new industry URLs without mapping gap.`)
+  push(`**Remaining ~${paths.filter((p) => p.startsWith('/industries/')).length - 4} pages:** premium template - optimize only where GSC shows demand; do not create new industry URLs without mapping gap.`)
 
   push('')
   push('---')
@@ -529,7 +529,7 @@ function buildAuditMarkdown() {
   push('')
   push('---')
   push('')
-  push('*Generated by scripts/generate-sitemap-url-audit.mjs — audit only, no site modifications.*')
+  push('*Generated by scripts/generate-sitemap-url-audit.mjs - audit only, no site modifications.*')
 
   return lines.join('\n')
 }

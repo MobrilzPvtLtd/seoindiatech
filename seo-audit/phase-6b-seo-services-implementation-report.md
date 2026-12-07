@@ -1,8 +1,8 @@
-# Phase 6b — SEO Services Page Implementation Report
+# Phase 6b - SEO Services Page Implementation Report
 
 **Date:** 2026-08-12  
 **URL:** https://www.seoindiatech.com/services/seo  
-**Scope:** Phase 6A approved fixes only — no title/H1 repositioning
+**Scope:** Phase 6A approved fixes only - no title/H1 repositioning
 
 ---
 
@@ -25,7 +25,7 @@
 | Before (live Phase 6A) | After (local QA) |
 |------------------------|------------------|
 | H2: What seo services does SEO India Tech **provide?** (`answerFirst`) | H2: What SEO services does SEO India Tech **provide?** (single block) |
-| H2: What seo services does SEO India Tech **offer?** (`whySeoMatters.geoAnswer`) | **Removed** — `suppressGeoAnswer: true` on SEO hub |
+| H2: What seo services does SEO India Tech **offer?** (`whySeoMatters.geoAnswer`) | **Removed** - `suppressGeoAnswer: true` on SEO hub |
 
 `quickAnswerDuplicateRemoved`: **true** (1 quick-answer H2 only)
 
@@ -51,8 +51,8 @@ Existing links in services grid and internal-links band preserved.
 | | Before | After |
 |---|--------|-------|
 | **Source** | Hard-coded 6-item array in `seoHubExpandedContent.faq` | `PAGE_FAQS.seoHub` via `buildPremiumHubContent` |
-| **Visible FAQ component** | `PremiumFaq` → `content.faq.items` | Same path — now receives `PAGE_FAQS.seoHub` |
-| **JSON-LD FAQPage** | `PremiumServiceSchema` → `content.faq.items` | Same path — same array |
+| **Visible FAQ component** | `PremiumFaq` → `content.faq.items` | Same path - now receives `PAGE_FAQS.seoHub` |
+| **JSON-LD FAQPage** | `PremiumServiceSchema` → `content.faq.items` | Same path - same array |
 | **Duplicate FAQPage blocks** | 1 (VisibleFaq `showSchema={false}`) | 1 (unchanged) |
 
 ---
@@ -65,7 +65,7 @@ Existing links in services grid and internal-links band preserved.
 
 ## 6. FAQ Schema Count
 
-**8** — matches `PAGE_FAQS.seoHub`
+**8** - matches `PAGE_FAQS.seoHub`
 
 Schema questions:
 
@@ -89,7 +89,7 @@ Schema questions:
 | BreadcrumbList | Preserved |
 | WebPage | Preserved |
 | Service | Preserved (`name: SEO Services in India`) |
-| FAQPage | Updated — 8 questions from `PAGE_FAQS.seoHub` |
+| FAQPage | Updated - 8 questions from `PAGE_FAQS.seoHub` |
 | HowTo | Preserved (9-step process) |
 
 No fake ratings/reviews added. Single FAQPage block.
@@ -99,14 +99,14 @@ No fake ratings/reviews added. Single FAQPage block.
 ## 8. Build Result
 
 ```
-npm run build — PASSED
+npm run build - PASSED
 120 pages generated
-Sitemap validation — 115 URLs passed
+Sitemap validation - 115 URLs passed
 ```
 
 ---
 
-## 9. SEO QA Result (local — `scripts/audit-seo-services-local.mjs`)
+## 9. SEO QA Result (local - `scripts/audit-seo-services-local.mjs`)
 
 | Check | Result |
 |-------|--------|
@@ -128,10 +128,10 @@ Sitemap validation — 115 URLs passed
 
 ## 10. Remaining Issues
 
-1. **Production deploy pending** — run `node scripts/audit-seo-services-live.mjs` after deploy to confirm live parity.
-2. **Homepage FAQ** — still 12 schema vs 13 source (separate from Phase 6b; same single-source principle applies).
-3. **Content SEO / AI SEO pillars** — no `href` added (out of Phase 6b scope; only four priority child URLs required).
-4. **“All SEO Services” section label** — still lists child services (Phase 6A P2; not changed in 6b).
+1. **Production deploy pending** - run `node scripts/audit-seo-services-live.mjs` after deploy to confirm live parity.
+2. **Homepage FAQ** - still 12 schema vs 13 source (separate from Phase 6b; same single-source principle applies).
+3. **Content SEO / AI SEO pillars** - no `href` added (out of Phase 6b scope; only four priority child URLs required).
+4. **“All SEO Services” section label** - still lists child services (Phase 6A P2; not changed in 6b).
 
 ---
 

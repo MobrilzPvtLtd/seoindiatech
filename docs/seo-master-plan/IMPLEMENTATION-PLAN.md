@@ -18,7 +18,7 @@
 
 ---
 
-## 2. URLs to CHANGE (path stays the same — content/metadata/links only)
+## 2. URLs to CHANGE (path stays the same - content/metadata/links only)
 
 | URL | Change type | Summary |
 |-----|-------------|---------|
@@ -40,15 +40,15 @@
 
 **URLs explicitly NOT changing path:**
 
-- `/services/woocommerce-seo` — remains 301 alias only  
-- `/services/seo-web-design` — remains 301 alias only  
-- `/locations/noida`, `/locations/delhi` — remain 301 aliases only  
+- `/services/woocommerce-seo` - remains 301 alias only  
+- `/services/seo-web-design` - remains 301 alias only  
+- `/locations/noida`, `/locations/delhi` - remain 301 aliases only  
 - No new city pages  
 - No new industry duplicates for winery/optometrist  
 
 ---
 
-## 3. Redirects — EXISTING (already in codebase)
+## 3. Redirects - EXISTING (already in codebase)
 
 These are **already configured** in `next.config.mjs`. **No change planned** unless audit finds errors.
 
@@ -69,11 +69,11 @@ These are **already configured** in `next.config.mjs`. **No change planned** unl
 
 ---
 
-## 4. Redirects — PLANNED TO ADD
+## 4. Redirects - PLANNED TO ADD
 
 | Source | Destination | Type | Reason |
 |--------|-------------|------|--------|
-| **None** | — | — | Architecture uses canonical URLs + existing aliases above. `/services/technical-seo` is a **new live URL**, not a redirect target from another path. |
+| **None** | - | - | Architecture uses canonical URLs + existing aliases above. `/services/technical-seo` is a **new live URL**, not a redirect target from another path. |
 
 **Not planned:** Redirecting `/services/seo` or `/contact-us` to other URLs.
 
@@ -86,7 +86,7 @@ These are **already configured** in `next.config.mjs`. **No change planned** unl
 | File | Purpose |
 |------|---------|
 | `pages/services/technical-seo/index.js` | Technical SEO service route |
-| `utils/industries/premium/keywordIndustryOverrides.js` | *(exists)* — expand if needed |
+| `utils/industries/premium/keywordIndustryOverrides.js` | *(exists)* - expand if needed |
 | `docs/seo-master-plan/SEO-IMPLEMENTATION-REPORT.md` | Post-implementation report |
 | `docs/seo-master-plan/audit-reports/` | Updated audit JSON outputs |
 

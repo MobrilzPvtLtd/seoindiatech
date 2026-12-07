@@ -113,9 +113,9 @@ function countLegacyBlocks(slug) {
 function evaluatePage(path) {
   const excel = excelByPath.get(path) || {}
   const pageType = excel['Page Type'] || inferPageType(path)
-  const primaryKeyword = excel['Primary Keyword / Topic'] || '—'
-  const secondaryKeywords = excel['Secondary Keywords'] || '—'
-  const intent = excel['Search Intent'] || '—'
+  const primaryKeyword = excel['Primary Keyword / Topic'] || '-'
+  const secondaryKeywords = excel['Secondary Keywords'] || '-'
+  const intent = excel['Search Intent'] || '-'
   const priority = inferPriority(path)
 
   let contentQuality = 'Good'
@@ -152,14 +152,14 @@ function evaluatePage(path) {
       action = 'KEEP'
       if (['seo-healthcare-businesses-europe', 'seo-law-firms-complete-guide'].includes(slug)) {
         eeAt = 'Needs reviewer verification'
-        notes.push('YMYL topic — author/reviewer credentials should be verified')
+        notes.push('YMYL topic - author/reviewer credentials should be verified')
       }
     }
 
     for (const pair of CANNIBALIZATION_PAIRS) {
       if (pair.includes(path)) {
         cannibalRisk = 'Medium'
-        notes.push('Overlaps with related AI Overview article — different intent recommended')
+        notes.push('Overlaps with related AI Overview article - different intent recommended')
       }
     }
   }
@@ -188,7 +188,7 @@ function evaluatePage(path) {
     topicalDepth = 'Moderate'
     thinRisk = 'Low'
     action = 'KEEP'
-    notes.push('City pages use locations.js local context — verify facts per city')
+    notes.push('City pages use locations.js local context - verify facts per city')
     duplicateRisk = 'Medium'
     notes.push('Template-based; uniqueness depends on local data fields')
   }
@@ -237,7 +237,7 @@ function evaluatePage(path) {
     primaryKeyword,
     secondaryKeywords,
     contentQuality,
-    searchIntentMatch: intent !== '—' ? 'Aligned' : 'Review',
+    searchIntentMatch: intent !== '-' ? 'Aligned' : 'Review',
     originality,
     topicalDepth,
     eeAt,
@@ -249,7 +249,7 @@ function evaluatePage(path) {
     cannibalRisk,
     priority,
     action,
-    notes: notes.join('; ') || '—',
+    notes: notes.join('; ') || '-',
   }
 }
 
@@ -269,7 +269,7 @@ const actionCounts = audits.reduce((acc, a) => {
   return acc
 }, {})
 
-const md = `# Content Audit — Phase 5
+const md = `# Content Audit - Phase 5
 
 Generated: ${new Date().toISOString().slice(0, 10)}
 
@@ -306,7 +306,7 @@ ${audits.map(row).join('\n')}
 
 | URL | Notes |
 |-----|-------|
-${missingExcel.map((p) => `| ${p} | See missing-blog-brief.md — STATUS: WAITING FOR APPROVAL |`).join('\n')}
+${missingExcel.map((p) => `| ${p} | See missing-blog-brief.md - STATUS: WAITING FOR APPROVAL |`).join('\n')}
 
 ## Audit Methodology
 

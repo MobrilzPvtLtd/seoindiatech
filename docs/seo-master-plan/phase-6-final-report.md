@@ -1,7 +1,7 @@
-# Phase 6 Final Report — Authority Building, Off-Page SEO & Link Acquisition
+# Phase 6 Final Report - Authority Building, Off-Page SEO & Link Acquisition
 
 **Date:** 2026-07-30  
-**Status:** Complete — **strategy and prospecting only** (no outreach sent, no links built)  
+**Status:** Complete - **strategy and prospecting only** (no outreach sent, no links built)  
 **Phase 7:** Not started (awaiting approval)
 
 ---
@@ -10,12 +10,12 @@
 
 | Dimension | Assessment |
 |-----------|------------|
-| **On-site authority** | **Strong** — 113 URLs, premium service/industry templates, 28 blogs, topic clusters, `llms.txt`, AI layer (Phases 4–5) |
-| **Off-site authority** | **Early stage** — open branded search shows primarily owned properties; no major third-party editorial citations confirmed |
-| **Entity consistency** | **Good** — Organization schema, NAP in `siteConfig.js`, social `sameAs` profiles |
-| **Quantitative backlinks** | **DATA REQUIRED** — GSC + Ahrefs export needed for referring domain count, DR, anchor distribution |
+| **On-site authority** | **Strong** - 113 URLs, premium service/industry templates, 28 blogs, topic clusters, `llms.txt`, AI layer (Phases 4–5) |
+| **Off-site authority** | **Early stage** - open branded search shows primarily owned properties; no major third-party editorial citations confirmed |
+| **Entity consistency** | **Good** - Organization schema, NAP in `siteConfig.js`, social `sameAs` profiles |
+| **Quantitative backlinks** | **DATA REQUIRED** - GSC + Ahrefs export needed for referring domain count, DR, anchor distribution |
 
-**Conclusion:** SEO India Tech has built a solid **content and technical foundation** for link earning. Off-page authority lags on-site investment — typical for a site prioritizing content architecture first.
+**Conclusion:** SEO India Tech has built a solid **content and technical foundation** for link earning. Off-page authority lags on-site investment - typical for a site prioritizing content architecture first.
 
 ---
 
@@ -24,10 +24,10 @@
 | Category | Status |
 |----------|--------|
 | High-authority editorial (DR 50+) | **None confirmed** in public research |
-| Industry-relevant domains | **Unverified** — pending export |
-| Local/regional (.in, Noida) | **Unverified** — pending GBP/directory audit |
-| Owned social (nofollow) | LinkedIn, Facebook, Instagram, X — present |
-| Toxic/spam domains | **No audit data** — framework in `authority-audit.md` |
+| Industry-relevant domains | **Unverified** - pending export |
+| Local/regional (.in, Noida) | **Unverified** - pending GBP/directory audit |
+| Owned social (nofollow) | LinkedIn, Facebook, Instagram, X - present |
+| Toxic/spam domains | **No audit data** - framework in `authority-audit.md` |
 
 **Immediate action:** Export GSC "Top linking sites" and score inbound domains using `link-prospect-scoring.md`.
 
@@ -128,7 +128,7 @@ Process: [`unlinked-mentions.md`](./unlinked-mentions.md)
 
 | Status |
 |--------|
-| **Not started** — requires Ahrefs broken outbound research on SEO resource pages |
+| **Not started** - requires Ahrefs broken outbound research on SEO resource pages |
 
 **Process defined** in `digital-pr-strategy.md`. First target asset: Technical SEO Checklist replacing outdated third-party checklists.
 
@@ -166,8 +166,8 @@ Process: [`unlinked-mentions.md`](./unlinked-mentions.md)
 | Opportunity | Notes |
 |-------------|-------|
 | Google Business Profile | Verify listing, NAP match with schema |
-| Noida / NCR business chambers | Membership — legitimate only |
-| Local startup media (YourStory, Inc42) | Factual milestones only — no fabricated awards |
+| Noida / NCR business chambers | Membership - legitimate only |
+| Local startup media (YourStory, Inc42) | Factual milestones only - no fabricated awards |
 | Client local businesses | Credit links with permission |
 
 **Reject:** Fake local listings, duplicate GBP, misleading addresses.

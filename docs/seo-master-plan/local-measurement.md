@@ -6,7 +6,7 @@
 
 ## Scope
 
-Measure local SEO performance across **11 city pages**, Local SEO service page, and GBP optimization page — without inventing GBP data.
+Measure local SEO performance across **11 city pages**, Local SEO service page, and GBP optimization page - without inventing GBP data.
 
 ---
 
@@ -105,6 +105,6 @@ Classify as **LOCAL** in query-classification.md.
 
 ## Baseline
 
-**BASELINE DATA REQUIRED** — populate after GSC/GA4 access.
+**BASELINE DATA REQUIRED** - populate after GSC/GA4 access.
 
 See `local-seo-dashboard.md` (Phase 8) for KPI framework.

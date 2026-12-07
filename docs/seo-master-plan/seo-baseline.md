@@ -15,22 +15,22 @@ Record starting metrics before measuring Phase 9+ progress. **Do not invent valu
 
 | Metric | Value | Date Captured | Source | Status |
 |--------|-------|---------------|--------|--------|
-| Organic clicks (28d) | — | — | GSC | BASELINE DATA REQUIRED |
-| Impressions (28d) | — | — | GSC | BASELINE DATA REQUIRED |
-| CTR (28d) | — | — | GSC | BASELINE DATA REQUIRED |
-| Average position (28d) | — | — | GSC | BASELINE DATA REQUIRED |
-| Organic sessions (28d) | — | — | GA4 | BASELINE DATA REQUIRED |
-| Leads — form_submit (28d) | — | — | GA4 | BASELINE DATA REQUIRED |
-| Leads — phone_click (28d) | — | — | GA4 | BASELINE DATA REQUIRED |
-| Leads — whatsapp_click (28d) | — | — | GA4 | BASELINE DATA REQUIRED |
-| Conversion rate | — | — | GA4 | BASELINE DATA REQUIRED |
-| Indexed pages | — | — | GSC | BASELINE DATA REQUIRED |
-| Referring domains | — | — | Ahrefs/Moz | BASELINE DATA REQUIRED |
-| AI referral sessions (28d) | — | — | GA4 | BASELINE DATA REQUIRED |
+| Organic clicks (28d) | - | - | GSC | BASELINE DATA REQUIRED |
+| Impressions (28d) | - | - | GSC | BASELINE DATA REQUIRED |
+| CTR (28d) | - | - | GSC | BASELINE DATA REQUIRED |
+| Average position (28d) | - | - | GSC | BASELINE DATA REQUIRED |
+| Organic sessions (28d) | - | - | GA4 | BASELINE DATA REQUIRED |
+| Leads - form_submit (28d) | - | - | GA4 | BASELINE DATA REQUIRED |
+| Leads - phone_click (28d) | - | - | GA4 | BASELINE DATA REQUIRED |
+| Leads - whatsapp_click (28d) | - | - | GA4 | BASELINE DATA REQUIRED |
+| Conversion rate | - | - | GA4 | BASELINE DATA REQUIRED |
+| Indexed pages | - | - | GSC | BASELINE DATA REQUIRED |
+| Referring domains | - | - | Ahrefs/Moz | BASELINE DATA REQUIRED |
+| AI referral sessions (28d) | - | - | GA4 | BASELINE DATA REQUIRED |
 
 ---
 
-## Site Inventory Baseline (Static — Captured Phase 9)
+## Site Inventory Baseline (Static - Captured Phase 9)
 
 | Item | Value | Source |
 |------|-------|--------|

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Phase 7 technical SEO audit — static analysis + sitemap/robots validation.
+ * Phase 7 technical SEO audit - static analysis + sitemap/robots validation.
  * Run: npm run seo:audit-technical
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'fs'
@@ -93,7 +93,7 @@ for (const src of redirectSources) {
   if (liveSet.has(src.replace(/\/$/, ''))) {
     addIssue(src, 'Redirect source also in sitemap', 'HIGH', 'Remove from sitemap (redirect-only URL)', 'PASS')
   } else {
-    addIssue(src, 'Redirect configured (not in sitemap)', 'LOW', 'No action — correct', 'PASS')
+    addIssue(src, 'Redirect configured (not in sitemap)', 'LOW', 'No action - correct', 'PASS')
   }
 }
 
@@ -113,7 +113,7 @@ for (const path of livePaths) {
 }
 const nonBlogWithLastmod = livePaths.filter((p) => !p.startsWith('/blog/') && getLastmodForPath(p))
 if (nonBlogWithLastmod.length === 0) {
-  addIssue('sitemap.xml', 'Non-blog URLs omit lastmod (correct — no fake build timestamps)', 'LOW', 'Add lastmod only when content materially changes', 'FIXED')
+  addIssue('sitemap.xml', 'Non-blog URLs omit lastmod (correct - no fake build timestamps)', 'LOW', 'Add lastmod only when content materially changes', 'FIXED')
 }
 
 // --- robots.txt ---
@@ -122,13 +122,13 @@ if (!/Sitemap:\s*https:\/\/www\.seoindiatech\.com\/sitemap\.xml/.test(robots)) {
   addIssue('robots.txt', 'Missing sitemap directive', 'CRITICAL', 'Add Sitemap URL', 'OPEN')
 }
 if (/Disallow:\s*\/api\//.test(robots)) {
-  addIssue('robots.txt', '/api/ disallowed', 'LOW', 'Correct — API routes blocked', 'PASS')
+  addIssue('robots.txt', '/api/ disallowed', 'LOW', 'Correct - API routes blocked', 'PASS')
 }
 if (/Disallow:\s*\/new/.test(robots) && /Disallow:\s*\/old/.test(robots)) {
-  addIssue('robots.txt', '/new and /old disallowed', 'LOW', 'Correct — legacy routes blocked', 'PASS')
+  addIssue('robots.txt', '/new and /old disallowed', 'LOW', 'Correct - legacy routes blocked', 'PASS')
 }
 if (!/Disallow:\s*\/_next\//.test(robots)) {
-  addIssue('robots.txt', '_next not explicitly disallowed', 'LOW', 'Optional — Google generally handles static assets', 'OPEN')
+  addIssue('robots.txt', '_next not explicitly disallowed', 'LOW', 'Optional - Google generally handles static assets', 'OPEN')
 }
 
 // --- Internal link graph ---
@@ -173,7 +173,7 @@ for (const file of sourceFiles) {
   }
 }
 
-// Credit hub pages and global nav — static href scan misses dynamic template links
+// Credit hub pages and global nav - static href scan misses dynamic template links
 function creditInbound(from, toPaths) {
   for (const to of toPaths) {
     if (!liveSet.has(to) || from === to) continue
@@ -297,7 +297,7 @@ for (const path of livePaths) {
       path,
       'Excel matrix orphan; reachable via site hub/navigation',
       'LOW',
-      'Covered by /industries, /blog, header, or footer — optional matrix row',
+      'Covered by /industries, /blog, header, or footer - optional matrix row',
       'PASS'
     )
   } else if (d >= 4 && inferPageType(path) === 'Service') {
@@ -310,7 +310,7 @@ addIssue(
   'site-wide',
   'No multilingual/regional URL variants detected',
   'LOW',
-  'Do NOT add hreflang — single English site (en-IN content)',
+  'Do NOT add hreflang - single English site (en-IN content)',
   'PASS'
 )
 
@@ -325,7 +325,7 @@ const dynamicPages = ['pages/blog/[slug]/index.js', 'pages/industries/[slug].js'
 for (const rel of dynamicPages) {
   const content = readFileSync(join(root, rel), 'utf8')
   if (content.includes('notFound: true') || content.includes('fallback: false')) {
-    addIssue(rel, 'SSG with fallback:false — invalid slugs return build-time 404', 'LOW', 'Correct for static export', 'PASS')
+    addIssue(rel, 'SSG with fallback:false - invalid slugs return build-time 404', 'LOW', 'Correct for static export', 'PASS')
   }
 }
 
@@ -354,18 +354,18 @@ if (/media="\(min-width: 768px\)"/.test(seoComponent)) {
 // Fonts
 const appJs = readFileSync(join(root, 'pages', '_app.js'), 'utf8')
 if (/display:\s*['"]swap['"]/.test(appJs)) {
-  addIssue('fonts', 'next/font with display:swap and limited weights', 'LOW', 'Good — reduces FOIT', 'PASS')
+  addIssue('fonts', 'next/font with display:swap and limited weights', 'LOW', 'Good - reduces FOIT', 'PASS')
 }
 
 // GTM deferred
 if (readFileSync(join(root, 'component', 'tracking', 'DeferredGtm.js'), 'utf8').includes('setTimeout')) {
-  addIssue('INP', 'GTM deferred until interaction or 10s idle', 'LOW', 'Good for INP — monitor in field data', 'PASS')
+  addIssue('INP', 'GTM deferred until interaction or 10s idle', 'LOW', 'Good for INP - monitor in field data', 'PASS')
 }
 
 // SSG/SSR - pages use getStaticProps
 let clientOnlyRisk = 0
 for (const path of livePaths) {
-  // Premium content is SSG via Next — PASS at template level
+  // Premium content is SSG via Next - PASS at template level
 }
 addIssue('JS SEO', 'Primary templates use Next.js SSG (getStaticProps/getStaticPaths)', 'LOW', 'Title/H1/content in HTML at build time', 'PASS')
 
@@ -382,7 +382,7 @@ for (const path of livePaths) {
   const type = inferPageType(path)
   addIssue(
     path,
-    `Indexable SSG page — HTTPS canonical via SeoHead (${type})`,
+    `Indexable SSG page - HTTPS canonical via SeoHead (${type})`,
     'LOW',
     'No action unless listed above with higher severity',
     'PASS'
@@ -412,7 +412,7 @@ const orphanReport = livePaths
     matrixOrphan: matrixOrphans.has(p),
   }))
 
-const md = `# Technical SEO Audit — Phase 7
+const md = `# Technical SEO Audit - Phase 7
 
 Generated: ${new Date().toISOString().slice(0, 10)}
 
@@ -438,7 +438,7 @@ Generated: ${new Date().toISOString().slice(0, 10)}
 | /new, /old not in sitemap | PASS |
 | /api/ blocked in robots | PASS |
 | Missing blog (Excel only) not in sitemap | PASS |
-| hreflang | Not applicable — single language |
+| hreflang | Not applicable - single language |
 | Unexpected noindex on indexable pages | None detected in templates |
 
 ## Sitemap
@@ -448,7 +448,7 @@ Generated: ${new Date().toISOString().slice(0, 10)}
 | HTTPS + www hostname | PASS |
 | No duplicates | PASS |
 | Validation errors | ${sitemapErrors.length} |
-| lastmod on blogs only | FIXED — no fake daily timestamps on all URLs |
+| lastmod on blogs only | FIXED - no fake daily timestamps on all URLs |
 | Dynamic generation | PASS (pages/sitemap.xml.js) |
 
 ## Robots.txt
@@ -503,15 +503,15 @@ ${orphanReport
   .slice(0, 40)
   .map((r) => `| ${r.url} | ${r.pageType} | ${r.inboundLinks} | ${r.crawlDepth} | ${r.matrixOrphan ? 'yes' : 'no'} |`)
   .join('\n')}
-${orphanReport.length > 40 ? `\n*…and ${orphanReport.length - 40} more — see JSON report*\n` : ''}
+${orphanReport.length > 40 ? `\n*…and ${orphanReport.length - 40} more - see JSON report*\n` : ''}
 
 ## Core Web Vitals (Code Review)
 
 | Area | Finding | Severity |
 |------|---------|----------|
 | LCP | next/image priority on blog heroes; lcpImage preload fixed | FIXED |
-| INP | GTM deferred; framer-motion initial={false} | LOW — verify in CrUX |
-| CLS | next/image width/height on blog; verify hero templates | MEDIUM — field test |
+| INP | GTM deferred; framer-motion initial={false} | LOW - verify in CrUX |
+| CLS | next/image width/height on blog; verify hero templates | MEDIUM - field test |
 | Fonts | next/font swap, 2 families, limited weights | PASS |
 
 ## JavaScript SEO
@@ -520,7 +520,7 @@ ${orphanReport.length > 40 ? `\n*…and ${orphanReport.length - 40} more — see
 |-------|--------|
 | SSG for blogs, services, industries, cities | PASS |
 | SeoHead in initial HTML | PASS |
-| Client-only content risk on premium sections | LOW — some dynamic() below fold |
+| Client-only content risk on premium sections | LOW - some dynamic() below fold |
 
 ## Structured Data
 
