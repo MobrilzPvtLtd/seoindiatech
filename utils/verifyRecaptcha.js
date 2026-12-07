@@ -1,5 +1,5 @@
 export async function verifyRecaptchaToken(token, remoteIp) {
-  const secret = process.env.RECAPTCHA_SECRET_KEY
+  const secret = process.env.RECAPTCHA_SECRET_KEY?.trim()
   if (!secret) {
     if (process.env.NODE_ENV === 'development') {
       return { ok: true, skipped: true }

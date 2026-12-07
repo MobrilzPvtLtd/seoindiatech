@@ -26,9 +26,16 @@ const cacheHeader = [
 
 ]
 
-
+const recaptchaSiteKey =
+  process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY?.trim() ||
+  process.env.RECAPTCHA_SITE_KEY?.trim() ||
+  ''
 
 const nextConfig = {
+
+  env: {
+    NEXT_PUBLIC_RECAPTCHA_SITE_KEY: recaptchaSiteKey,
+  },
 
   reactStrictMode: true,
 
